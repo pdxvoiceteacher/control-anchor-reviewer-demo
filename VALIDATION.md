@@ -1,3 +1,57 @@
+# Stack review and local HTTP rendering — 29 November 2026
+
+Fresh detached checkouts qualified the exact PR48, PR49 and original PR50 heads
+listed in the [machine-readable review record](validation/2026-11-29-stack-review.json).
+Main remains `b7a17b9c3dd798ce013529fea72961f44295d303`; PR48 targets main,
+PR49 targets PR48's branch, and PR50 targets PR49's branch. Each head is an
+ancestor of the next. No merge, base change or rewrite was performed.
+The PR50 author also performed this follow-up source review; it is not an
+independent-author or human approval of that PR.
+
+With existing Linux x86_64 / CPython 3.12.14, from each clean checkout and without
+`evidence/` or `REVIEWER_TEST_ROOT`, the documented demo command exited 0:
+PR48 in 4.573 s, PR49 in 4.510 s, PR50 in 5.222 s. Their full standard-library
+commands respectively ran **31 passed**; **35 passed, 1 skipped**; and
+**37 passed, 1 skipped**. The skip is the Windows-only junction test. Integrity
+passed for 340, 342 and 344 manifest-bound files respectively. Six positive
+package checks and 177 reopened objects remain intact; missing-source copies
+still return `HOLD: PACKAGE_TOPOLOGY_INVALID`, exit 3.
+
+Five supplied-input CLI cases ran at each head: an unchanged count rule with
+matching evidence (PASS), a changed rule with the same evidence (FAIL), changed
+evidence with the original rule (FAIL), omitted evidence (HOLD), and candidate
+approval text retained as data (no human decision). PR49/50 retained exact input
+bytes and results. These are synthetic supplied-field checks, not authorization.
+
+The follow-up explicitly authorized ordinary local HTTP rendering. An existing
+Chromium 154.0.8037.57 opened `review.html` served from the generated artifact
+directory on loopback. No file-policy setting changed. Actual transaction and
+fragment clicks worked, and all **266 href occurrences across 19 HTML files**
+(the 14 demo files plus five supplied-input pages) returned exact retained bytes
+over HTTP. The original-source download matched its retained file. Browser
+reopening changed no artifact; no page error or external request was observed.
+The temporary loopback server was stopped after inspection.
+
+This exposed a narrow-screen defect: an inherited unbroken status label caused
+641 px document width in a 390 px viewport. A public presentation helper now
+wraps long labels and byte identities, including supplied-input reports. Copied
+engine, component, fixture and evidence bytes are unchanged. After the fix,
+overview, repair, pending-decision and missing-input pages fit 320, 390 and 1440 px
+viewports without document overflow; desktop and narrow screenshots were inspected.
+The same HTTP/link/download checks passed, and all five supplied-input cases
+retained identical input bytes and result JSON. This is bounded rendered QA,
+not accessibility certification.
+
+The updated runtime passed **37 tests with 1 Windows-only skip in 19.454 s**:
+[retained log](validation/2026-11-29-layout-unittest.log). The runtime hashes in
+the review record bind this result. Existing jsonschema 4.26.0 also ran
+`python -B -s retrosynthesis_demo.py` successfully; the optional pytest suite was
+not run because pytest is absent. Nothing was installed. PR48's existing
+Ubuntu/Windows CI success was read separately; no new hosted CI was started.
+No new Windows or Mac execution, diagnosis of the reported Mac first-run failure,
+provider call, installed Brain or live worker exchange is claimed. Earlier
+failed or denied actions below retain their original meaning.
+
 # Offline entry-point and concrete record links — 29 November 2026
 
 Based on PR49 `93704cdc2ecc15b573c1c49f87b2e97925f05b67`, whose merge base

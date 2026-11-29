@@ -1257,14 +1257,14 @@
     },
     {
       "path": "VALIDATION.md",
-      "candidate_sha256": "fa836bfd3b67bc0460d50a3e2900cf598e485ca0bab5c3a7c597553b785895c2",
+      "candidate_sha256": "355d09f495c5dee617b77fda1ab0d06f6a689d5c58e52fbb0c8f3c5ed4d890c1",
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "New demo preparation material; AI-assisted under human commissioning.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 30972
+      "bytes": 34506
     },
     {
       "path": "docs/METHODS_APPENDIX.md",
@@ -2931,8 +2931,8 @@
     },
     {
       "path": "approval_control_demo.py",
-      "candidate_sha256": "d22a8b61cab735b0d00e8d2859637606fd26a16b5e25ec7e52c7c4226d9105b6",
-      "bytes": 7811,
+      "candidate_sha256": "998343aa72ac4ac7323f9941a95801a69e94514771bd615f8ff1cb954aa6278f",
+      "bytes": 7856,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "AI-assisted public-only example and variable local JSON entrypoint using existing UCC; no private materials copied.",
@@ -3608,8 +3608,8 @@
       "modifications": "AI-assisted reviewer-only path and presentation adaptation using existing public consumers; no private materials.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_AUTHORIZED_SCOPED_PUBLIC_PATCH_PENDING_REVIEW",
-      "candidate_sha256": "e713dae90f3bc42c0b2c4ccafa446bbceb35cbdcddac0790f893e797081fd61b",
-      "bytes": 7770,
+      "candidate_sha256": "6865c85f5e71a40ceaf409ba07a456f94e832007c7a2aecde71875fdf293327a",
+      "bytes": 8102,
       "reviewer_experience_2026_11_28": "Checked generated parents; exact supplied input retention; distinct software verification, original evidence and human decision presentation. Extracted engine unchanged."
     },
     {
@@ -3641,6 +3641,26 @@
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_AUTHORIZED_SCOPED_PUBLIC_PATCH_PENDING_REVIEW",
       "candidate_sha256": "013096513ae7d65b2886ce8c97c79d5f380c218469e1683a99c9fbf4d6f72aec",
+      "bytes": 5881
+    },
+    {
+      "path": "validation/2026-11-29-stack-review.json",
+      "origin": "NEW",
+      "source_basis_paths": [],
+      "modifications": "Observed public synthetic stack checks and local HTTP review; no private records.",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "OWNER_AUTHORIZED_SCOPED_PUBLIC_PATCH_PENDING_REVIEW",
+      "candidate_sha256": "9c921470491afe6b92cfd06b7fd6550147e0126a7405bac3576d4d396c3f9d9d",
+      "bytes": 11811
+    },
+    {
+      "path": "validation/2026-11-29-layout-unittest.log",
+      "origin": "NEW",
+      "source_basis_paths": [],
+      "modifications": "Observed public synthetic stack checks and local HTTP review; no private records.",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "OWNER_AUTHORIZED_SCOPED_PUBLIC_PATCH_PENDING_REVIEW",
+      "candidate_sha256": "c380a230ebef9333b7d217060bf281049e35fe18fe09f47598b496bfcf43c4d4",
       "bytes": 5881
     }
   ],

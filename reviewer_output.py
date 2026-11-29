@@ -54,13 +54,21 @@ def review_questions(verified, originals, decisions):
             'source truth, completeness, or authority.</strong></p></section>')
 
 
+def fit_local_report(report):
+    """Keep long status labels and byte identities readable on narrow screens."""
+    if '</head>' not in report:
+        raise ValueError('Expected report head missing')
+    return report.replace('</head>',
+        '<style>header,main,nav{overflow-wrap:anywhere}</style></head>', 1)
+
+
 def offline_navigation(report):
     """Adapt the public renderer's navigation for sibling exported files."""
     before, marker, rest = report.partition('<nav aria-label="Evidence views">')
     _, end, after = rest.partition('</nav>')
     if not marker or not end:
         raise ValueError('Expected report navigation missing')
-    return (before + marker + '<a href="review.html">Review overview</a> '
+    return fit_local_report(before + marker + '<a href="review.html">Review overview</a> '
             '<a href="summary.json">Summary and verification receipts</a> '
             '<a href="practitioner.json">Practitioner records</a></nav>' + after)
 

@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 from triadicbrain.assurance.ucc_plan import execute_plan, plan_digest
 from triadicbrain.assurance.canonical import read_ordinary_bytes, write_exclusive_bytes
 from triadicbrain.assurance.web import render_html_view
-from reviewer_output import private_output, review_questions
+from reviewer_output import fit_local_report, private_output, review_questions
 
 
 def evaluate_evidence(record):
@@ -136,7 +136,8 @@ def render_supplied_review(result):
     page = render_html_view("practitioner", result).decode("utf-8")
     start, end = page.index('<nav '), page.index('</nav>') + len('</nav>')
     page = page[:start] + '<nav><a href="result.json">Retained check results</a></nav>' + page[end:]
-    return page.replace("<main>", "<main>" + review_questions(verified, originals, decisions), 1).encode("utf-8")
+    return fit_local_report(page.replace("<main>", "<main>" + review_questions(
+        verified, originals, decisions), 1)).encode("utf-8")
 
 
 def main(argv=None):
