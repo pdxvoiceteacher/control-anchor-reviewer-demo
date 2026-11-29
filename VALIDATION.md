@@ -1,3 +1,79 @@
+# Offline entry-point and concrete record links — 29 November 2026
+
+Based on PR49 `93704cdc2ecc15b573c1c49f87b2e97925f05b67`, whose merge base
+with PR48 is PR48's exact head `2b7966dcf9e03039c8b7c64b6aa00026a7a0e58c`.
+PR48's merge base with main is `b7a17b9c3dd798ce013529fea72961f44295d303`.
+All three refs were checked before editing. This is a separate branch; neither
+existing PR was changed. Copied engine files and custody/path checks are unchanged.
+
+Execution used **Linux-6.18.57-x86_64-with-glibc2.41**, existing **CPython
+3.12.14 (Clang 22.1.3)**, `-S -B`, standard library only. From each clean checkout,
+with no `evidence/` directory and no `REVIEWER_TEST_ROOT`, the documented command
+`python -S -B demo.py --output <fresh ordinary path>` produced both `summary.json`
+and `review.html`, exit 0 and empty stderr:
+
+| Source | Wall time | Observation |
+| --- | --- | --- |
+| main `b7a17b9` | 4.522 s | First cold execution passed on this Linux host |
+| PR49 `93704cd` | 4.466 s | First cold execution passed; 177 transaction links still opened directories |
+| This runtime change | 5.457 s | Five concrete transaction pages and exact JSON projections added |
+
+The reported Mac failure to produce a summary without an undeclared directory
+was **not reproduced or diagnosed** here. No Mac first-error trace was available.
+No directory workaround or path-control relaxation was added. No Mac or Windows
+execution of this revision is claimed; previous Windows results below retain
+their own source and environment. Apple Silicon verification remains pending.
+
+The new regression first failed against unchanged PR49 at
+`Link opens a directory, not a record: store/transactions/TX-SYNTHETIC-001/`.
+After the repair, it passed from copied clean runtime sources, including a fresh
+relative output name containing spaces, no test override, original-source byte
+checks, missing-evidence HOLD reasons and refusal to overwrite an existing run.
+A separate real ordinary capture distinguishes pending review from a subsequently
+recorded scripted disposition. Rendering saved data with the CLI prohibited
+does not change the store. No actual human acceptance is inferred.
+
+Executed commands:
+
+```sh
+python -S -B -m unittest discover -s tests -p test_demo_entrypoint.py -v
+python -S -B -m unittest discover -s tests -v
+python -S -B -m unittest discover -s tests -p test_public_integrity.py -v
+python -S -B tools/check_public_integrity.py
+git diff --check
+```
+
+The focused entry-point selection passed **2 tests in 5.698 s**. Full
+standard-library discovery ran **38 tests in 18.744 s: 37 passed, 1 skipped**
+(Windows junction test on Linux), exit 0. See the
+[retained full-suite log](validation/2026-11-29-offline-entrypoint-unittest.log).
+This includes real supplied-input CLI PASS, changed-input FAIL and omitted-input
+HOLD for both date and count rules, exact plan/context retention and unexecuted
+human procedures. PR48's variable-input code is unchanged. Optional dependency
+tests were not run and nothing was installed.
+The five integrity-gate tests passed; the checker passed **344 manifest-bound
+files**, copied identities and local Markdown links. `git diff --check` passed.
+
+All **241 href occurrences across 14 generated HTML files** were followed as
+local file URLs: concrete files, byte reads, output containment and fragment
+targets passed. The original source, candidate, findings and decisions remain
+separate; an empty finding `evidence_refs` is still empty. The missing-source
+directory/ZIP cases still return `HOLD: PACKAGE_TOPOLOGY_INVALID`, exit 3;
+the retained originals still pass. The six original positive package checks
+and 177 reopened practitioner objects remain unchanged.
+
+Rendered browser QA was attempted using existing Chromium, but its first local
+file navigation returned **`net::ERR_BLOCKED_BY_ADMINISTRATOR`**. No page was
+rendered and no alternate server, URL scheme or policy bypass was attempted.
+The successful file-URL checks above are not browser, layout or accessibility
+qualification. First-run stdout/stderr, the initial regression failure, generated
+public synthetic artifacts and the browser error are retained outside the checkout.
+
+AI-assisted public harness changes apply the display principle of showing original
+evidence beside separate checks and decisions. No private source, report archive,
+reviewer information or operational path was imported. No provider, live worker
+exchange, installed Brain, hosted CI, paid service or merge was exercised.
+
 # Reviewer first-run and evidence presentation — 28 November 2026
 
 Candidate `1dce1f9c4483219720f1161808d445d76213bad9`, based on public PR48

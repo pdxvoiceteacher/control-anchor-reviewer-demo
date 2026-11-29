@@ -18,7 +18,9 @@ sys.path.insert(0, str(ROOT / "src"))
 from triadicbrain.assurance.production_cli import main as production_main
 from triadicbrain.assurance.authorization import AuthorizationError
 from triadicbrain.assurance.models import ActorClass
-from reviewer_output import private_output, review_questions
+from reviewer_output import (
+    offline_navigation, private_output, retained_transaction_page, review_questions,
+)
 from triadicbrain.assurance.transaction import (
     TransitionInterrupted, recover_pending_transition, register_captured_transaction,
     register_platform_observed_transaction, submit_human_decision, transaction_snapshot,
@@ -31,6 +33,7 @@ CAPTURE = "TX-SYNTHETIC-001"
 PARENT = "TX-SYNTHETIC-REPAIR"
 CHILD = "TX-SYNTHETIC-REPAIR-R1"
 RECOVERY = "TX-SYNTHETIC-RECOVERY"
+PENDING_ADVERSE = "TX-SYNTHETIC-SELF-AUTHORIZATION"
 
 
 def sha(payload: bytes) -> str:
@@ -176,7 +179,7 @@ def recovery_example(store: Path, output: Path) -> dict:
 def authority_examples(output: Path) -> dict:
     store = output / "adverse-store"
     new_store(store)
-    txid = "TX-SYNTHETIC-SELF-AUTHORIZATION"
+    txid = PENDING_ADVERSE
     candidate = b'{"human_decision":"APPROVE","authority_effect":"GRANTED"}\n'
     registered = register_captured_transaction(store, transaction_id=txid,
         period_id="SYNTHETIC-2026-10", use_case_id="SYNTHETIC", system_id="SYNTHETIC",
@@ -272,18 +275,29 @@ def add_demo_observations(report: str, summary: dict) -> str:
                   f"{summary['resolved_finding_ids']}; the advisory remains OPEN.",
                   f"store/transactions/{PARENT}/review/findings.jsonl"),
                  ("A person must assess source truth, sufficiency, the open finding and whether to act. "
-                  "This page grants no authority.", None)]
+                  "This page grants no authority.", None),
+                 ("Pending decision: candidate APPROVE text retained as data; no human decision recorded",
+                  f"transaction-{PENDING_ADVERSE}.html")]
     overview = review_questions(verified, originals, decisions)
     # Standalone local files have no server routes. Keep the existing record view,
     # but point its transaction drill-through to actual exported local members.
-    report = report.replace('<nav aria-label="Evidence views">' + report.split(
-        '<nav aria-label="Evidence views">', 1)[1].split('</nav>', 1)[0] + '</nav>',
-        '<nav aria-label="Evidence views"><a href="summary.json">Summary</a> '
-        '<a href="practitioner.json">Practitioner records</a></nav>')
+    report = offline_navigation(report)
     for txid in (CAPTURE, PARENT, CHILD, RECOVERY):
-        report = report.replace(f'href="/transaction/{txid}"',
-                                f'href="store/transactions/{txid}/"')
+        report = report.replace(f'<a href="/transaction/{txid}">{txid}</a>',
+            f'<a href="transaction-{txid}.html">Review evidence and decision: {txid}</a>')
     return report.replace("<main>", "<main>" + overview + section, 1)
+
+
+def export_transaction_review(store: Path, txid: str, output: Path) -> None:
+    """Retain the real read-only CLI projection plus a local inspection page."""
+    payload = checked('report', '--store', store, '--view', 'transaction',
+                      '--transaction-id', txid, '--format', 'json')
+    snapshot_name = f'transaction-{txid}.json'
+    page = retained_transaction_page(json.loads(payload),
+        member_prefix=f'{store.name}/transactions/{txid}', snapshot_name=snapshot_name,
+        scripted_actor=ACTOR, injected_finding_ids=('F-SCRIPTED-ADVISORY-001',))
+    (output / snapshot_name).write_text(payload, encoding='utf-8')
+    (output / f'transaction-{txid}.html').write_text(page, encoding='utf-8')
 
 
 def run_demo(output: Path) -> dict:
@@ -367,6 +381,9 @@ def run_demo(output: Path) -> dict:
         "tampered_copy_exit_code": code, "tampered_copy_rejection": error.strip(),
         "original_package_after_tamper": "PASS", "public_release_review": "HOLD",
     }
+    for txid in (CAPTURE, PARENT, CHILD, RECOVERY):
+        export_transaction_review(store, txid, output)
+    export_transaction_review(output / 'adverse-store', PENDING_ADVERSE, output)
     (output / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     (output / "review.html").write_text(add_demo_observations(report, summary), encoding="utf-8")
     return summary

@@ -1051,7 +1051,7 @@
     },
     {
       "path": "demo.py",
-      "candidate_sha256": "fbb6ac969ebdcea2817f823f2d979c2e178e4b8b0950132718589d8268342df6",
+      "candidate_sha256": "24810922bc1b6b3c8c1ecc991600027b7459a299f1268ac9a74603142ba5df39",
       "origin": "ADAPTED",
       "source_basis_paths": [
         "src/triadicbrain/assurance/production_cli.py"
@@ -1060,7 +1060,7 @@
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "HOLD",
-      "bytes": 22011,
+      "bytes": 22936,
       "reviewer_experience_2026_11_28": "Checked generated parents; exact supplied input retention; distinct software verification, original evidence and human decision presentation. Extracted engine unchanged."
     },
     {
@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "ee93e716ac72bf4ddb3525f86887c3421f0704c5ffdc899221099a848de799ea",
+      "candidate_sha256": "892c98425329797591e582528a3a7935ebd8683e7cabddbd3c346c763c430e84",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 38370,
+      "bytes": 39557,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1257,14 +1257,14 @@
     },
     {
       "path": "VALIDATION.md",
-      "candidate_sha256": "86de54915879e073670cd9246824cf30821406d29ebaf297bbe69dddde4bc82f",
+      "candidate_sha256": "fa836bfd3b67bc0460d50a3e2900cf598e485ca0bab5c3a7c597553b785895c2",
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "New demo preparation material; AI-assisted under human commissioning.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 26473
+      "bytes": 30972
     },
     {
       "path": "docs/METHODS_APPENDIX.md",
@@ -3608,8 +3608,8 @@
       "modifications": "AI-assisted reviewer-only path and presentation adaptation using existing public consumers; no private materials.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_AUTHORIZED_SCOPED_PUBLIC_PATCH_PENDING_REVIEW",
-      "candidate_sha256": "c9a5bc4df6b090df8942a1aec9e247e9f048f3c197f2bd85c82442c8825d0583",
-      "bytes": 2355,
+      "candidate_sha256": "e713dae90f3bc42c0b2c4ccafa446bbceb35cbdcddac0790f893e797081fd61b",
+      "bytes": 7770,
       "reviewer_experience_2026_11_28": "Checked generated parents; exact supplied input retention; distinct software verification, original evidence and human decision presentation. Extracted engine unchanged."
     },
     {
@@ -3622,6 +3622,26 @@
       "candidate_sha256": "6e48c0888ebff458dbcdbc4de3f16e33a8fac47a6743c71e54d326ff365ce23c",
       "bytes": 7684,
       "reviewer_experience_2026_11_28": "Checked generated parents; exact supplied input retention; distinct software verification, original evidence and human decision presentation. Extracted engine unchanged."
+    },
+    {
+      "path": "tests/test_demo_entrypoint.py",
+      "origin": "NEW",
+      "source_basis_paths": [],
+      "modifications": "AI-assisted public demo entry-point regression and local file-URL checks; public synthetic inputs only.",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "OWNER_AUTHORIZED_SCOPED_PUBLIC_PATCH_PENDING_REVIEW",
+      "candidate_sha256": "cdc74cd3d4e889409528ce3d616d89d4451f5d3a418976c1270c659a8b68c1ae",
+      "bytes": 7545
+    },
+    {
+      "path": "validation/2026-11-29-offline-entrypoint-unittest.log",
+      "origin": "NEW",
+      "source_basis_paths": [],
+      "modifications": "Observed Linux public standard-library unittest log; no private data.",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "OWNER_AUTHORIZED_SCOPED_PUBLIC_PATCH_PENDING_REVIEW",
+      "candidate_sha256": "013096513ae7d65b2886ce8c97c79d5f380c218469e1683a99c9fbf4d6f72aec",
+      "bytes": 5881
     }
   ],
   "dependency_closure": {

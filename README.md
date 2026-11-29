@@ -322,7 +322,9 @@ executable and verify its version. Do not assume a particular developer's runtim
 location or install a new runtime as part of these commands.
 
 Use a fresh output name for each run (for example `demo-output-2`). Existing
-outputs are never overwritten. The filesystem must support ordinary NTFS-style
+outputs are never overwritten. No pre-existing `evidence/` directory is an input
+or prerequisite. If the command fails, retain its first error and partial output;
+do not create an undeclared directory to make it pass. The filesystem must support ordinary NTFS-style
 hard links for the implementation's atomic create-only publication. The initial
 restricted sandbox denied this operation; the observed successful run used the
 same Windows user outside that sandbox, without UAC elevation. See
@@ -369,7 +371,9 @@ not establish independently enforced Windows custody or hostile-local-owner prot
    no SQLAlchemy, API key, model or optional retrosynthesis install is needed.
 3. Open `review.html`: distinguish **software checks**, **original evidence** and
    **decisions still owed by a person**. Follow the local original-source and
-   receipt links, not just a green hash.
+   receipt links, not just a green hash. Each transaction link opens a concrete
+   retained page with its original source/candidate bytes, findings, separate
+   decision and exact JSON snapshot; no directory listing or server is needed.
 4. Read the scripted reviewer and injected finding labels. `APPROVE` in this
    fixture is not your acceptance; an open finding is not resolved by a revision.
 5. Follow [the supplied-input route](docs/SMALL_ORG_CONTROL_REVIEW.md#run-a-control-and-evidence-you-supply).
@@ -378,6 +382,21 @@ not establish independently enforced Windows custody or hostile-local-owner prot
 6. Reopen saved HTML/JSON and verify retained packages with the existing verifier.
    Reopening is inspection, not another execution or decision. Missing-source
    copies should be rejected; expected rejection is not package verification PASS.
+
+The transaction pages are read-only projections of the public engine's existing
+records, outside the sealed packages. Their links preserve the original input
+files. The injected advisory's empty `evidence_refs` stays explicit: access to
+transaction inputs does not invent a finding-specific source citation. Scripted
+dispositions are labeled separately from a pending decision and do not establish
+actual human acceptance. This demo is not the installed Brain or live worker exchange.
+
+The entry-point regression runs `demo.py` in clean runtime sources, with no
+`evidence/`, prior outputs or test-root override, then follows every generated
+HTML link as a local file URL and checks fragments and concrete file targets:
+
+```sh
+python -S -B -m unittest discover -s tests -p test_demo_entrypoint.py -v
+```
 
 ## If a quickstart command fails
 
