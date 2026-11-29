@@ -1,3 +1,180 @@
+# Stack review and local HTTP rendering — 29 November 2026
+
+Fresh detached checkouts qualified the exact PR48, PR49 and original PR50 heads
+listed in the [machine-readable review record](validation/2026-11-29-stack-review.json).
+Main remains `b7a17b9c3dd798ce013529fea72961f44295d303`; PR48 targets main,
+PR49 targets PR48's branch, and PR50 targets PR49's branch. Each head is an
+ancestor of the next. No merge, base change or rewrite was performed.
+The PR50 author also performed this follow-up source review; it is not an
+independent-author or human approval of that PR.
+
+With existing Linux x86_64 / CPython 3.12.14, from each clean checkout and without
+`evidence/` or `REVIEWER_TEST_ROOT`, the documented demo command exited 0:
+PR48 in 4.573 s, PR49 in 4.510 s, PR50 in 5.222 s. Their full standard-library
+commands respectively ran **31 passed**; **35 passed, 1 skipped**; and
+**37 passed, 1 skipped**. The skip is the Windows-only junction test. Integrity
+passed for 340, 342 and 344 manifest-bound files respectively. Six positive
+package checks and 177 reopened objects remain intact; missing-source copies
+still return `HOLD: PACKAGE_TOPOLOGY_INVALID`, exit 3.
+
+Five supplied-input CLI cases ran at each head: an unchanged count rule with
+matching evidence (PASS), a changed rule with the same evidence (FAIL), changed
+evidence with the original rule (FAIL), omitted evidence (HOLD), and candidate
+approval text retained as data (no human decision). PR49/50 retained exact input
+bytes and results. These are synthetic supplied-field checks, not authorization.
+
+The follow-up explicitly authorized ordinary local HTTP rendering. An existing
+Chromium 154.0.8037.57 opened `review.html` served from the generated artifact
+directory on loopback. No file-policy setting changed. Actual transaction and
+fragment clicks worked, and all **266 href occurrences across 19 HTML files**
+(the 14 demo files plus five supplied-input pages) returned exact retained bytes
+over HTTP. The original-source download matched its retained file. Browser
+reopening changed no artifact; no page error or external request was observed.
+The temporary loopback server was stopped after inspection.
+
+This exposed a narrow-screen defect: an inherited unbroken status label caused
+641 px document width in a 390 px viewport. A public presentation helper now
+wraps long labels and byte identities, including supplied-input reports. Copied
+engine, component, fixture and evidence bytes are unchanged. After the fix,
+overview, repair, pending-decision and missing-input pages fit 320, 390 and 1440 px
+viewports without document overflow; desktop and narrow screenshots were inspected.
+The same HTTP/link/download checks passed, and all five supplied-input cases
+retained identical input bytes and result JSON. This is bounded rendered QA,
+not accessibility certification.
+
+The updated runtime passed **37 tests with 1 Windows-only skip in 19.454 s**:
+[retained log](validation/2026-11-29-layout-unittest.log). The runtime hashes in
+the review record bind this result. Existing jsonschema 4.26.0 also ran
+`python -B -s retrosynthesis_demo.py` successfully; the optional pytest suite was
+not run because pytest is absent. Nothing was installed. PR48's existing
+Ubuntu/Windows CI success was read separately; no new hosted CI was started.
+No new Windows or Mac execution, diagnosis of the reported Mac first-run failure,
+provider call, installed Brain or live worker exchange is claimed. Earlier
+failed or denied actions below retain their original meaning.
+
+# Offline entry-point and concrete record links — 29 November 2026
+
+Based on PR49 `93704cdc2ecc15b573c1c49f87b2e97925f05b67`, whose merge base
+with PR48 is PR48's exact head `2b7966dcf9e03039c8b7c64b6aa00026a7a0e58c`.
+PR48's merge base with main is `b7a17b9c3dd798ce013529fea72961f44295d303`.
+All three refs were checked before editing. This is a separate branch; neither
+existing PR was changed. Copied engine files and custody/path checks are unchanged.
+
+Execution used **Linux-6.18.57-x86_64-with-glibc2.41**, existing **CPython
+3.12.14 (Clang 22.1.3)**, `-S -B`, standard library only. From each clean checkout,
+with no `evidence/` directory and no `REVIEWER_TEST_ROOT`, the documented command
+`python -S -B demo.py --output <fresh ordinary path>` produced both `summary.json`
+and `review.html`, exit 0 and empty stderr:
+
+| Source | Wall time | Observation |
+| --- | --- | --- |
+| main `b7a17b9` | 4.522 s | First cold execution passed on this Linux host |
+| PR49 `93704cd` | 4.466 s | First cold execution passed; 177 transaction links still opened directories |
+| This runtime change | 5.457 s | Five concrete transaction pages and exact JSON projections added |
+
+The reported Mac failure to produce a summary without an undeclared directory
+was **not reproduced or diagnosed** here. No Mac first-error trace was available.
+No directory workaround or path-control relaxation was added. No Mac or Windows
+execution of this revision is claimed; previous Windows results below retain
+their own source and environment. Apple Silicon verification remains pending.
+
+The new regression first failed against unchanged PR49 at
+`Link opens a directory, not a record: store/transactions/TX-SYNTHETIC-001/`.
+After the repair, it passed from copied clean runtime sources, including a fresh
+relative output name containing spaces, no test override, original-source byte
+checks, missing-evidence HOLD reasons and refusal to overwrite an existing run.
+A separate real ordinary capture distinguishes pending review from a subsequently
+recorded scripted disposition. Rendering saved data with the CLI prohibited
+does not change the store. No actual human acceptance is inferred.
+
+Executed commands:
+
+```sh
+python -S -B -m unittest discover -s tests -p test_demo_entrypoint.py -v
+python -S -B -m unittest discover -s tests -v
+python -S -B -m unittest discover -s tests -p test_public_integrity.py -v
+python -S -B tools/check_public_integrity.py
+git diff --check
+```
+
+The focused entry-point selection passed **2 tests in 5.698 s**. Full
+standard-library discovery ran **38 tests in 18.744 s: 37 passed, 1 skipped**
+(Windows junction test on Linux), exit 0. See the
+[retained full-suite log](validation/2026-11-29-offline-entrypoint-unittest.log).
+This includes real supplied-input CLI PASS, changed-input FAIL and omitted-input
+HOLD for both date and count rules, exact plan/context retention and unexecuted
+human procedures. PR48's variable-input code is unchanged. Optional dependency
+tests were not run and nothing was installed.
+The five integrity-gate tests passed; the checker passed **344 manifest-bound
+files**, copied identities and local Markdown links. `git diff --check` passed.
+
+All **241 href occurrences across 14 generated HTML files** were followed as
+local file URLs: concrete files, byte reads, output containment and fragment
+targets passed. The original source, candidate, findings and decisions remain
+separate; an empty finding `evidence_refs` is still empty. The missing-source
+directory/ZIP cases still return `HOLD: PACKAGE_TOPOLOGY_INVALID`, exit 3;
+the retained originals still pass. The six original positive package checks
+and 177 reopened practitioner objects remain unchanged.
+
+Rendered browser QA was attempted using existing Chromium, but its first local
+file navigation returned **`net::ERR_BLOCKED_BY_ADMINISTRATOR`**. No page was
+rendered and no alternate server, URL scheme or policy bypass was attempted.
+The successful file-URL checks above are not browser, layout or accessibility
+qualification. First-run stdout/stderr, the initial regression failure, generated
+public synthetic artifacts and the browser error are retained outside the checkout.
+
+AI-assisted public harness changes apply the display principle of showing original
+evidence beside separate checks and decisions. No private source, report archive,
+reviewer information or operational path was imported. No provider, live worker
+exchange, installed Brain, hosted CI, paid service or merge was exercised.
+
+# Reviewer first-run and evidence presentation — 28 November 2026
+
+Candidate `1dce1f9c4483219720f1161808d445d76213bad9`, based on public PR48
+`2b7966dcf9e03039c8b7c64b6aa00026a7a0e58c`; current main at inspection was
+`b7a17b9c3dd798ce013529fea72961f44295d303`. No copied engine file changed.
+Windows 11 / AMD64, existing CPython 3.12.14, standard library with `-S -B`,
+no dependency installation, model, hosted runner or paid service.
+
+Exact candidate command (from the checkout, with that existing interpreter):
+
+```sh
+python -S -B -m unittest tests.test_component.ComponentTests.test_complete_demo_surfaces_adverse_evidence_without_network_or_overwrite tests.test_reviewer_experience tests.test_public_integrity -v
+python -I -S -B tools/check_public_integrity.py
+```
+
+The selected unittest run completed with **10 passed, 1 skipped, 0 errors/failures**
+in 18.164 seconds (outer elapsed 18.515 seconds, exit 0). A local subprocess
+supervisor retained stdout/stderr and imposed a 180-second wall deadline with
+process-tree stop on timeout; no timeout or retry occurred in this pinned run.
+The skipped case needs a real symlink; this account returned WinError 1314 when
+creating one. The real hard-link and Windows junction cases passed. The junction
+case also distinguishes resolving the OS-selected scratch parent from rejecting
+an explicitly supplied linked parent. This is not a macOS simulation or an Apple
+Silicon run. **Apple Silicon verification remains pending.**
+
+The complete-demo case invokes the actual `run_demo` path, verifies directory/ZIP
+packages, rejects missing or altered evidence, retains scripted review/injected
+finding labels, checks all local page links, and refuses overwrite. The supplied
+input case invokes the actual CLI for two different controls, each with passing,
+failing and missing inputs. Exact original plan/context bytes and result JSON are
+retained. Re-rendering the saved result with execution prohibited reproduces the
+page without changing saved files. Human procedures remain NOT_EXECUTED and no
+human decision is recorded. The optional supplied-input export is plain local
+files, not a sealed custody package or authenticated decision.
+
+During preparation, the unchanged broader component behaviors passed all 11
+component tests, and all 5 approval-control tests passed. A final presentation
+adjustment was checked by the pinned complete-demo case above, rather than
+rerunning every already-passing family. The manifest checker passed for 342 files;
+copied identities and local Markdown links were checked. Rendered desktop Edge
+inspection of the three-question overview found no clipped text or missing
+columns; all report links are local. This is not accessibility certification.
+
+Original retained evidence was reused for the read-only rendering check. No
+private assessment, personal information, external run logs or private product
+evidence is included here. Historical results below retain their own scope.
+
 # Observed local validation — 18 October 2026
 
 **Current documentation note — 29 October 2026:** the

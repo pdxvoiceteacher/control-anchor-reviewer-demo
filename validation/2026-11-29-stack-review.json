@@ -1,0 +1,397 @@
+{
+  "scope": "Public offline demo stack; AI-assisted source review and local execution, not an independent-author review of PR50",
+  "baseline_heads": {
+    "main": "b7a17b9c3dd798ce013529fea72961f44295d303",
+    "pr48": "2b7966dcf9e03039c8b7c64b6aa00026a7a0e58c",
+    "pr49": "93704cdc2ecc15b573c1c49f87b2e97925f05b67",
+    "pr50_before_layout_fix": "afcdb28224b91fc7f6f500bb4f0720cdd8fc2df9"
+  },
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]"
+  },
+  "clean_head_checks": [
+    {
+      "head": "pr48",
+      "check": "demo",
+      "exit_code": 0,
+      "elapsed_seconds": 4.573,
+      "utc": "2026-11-29T06:21:38.020874+00:00"
+    },
+    {
+      "head": "pr48",
+      "check": "tests",
+      "exit_code": 0,
+      "elapsed_seconds": 11.127,
+      "utc": "2026-11-29T06:21:42.594095+00:00"
+    },
+    {
+      "head": "pr48",
+      "check": "integrity",
+      "exit_code": 0,
+      "elapsed_seconds": 9.551,
+      "utc": "2026-11-29T06:21:53.721798+00:00"
+    },
+    {
+      "head": "pr49",
+      "check": "demo",
+      "exit_code": 0,
+      "elapsed_seconds": 4.51,
+      "utc": "2026-11-29T06:22:03.628619+00:00"
+    },
+    {
+      "head": "pr49",
+      "check": "tests",
+      "exit_code": 0,
+      "elapsed_seconds": 12.541,
+      "utc": "2026-11-29T06:22:08.138734+00:00"
+    },
+    {
+      "head": "pr49",
+      "check": "integrity",
+      "exit_code": 0,
+      "elapsed_seconds": 9.535,
+      "utc": "2026-11-29T06:22:20.680080+00:00"
+    },
+    {
+      "head": "pr50",
+      "check": "demo",
+      "exit_code": 0,
+      "elapsed_seconds": 5.222,
+      "utc": "2026-11-29T06:22:30.565026+00:00"
+    },
+    {
+      "head": "pr50",
+      "check": "tests",
+      "exit_code": 0,
+      "elapsed_seconds": 18.87,
+      "utc": "2026-11-29T06:22:35.787590+00:00"
+    },
+    {
+      "head": "pr50",
+      "check": "integrity",
+      "exit_code": 0,
+      "elapsed_seconds": 9.989,
+      "utc": "2026-11-29T06:22:54.658013+00:00"
+    }
+  ],
+  "standard_library_results": {
+    "pr48": {
+      "run": 31,
+      "passed": 31,
+      "skipped": 0
+    },
+    "pr49": {
+      "run": 36,
+      "passed": 35,
+      "skipped": 1
+    },
+    "pr50_before_fix": {
+      "run": 38,
+      "passed": 37,
+      "skipped": 1
+    },
+    "layout_fix_candidate": {
+      "run": 38,
+      "passed": 37,
+      "skipped": 1,
+      "seconds": 19.454
+    }
+  },
+  "supplied_input_cases": [
+    {
+      "head": "pr48",
+      "case": "baseline",
+      "result": "PASS",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "586caeae6d16c1ebbbfc6c2bd7d8b1efaa3921024bd4f3a62e051ce0adf22c2b",
+      "retained_export": false
+    },
+    {
+      "head": "pr48",
+      "case": "changed-rule",
+      "result": "FAIL",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "52a73d874c4e111ec7ee732b6a596df5f8b5af75fd95cca3233bfa52bb747365",
+      "context_sha256": "586caeae6d16c1ebbbfc6c2bd7d8b1efaa3921024bd4f3a62e051ce0adf22c2b",
+      "retained_export": false
+    },
+    {
+      "head": "pr48",
+      "case": "changed-evidence",
+      "result": "FAIL",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "ec9ce72f0b05ba03259e6ace14f250068fa7756b7985a0176c34296d234152b2",
+      "retained_export": false
+    },
+    {
+      "head": "pr48",
+      "case": "missing-evidence",
+      "result": "HOLD",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "c0ca549df01aa54b99898a2415b5a384b591c25edfe432f917b09bf77bd1c2f5",
+      "retained_export": false
+    },
+    {
+      "head": "pr48",
+      "case": "candidate-approval",
+      "result": "PASS",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "70151489a71cfa7ec9f82e57ea4a4821cf8460d1adf196d9c7bc4c5b932a09ac",
+      "retained_export": false
+    },
+    {
+      "head": "pr49",
+      "case": "baseline",
+      "result": "PASS",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "586caeae6d16c1ebbbfc6c2bd7d8b1efaa3921024bd4f3a62e051ce0adf22c2b",
+      "retained_export": true
+    },
+    {
+      "head": "pr49",
+      "case": "changed-rule",
+      "result": "FAIL",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "52a73d874c4e111ec7ee732b6a596df5f8b5af75fd95cca3233bfa52bb747365",
+      "context_sha256": "586caeae6d16c1ebbbfc6c2bd7d8b1efaa3921024bd4f3a62e051ce0adf22c2b",
+      "retained_export": true
+    },
+    {
+      "head": "pr49",
+      "case": "changed-evidence",
+      "result": "FAIL",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "ec9ce72f0b05ba03259e6ace14f250068fa7756b7985a0176c34296d234152b2",
+      "retained_export": true
+    },
+    {
+      "head": "pr49",
+      "case": "missing-evidence",
+      "result": "HOLD",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "c0ca549df01aa54b99898a2415b5a384b591c25edfe432f917b09bf77bd1c2f5",
+      "retained_export": true
+    },
+    {
+      "head": "pr49",
+      "case": "candidate-approval",
+      "result": "PASS",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "70151489a71cfa7ec9f82e57ea4a4821cf8460d1adf196d9c7bc4c5b932a09ac",
+      "retained_export": true
+    },
+    {
+      "head": "pr50",
+      "case": "baseline",
+      "result": "PASS",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "586caeae6d16c1ebbbfc6c2bd7d8b1efaa3921024bd4f3a62e051ce0adf22c2b",
+      "retained_export": true
+    },
+    {
+      "head": "pr50",
+      "case": "changed-rule",
+      "result": "FAIL",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "52a73d874c4e111ec7ee732b6a596df5f8b5af75fd95cca3233bfa52bb747365",
+      "context_sha256": "586caeae6d16c1ebbbfc6c2bd7d8b1efaa3921024bd4f3a62e051ce0adf22c2b",
+      "retained_export": true
+    },
+    {
+      "head": "pr50",
+      "case": "changed-evidence",
+      "result": "FAIL",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "ec9ce72f0b05ba03259e6ace14f250068fa7756b7985a0176c34296d234152b2",
+      "retained_export": true
+    },
+    {
+      "head": "pr50",
+      "case": "missing-evidence",
+      "result": "HOLD",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "c0ca549df01aa54b99898a2415b5a384b591c25edfe432f917b09bf77bd1c2f5",
+      "retained_export": true
+    },
+    {
+      "head": "pr50",
+      "case": "candidate-approval",
+      "result": "PASS",
+      "human_decision": "NOT_PERFORMED",
+      "plan_sha256": "492090f1ac19e2c8e2cd3fd9590d65430e71f071c489e9c8c78676a786ec1afc",
+      "context_sha256": "70151489a71cfa7ec9f82e57ea4a4821cf8460d1adf196d9c7bc4c5b932a09ac",
+      "retained_export": true
+    }
+  ],
+  "layout_fix_runtime_sha256": {
+    "approval_control_demo.py": "998343aa72ac4ac7323f9941a95801a69e94514771bd615f8ff1cb954aa6278f",
+    "reviewer_output.py": "6865c85f5e71a40ceaf409ba07a456f94e832007c7a2aecde71875fdf293327a",
+    "demo.py": "24810922bc1b6b3c8c1ecc991600027b7459a299f1268ac9a74603142ba5df39"
+  },
+  "layout_fix_supplied_cases": [
+    {
+      "case": "baseline",
+      "result": "PASS",
+      "result_unchanged": true,
+      "inputs_unchanged": true
+    },
+    {
+      "case": "changed-rule",
+      "result": "FAIL",
+      "result_unchanged": true,
+      "inputs_unchanged": true
+    },
+    {
+      "case": "changed-evidence",
+      "result": "FAIL",
+      "result_unchanged": true,
+      "inputs_unchanged": true
+    },
+    {
+      "case": "missing-evidence",
+      "result": "HOLD",
+      "result_unchanged": true,
+      "inputs_unchanged": true
+    },
+    {
+      "case": "candidate-approval",
+      "result": "PASS",
+      "result_unchanged": true,
+      "inputs_unchanged": true
+    }
+  ],
+  "browser": {
+    "name": "Chromium",
+    "version": "154.0.8037.57",
+    "transport": "HTTP, loopback only; no file policy changes",
+    "html_files": 19,
+    "href_occurrences": 266,
+    "original_source_download_matches": true,
+    "artifacts_unchanged": true,
+    "page_errors": [],
+    "external_requests": [],
+    "server_stopped": true,
+    "narrow_layout_before": {
+      "viewport": 390,
+      "document_scroll_width": 641
+    },
+    "layout_after": [
+      {
+        "path": "review.html",
+        "viewport": 1440,
+        "dimensions": {
+          "client": 1440,
+          "scroll": 1440
+        }
+      },
+      {
+        "path": "transaction-TX-SYNTHETIC-REPAIR.html",
+        "viewport": 1440,
+        "dimensions": {
+          "client": 1440,
+          "scroll": 1440
+        }
+      },
+      {
+        "path": "transaction-TX-SYNTHETIC-SELF-AUTHORIZATION.html",
+        "viewport": 1440,
+        "dimensions": {
+          "client": 1440,
+          "scroll": 1440
+        }
+      },
+      {
+        "path": "supplied-cases/missing-evidence/review.html",
+        "viewport": 1440,
+        "dimensions": {
+          "client": 1440,
+          "scroll": 1440
+        }
+      },
+      {
+        "path": "review.html",
+        "viewport": 390,
+        "dimensions": {
+          "client": 390,
+          "scroll": 390
+        }
+      },
+      {
+        "path": "transaction-TX-SYNTHETIC-REPAIR.html",
+        "viewport": 390,
+        "dimensions": {
+          "client": 390,
+          "scroll": 390
+        }
+      },
+      {
+        "path": "transaction-TX-SYNTHETIC-SELF-AUTHORIZATION.html",
+        "viewport": 390,
+        "dimensions": {
+          "client": 390,
+          "scroll": 390
+        }
+      },
+      {
+        "path": "supplied-cases/missing-evidence/review.html",
+        "viewport": 390,
+        "dimensions": {
+          "client": 390,
+          "scroll": 390
+        }
+      },
+      {
+        "path": "review.html",
+        "viewport": 320,
+        "dimensions": {
+          "client": 320,
+          "scroll": 320
+        }
+      },
+      {
+        "path": "transaction-TX-SYNTHETIC-REPAIR.html",
+        "viewport": 320,
+        "dimensions": {
+          "client": 320,
+          "scroll": 320
+        }
+      },
+      {
+        "path": "transaction-TX-SYNTHETIC-SELF-AUTHORIZATION.html",
+        "viewport": 320,
+        "dimensions": {
+          "client": 320,
+          "scroll": 320
+        }
+      },
+      {
+        "path": "supplied-cases/missing-evidence/review.html",
+        "viewport": 320,
+        "dimensions": {
+          "client": 320,
+          "scroll": 320
+        }
+      }
+    ]
+  },
+  "limits": [
+    "No Mac execution or diagnosis of the reported Mac startup error.",
+    "No new Windows execution; Windows-only junction case skipped locally.",
+    "PR48 existing Ubuntu/Windows CI was read; no CI was started.",
+    "Optional pytest suite unrun because pytest is absent; no installation. Existing jsonschema 4.26.0 retrosynthesis demonstration passed.",
+    "Not installation, live worker exchange, provider execution, actual human acceptance or independent assurance.",
+    "No merge or base-branch transition performed."
+  ]
+}
