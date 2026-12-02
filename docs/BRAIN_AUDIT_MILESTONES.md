@@ -1,0 +1,58 @@
+# Triadic Brain for small-organization control review
+
+**Thesis:** Small organizations should be able to define the criteria their
+AI-assisted internal-control checks apply, inspect the sources, exceptions and
+missing evidence, see a separate challenge to the work, and retain an attributable
+human decision without having to outsource their judgment.
+
+Control Anchor is the control and review surface in the Triadic Brain Workbench.
+The Brain is designed to apply the organization's supported criteria to evidence
+it is allowed to use, then return a result that someone can question and correct.
+The software supports human review. It does not issue a compliance opinion,
+certify a control or grant approval.
+
+## Try the control loop today
+
+Use the [supplied-input equipment-loan example](SMALL_ORG_CONTROL_REVIEW.md#run-a-control-and-evidence-you-supply)
+to check whether a fictional item was returned on or before its authorized due
+date. Use a fresh output directory for each case.
+
+| Change | Return date | Due date | Expected check |
+| --- | --- | --- | --- |
+| Baseline | February 9, 2027 | February 9, 2027 | PASS |
+| Change the evidence only | February 10, 2027 | February 9, 2027 | FAIL |
+| Change the applicable due date only | February 9, 2027 | February 8, 2027 | FAIL |
+| Remove the return date | Not supplied | February 9, 2027 | HOLD |
+
+These are fictional inputs, not authority to change a deadline. In every case the
+same date comparison applies. The software reports whether the supplied facts
+meet that check, conflict with it, or leave it unresolved. It retains the exact
+supplied plan and evidence for inspection. A missing fact is not silently treated
+as a failure. An unsupported rule is rejected rather than guessed. With
+`--output` you can reopen the report and see the human decision marked as not
+performed. [Validation and limits](../VALIDATION.md) explain the scope of the
+public tests.
+
+## Development milestones and evidence
+
+| Milestone | What exists and what is still open |
+| --- | --- |
+| **Reproduce locally in this repository** | Supply a supported, structured rule and synthetic evidence; inspect the resulting PASS, FAIL or HOLD alongside the original inputs. The separate [offline reviewer demo](../README.md#what-this-repository-demonstrates-today) shows evidence-linked records, an example correction and scripted review. Neither route calls a model or records genuine human acceptance. |
+| **Reported controlled Brain integration, outside this repository** | Across two different fictional goals, controlled tests passed selected prior context from Atlas to a separately authenticated worker under an explicit grant, then evaluated the returned contribution separately. Wrong-recipient and revoked-grant paths refused, and retained work reopened in a fresh process without replay. The model replies, chosen steps and review were scripted. This shows delivery and control behavior under those conditions, not that a live model chose a better action. Export of the retained Atlas comparison was not demonstrated. |
+| **Next proof, not yet established** | Use the source-running Workbench with differently stated goals and changing evidence under stable controls. Observe whether a live worker uses selected context to take a different permitted action when it helps, stops or asks when no permitted option remains, and leaves evidence checked by a distinct reviewer. Measure throughput separately from correctness. Actual human acceptance and installed Brain behavior still need their own evidence. |
+
+## What fellowship support would help build and test
+
+A practical next step is independent stress testing with small-organization
+practitioners. Let each organization choose a familiar procedure and adopt its
+own criteria, run the checks on synthetic or explicitly authorized evidence, and
+have people inspect what the system flagged, missed or could not decide.
+Fellowship support could help test safe, traceable operation through real
+Workbench runs, refusal and restart checks, and separate release qualification. Record counterexamples and
+corrections rather than treating a green software check as assurance. Publish
+reusable examples and evidence limits so another organization can judge whether
+the approach fits its work. This is a proposed pilot and evaluation, not a claim
+of partners, adoption, release readiness or audited operating effectiveness.
+
+See the [whole-system vision](TRIADIC_BRAIN_VISION.md) and the
+[public-versus-proposed function map](brain-map/README.md) for broader scope.

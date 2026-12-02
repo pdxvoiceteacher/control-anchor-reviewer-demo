@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "892c98425329797591e582528a3a7935ebd8683e7cabddbd3c346c763c430e84",
+      "candidate_sha256": "2c875d11ac7c96ea1a0dbeb06436b22385604eb911283ceb6ea8dd15cfe9e465",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 39557,
+      "bytes": 40869,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1219,7 +1219,8 @@
         }
       ],
       "brain_map_navigation_2026_11_03": "Prominent static SVG, individual family links and local self-contained explorer. Existing body and historical metadata preserved; no runtime or rights change.",
-      "reviewer_experience_2026_11_28": "Checked generated parents; exact supplied input retention; distinct software verification, original evidence and human decision presentation. Extracted engine unchanged."
+      "reviewer_experience_2026_11_28": "Checked generated parents; exact supplied input retention; distinct software verification, original evidence and human decision presentation. Extracted engine unchanged.",
+      "small_org_audit_thesis_2026_12_02": "AI-assisted documentation: small-organization control thesis and links to synthetic public exercise and scoped milestones. No runtime changes or new release claim."
     },
     {
       "path": "tests/test_component.py",
@@ -3662,6 +3663,21 @@
       "publication_review": "OWNER_AUTHORIZED_SCOPED_PUBLIC_PATCH_PENDING_REVIEW",
       "candidate_sha256": "c380a230ebef9333b7d217060bf281049e35fe18fe09f47598b496bfcf43c4d4",
       "bytes": 5881
+    },
+    {
+      "path": "docs/BRAIN_AUDIT_MILESTONES.md",
+      "origin": "NEW_PUBLIC_SAFE_PLANNING_SUMMARY",
+      "source_basis_paths": [
+        "README.md",
+        "VALIDATION.md",
+        "docs/SMALL_ORG_CONTROL_REVIEW.md",
+        "docs/TRIADIC_BRAIN_VISION.md"
+      ],
+      "modifications": "AI-assisted account of public demo, reported controlled integration and proposed fellowship work. No private source, identifiers or records included.",
+      "license": "No new license grant; existing rights and notices preserved.",
+      "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_DRAFT_FOR_REVIEW",
+      "candidate_sha256": "2ecdc641d04a8c123cb53b783ebeb876a52e61362604c3b8e4f086cb69e18ecb",
+      "bytes": 4546
     }
   ],
   "dependency_closure": {
