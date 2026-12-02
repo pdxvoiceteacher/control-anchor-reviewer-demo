@@ -4,6 +4,27 @@ An offline Python demonstration of evidence provenance, human-authorized review,
 
 **Humans and AI-assisted contributors are welcome.** Help reproduce results, find counterexamples, improve accessibility, review translations or test a bounded design hypothesis. Start with [contribution opportunities](CONTRIBUTING.md#humans-and-ai-assisted-contributors), [agent working instructions](AGENTS.md), or the [compact reading index](llms.txt). Contributions require an authorized operator and normal project review.
 
+## Small organizations should be able to audit on their own terms
+
+**Our thesis:** A small organization should be able to define the criteria for
+AI-assisted internal-control testing, see what evidence was used and what is
+missing, inspect a separate challenge, and keep the human decision. It should
+not have to hand over its judgment to use the software.
+
+1. **Try it.** Run the [offline equipment-loan exercise](docs/SMALL_ORG_CONTROL_REVIEW.md#run-a-control-and-evidence-you-supply)
+   with fictional records. See which inputs the check used.
+2. **Challenge it.** Change the authorized due date, change the observed return
+   date, or omit the return record. The same check can return PASS, FAIL or HOLD.
+   These are advisory check outcomes, not audit assurance.
+3. **Tell us what evidence is missing.** Use [public Issues](https://github.com/pdxvoiceteacher/control-anchor-reviewer-demo/issues)
+   to share a fictional counterexample or tell us what you'd need to see to trust
+   the check. Do not post real audit records, personal data or credentials.
+
+[See the Brain development milestones](docs/BRAIN_AUDIT_MILESTONES.md) for
+what runs here, what has been tested with scripted AI replies in development,
+and how fellowship support could help stress-test and qualify the system
+for a traceable release.
+
 ## Explore the Brain
 
 [![The Triadic Brain: nine function families, with public-demo code, reported development and proposed design clearly separated. Open the family directory for code links and limitations.](docs/brain-map/brain-map.svg)](docs/brain-map/README.md)
