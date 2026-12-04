@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "2c875d11ac7c96ea1a0dbeb06436b22385604eb911283ceb6ea8dd15cfe9e465",
+      "candidate_sha256": "0afaea446fa433c1e1eea1d996001f7726b519e440587d8c0405f93fd5c7ce27",
       "origin": "ADAPTED",
       "source_basis_paths": [],
-      "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes.",
+      "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 40869,
+      "bytes": 40992,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -3678,6 +3678,16 @@
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_DRAFT_FOR_REVIEW",
       "candidate_sha256": "2ecdc641d04a8c123cb53b783ebeb876a52e61362604c3b8e4f086cb69e18ecb",
       "bytes": 4546
+    },
+    {
+      "path": "docs/TESTING_PROGRESS_2026-12-04.md",
+      "origin": "NEW",
+      "source_basis_paths": [],
+      "modifications": "Plain-language development test summary; no private materials copied.",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TEST_SUMMARY",
+      "candidate_sha256": "635e6fc6db30904a33666dd76e3e7df582710e6f954fa5b5c17cf7a61301c338",
+      "bytes": 3490
     }
   ],
   "dependency_closure": {

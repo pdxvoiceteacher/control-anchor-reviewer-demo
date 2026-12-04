@@ -20,6 +20,8 @@ not have to hand over its judgment to use the software.
    to share a fictional counterexample or tell us what you'd need to see to trust
    the check. Do not post real audit records, personal data or credentials.
 
+**December 4 testing update:** [What passed, what failed, and what remains to test](docs/TESTING_PROGRESS_2026-12-04.md).
+
 [See the Brain development milestones](docs/BRAIN_AUDIT_MILESTONES.md) for
 what runs here, what has been tested with scripted AI replies in development,
 and how fellowship support could help stress-test and qualify the system
