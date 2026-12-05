@@ -20,6 +20,8 @@ not have to hand over its judgment to use the software.
    to share a fictional counterexample or tell us what you'd need to see to trust
    the check. Do not post real audit records, personal data or credentials.
 
+**[Explore the interactive Brain tech tree](docs/BRAIN_TECH_TREE.html).** Download and open the HTML in a browser to expand the public milestones. No model or account is required.
+
 **December 4 testing update:** [What passed, what failed, and what remains to test](docs/TESTING_PROGRESS_2026-12-04.md).
 
 [See the Brain development milestones](docs/BRAIN_AUDIT_MILESTONES.md) for

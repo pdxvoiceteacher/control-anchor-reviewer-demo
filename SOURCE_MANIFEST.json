@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "0afaea446fa433c1e1eea1d996001f7726b519e440587d8c0405f93fd5c7ce27",
+      "candidate_sha256": "7cf4f713e84a76904db9dd8a1a9c00af237123ffc5086097c0a7ab4dc8b6be1a",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 40992,
+      "bytes": 41173,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -3688,6 +3688,16 @@
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TEST_SUMMARY",
       "candidate_sha256": "ab4090177fbfaad84bf98ec7e0ba1c33dac73881efe6338a364ed651000610b1",
       "bytes": 5036
+    },
+    {
+      "path": "docs/BRAIN_TECH_TREE.html",
+      "origin": "NEW",
+      "source_basis_paths": [],
+      "modifications": "Interactive model-free public progress map based on already published evidence; no private source copied.",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
+      "candidate_sha256": "bfe6a980358a12f55dc6e7a883e5f15dcce4ae61de1bd0b1c76b4cfc0e79a05d",
+      "bytes": 10846
     }
   ],
   "dependency_closure": {
