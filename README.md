@@ -20,7 +20,7 @@ not have to hand over its judgment to use the software.
    to share a fictional counterexample or tell us what you'd need to see to trust
    the check. Do not post real audit records, personal data or credentials.
 
-**[Explore the interactive Brain tech tree](docs/BRAIN_TECH_TREE.html).** Download and open the HTML in a browser to expand the public milestones. No model or account is required.
+**[Explore the interactive Brain Constellation](docs/BRAIN_CONSTELLATION.html).** Download the HTML and open it in a browser to click stars, rotate, zoom, pan, follow connections, or filter the branch index. The [live Constellation and Tech Tree](https://www.ultraverbaluxmentis.org/triadic-brain) and the [offline Tech Tree](docs/BRAIN_TECH_TREE.html) are read-only. No model or account is required.
 
 **December 4 testing update:** [What passed, what failed, and what remains to test](docs/TESTING_PROGRESS_2026-12-04.md).
 
