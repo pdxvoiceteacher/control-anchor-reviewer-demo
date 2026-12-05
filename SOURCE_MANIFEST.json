@@ -3702,11 +3702,11 @@
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "a2fd3405a3db73fe361eb077ef9bdc9312c1ae968b7b6520515d45249a60a86a",
-      "bytes": 59168,
+      "candidate_sha256": "c377e872b7c4f38ce07a1ffe8c422f0821966e5bfccba5c880b1327df9bebabf",
+      "bytes": 111404,
       "origin": "NEW",
       "source_basis_paths": [],
-      "modifications": "Public interactive navigation built from the public demo and existing public progress explanations; no private records, write permissions or runtime behavior.",
+      "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_READ_ONLY_PUBLIC_CONSTELLATION"
     }
