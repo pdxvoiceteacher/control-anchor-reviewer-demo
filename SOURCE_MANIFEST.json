@@ -3693,11 +3693,11 @@
       "path": "docs/BRAIN_TECH_TREE.html",
       "origin": "NEW",
       "source_basis_paths": [],
-      "modifications": "Interactive model-free public progress map based on already published evidence; no private source copied.",
+      "modifications": "Interactive model-free public tech tree and optional read-only zoomable Orb, based on already public evidence; no private source copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
-      "candidate_sha256": "bfe6a980358a12f55dc6e7a883e5f15dcce4ae61de1bd0b1c76b4cfc0e79a05d",
-      "bytes": 10846
+      "candidate_sha256": "b813dee97cea57d4670bd258bd82996b9a64356a949e40d0549570502aef56fa",
+      "bytes": 15588
     }
   ],
   "dependency_closure": {
