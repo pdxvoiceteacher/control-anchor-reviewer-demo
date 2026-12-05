@@ -20,8 +20,6 @@ not have to hand over its judgment to use the software.
    to share a fictional counterexample or tell us what you'd need to see to trust
    the check. Do not post real audit records, personal data or credentials.
 
-**[Explore the interactive Brain Constellation](docs/BRAIN_CONSTELLATION.html).** Download the HTML and open it in a browser to click stars, rotate, zoom, pan, follow connections, or filter the branch index. The [live Constellation and Tech Tree](https://www.ultraverbaluxmentis.org/triadic-brain) and the [offline Tech Tree](docs/BRAIN_TECH_TREE.html) are read-only. No model or account is required.
-
 **December 4 testing update:** [What passed, what failed, and what remains to test](docs/TESTING_PROGRESS_2026-12-04.md).
 
 [See the Brain development milestones](docs/BRAIN_AUDIT_MILESTONES.md) for
@@ -32,6 +30,12 @@ for a traceable release.
 ## Explore the Brain
 
 [![The Triadic Brain: nine function families, with public-demo code, reported development and proposed design clearly separated. Open the family directory for code links and limitations.](docs/brain-map/brain-map.svg)](docs/brain-map/README.md)
+
+### Interactive Brain Constellation
+
+**[Open the live Brain Constellation ↗](https://www.ultraverbaluxmentis.org/triadic-brain#uvlm-constellation)** · [HTML file for offline use](docs/BRAIN_CONSTELLATION.html)
+
+Click any node to explore its connections and evidence. Choose **Orb** to rotate, zoom, or pan. The public map is read-only. GitHub shows the HTML source; use **Download raw file** to open it locally.
 
 **Choose a section:** [01 Evidence & custody](docs/brain-map/README.md#evidence) · [02 Controls & authority](docs/brain-map/README.md#controls) · [03 Review & correction](docs/brain-map/README.md#review) · [04 Grounding & analysis](docs/brain-map/README.md#grounding) · [05 Evaluation & posture](docs/brain-map/README.md#evaluation) · [06 Workbench & providers](docs/brain-map/README.md#interface) · [07 Continuity & memory](docs/brain-map/README.md#continuity) · [08 Community compute](docs/brain-map/README.md#community) · [09 Learning & research](docs/brain-map/README.md#research)
 
