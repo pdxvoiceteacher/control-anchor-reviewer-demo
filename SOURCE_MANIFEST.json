@@ -3686,8 +3686,8 @@
       "modifications": "Plain-language development test summary; no private materials copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TEST_SUMMARY",
-      "candidate_sha256": "635e6fc6db30904a33666dd76e3e7df582710e6f954fa5b5c17cf7a61301c338",
-      "bytes": 3490
+      "candidate_sha256": "ab4090177fbfaad84bf98ec7e0ba1c33dac73881efe6338a364ed651000610b1",
+      "bytes": 5036
     }
   ],
   "dependency_closure": {

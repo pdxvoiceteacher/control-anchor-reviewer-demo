@@ -63,3 +63,29 @@ assurance or compliance opinion. A planned interface improvement is an optional
 guided setup in the web Workbench, so users can work through a rule in plain
 language, see how the software interpreted it, and review it before activation.
 That wizard is not available in this demo.
+
+## Evidence capture and independent verification
+
+The Workbench is being designed to record operations before an auditor decides
+what to sample. Authorized reviewers should be able to inspect the protected
+raw record behind a finding, not rely on an AI saying an action occurred. A
+fingerprint can verify bytes against a trusted reference; it does not prove
+that all operations were observed or that a finding is correct.
+
+Two separate source-level development checks advanced this design:
+
+- **Raw capture:** 216 local checks passed across the provider transport and
+  capture contracts, including complete and interrupted fictional responses.
+  The existing protected capture preserves the response bytes and SHA-256
+  binding; the change adds a bounded index of observed chunk lengths. This
+  did not verify end-to-end archive or reviewer access on that revision.
+- **Independent verification:** 42 controlled verifier and legacy checks
+  passed, followed by 11 checks with an additional guard. Where an observation
+  can be bound to an exact receipt, the verifier links them; it does not hide
+  unmatched events or infer what happened during an observation outage.
+  The controlled witness did not establish cryptographic host identity.
+
+These are separate development results, not an installed, live-model or
+end-to-end qualification. This public demo remains offline and model-free.
+We welcome a fictional counterexample or a reviewer scenario that would help
+us detect missing evidence. Please do not post private records or credentials.
