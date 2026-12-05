@@ -3702,8 +3702,8 @@
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "262be64fd422d703e14b4049f8b7a1a1914dec28e723a417f532d79e3582b0bd",
-      "bytes": 111061,
+      "candidate_sha256": "93d4e02359ec128c31c20787ce3df719b62a073471fd5c977c7868e7d8878daf",
+      "bytes": 112524,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
