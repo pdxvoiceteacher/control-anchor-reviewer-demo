@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "7cf4f713e84a76904db9dd8a1a9c00af237123ffc5086097c0a7ab4dc8b6be1a",
+      "candidate_sha256": "30c968c4b09ca3c7d53272982253016d3f29c7e5d693454d400f264196c36e43",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 41173,
+      "bytes": 41394,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1220,7 +1220,8 @@
       ],
       "brain_map_navigation_2026_11_03": "Prominent static SVG, individual family links and local self-contained explorer. Existing body and historical metadata preserved; no runtime or rights change.",
       "reviewer_experience_2026_11_28": "Checked generated parents; exact supplied input retention; distinct software verification, original evidence and human decision presentation. Extracted engine unchanged.",
-      "small_org_audit_thesis_2026_12_02": "AI-assisted documentation: small-organization control thesis and links to synthetic public exercise and scoped milestones. No runtime changes or new release claim."
+      "small_org_audit_thesis_2026_12_02": "AI-assisted documentation: small-organization control thesis and links to synthetic public exercise and scoped milestones. No runtime changes or new release claim.",
+      "brain_constellation_2026_12_05": "Adds a link to the read-only public Constellation."
     },
     {
       "path": "tests/test_component.py",
@@ -3698,6 +3699,16 @@
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
       "candidate_sha256": "b813dee97cea57d4670bd258bd82996b9a64356a949e40d0549570502aef56fa",
       "bytes": 15588
+    },
+    {
+      "path": "docs/BRAIN_CONSTELLATION.html",
+      "candidate_sha256": "a2fd3405a3db73fe361eb077ef9bdc9312c1ae968b7b6520515d45249a60a86a",
+      "bytes": 59168,
+      "origin": "NEW",
+      "source_basis_paths": [],
+      "modifications": "Public interactive navigation built from the public demo and existing public progress explanations; no private records, write permissions or runtime behavior.",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "OWNER_REQUESTED_READ_ONLY_PUBLIC_CONSTELLATION"
     }
   ],
   "dependency_closure": {
