@@ -182,7 +182,7 @@ This repository does not establish a deployed distributed network, installed
 provider inference or human acceptance of the full product.
 
 1. **Inspect without running:** read [VALIDATION.md](VALIDATION.md) and the
-   [current retained result summary](validation/2026-10-21-summary.json).
+   [retained 21 October result summary](validation/2026-10-21-summary.json).
 2. **Run locally:** follow [Windows / PowerShell](#run-on-windows--powershell),
    using an existing Python 3.12 runtime and a fresh output directory. The two
    commands are `python -S demo.py --output demo-output` and
