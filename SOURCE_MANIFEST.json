@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "37a3d93399456686a98b1ac95c3b0392f7bebdfe1d9702eccf06d9327ce46e50",
+      "candidate_sha256": "4f74d3bc8ad73b06c41d25925093cda4a546f527c88056747b7a4ea6a1a04f82",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 41411,
+      "bytes": 41657,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -2913,8 +2913,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "dac6343bbf842168d49be8c0a0bbfd45410094fe58e3d67bbc33dcbb62e6f166",
-      "bytes": 6396,
+      "candidate_sha256": "6680ed06e7993ff7d6303051349823564d0e223d418da12be352bd5a4b360f64",
+      "bytes": 7830,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -3709,6 +3709,26 @@
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_READ_ONLY_PUBLIC_CONSTELLATION"
+    },
+    {
+      "path": "ucc_custody_demo.py",
+      "candidate_sha256": "6d6a9d2e35a450fad3f1a1598ff925a47cc98fbceb0f3e335134920611ead432",
+      "bytes": 6478,
+      "origin": "NEW",
+      "source_basis_paths": [],
+      "modifications": "Synthetic UCC-to-custody handoff demonstration using public implementations only. AI-assisted under owner instruction; no native integration or operational acceptance claim.",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "SCOPED_SYNTHETIC_PUBLIC_DEMO_REVIEWED"
+    },
+    {
+      "path": "tests/test_subsystem_handoff_demo.py",
+      "candidate_sha256": "b27565ec0f51c3bdcd532bd98ba415b3b5c05bd1fb9c19532ed4de82c8cc085d",
+      "bytes": 3667,
+      "origin": "NEW",
+      "source_basis_paths": [],
+      "modifications": "Standard-library execution checks for the synthetic public handoff. AI-assisted under owner instruction; no native integration or operational acceptance claim.",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "SCOPED_SYNTHETIC_PUBLIC_DEMO_REVIEWED"
     }
   ],
   "dependency_closure": {

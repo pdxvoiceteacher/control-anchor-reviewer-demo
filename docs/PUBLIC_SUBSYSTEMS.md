@@ -61,6 +61,33 @@ upstream precision test does not modify the import path. The documented full
 discovery command already loads the public package through the demo tests.
 See [validation](../VALIDATION.md#ucc-public-extraction-3-november-2026).
 
+## Hands-on demo 01: UCC result to custody
+
+This [small runnable handoff](../ucc_custody_demo.py) connects two public
+subsystems without requiring special hardware, a model, a browser, an account, or
+extra Python packages. It does not replace the existing end-to-end reviewer demo.
+
+```text
+python -S -B ucc_custody_demo.py
+python -S -B ucc_custody_demo.py --case missing --json
+```
+
+Start with a fictional cost total. The UCC engine checks three cases under the
+same plan: 25.00 + 15.00 matches 40.00 (**PASS**), differs from 40.01 (**FAIL**),
+or cannot be checked because the total is absent (**HOLD**). The demo passes
+each exact UCC receipt to the existing local capture route as supplied content.
+The existing read-only transaction report reopens the source and receipt;
+the demo compares the bytes and checks the custody event that binds their
+digests. You can see the case, result and human review state in one screen.
+Use `--json` for the exact digests and UCC input bindings.
+
+The harness makes the connection explicitly: it does not show that the full
+Workbench wires these modules together natively. The receipt is not a
+platform-authored control observation, the source is synthetic, and nobody
+approves, decides, or seals a package. The run uses a temporary store and
+removes it when done. Use the [full local reviewer demo](../demo.py) separately
+to explore finalization and package verification under scripted review.
+
 ## How accepted source reaches this repository
 
 1. Select an exact accepted development commit and the component's real consumer.
