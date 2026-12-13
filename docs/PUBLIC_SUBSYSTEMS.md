@@ -5,6 +5,8 @@ It is not a mirror of the private repository or a distribution of the full produ
 Completed, reviewed components can be useful and independently inspectable before
 the complete installed workflow is qualified.
 
+[December 13 development progress](BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md) explains what was demonstrated outside this public repository and how the subsystem demos will be joined.
+
 ## Included today
 
 | Component | Public entry point | What is demonstrated | Boundary |

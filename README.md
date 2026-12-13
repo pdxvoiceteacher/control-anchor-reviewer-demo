@@ -46,6 +46,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[December 13 development update](docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md):** The public demo is still model-free. Private development captured one real response from a local model on one computer and verified that saved record without calling the model again. Separately, a controlled run used fictional evidence to prove the reviewer handoff and private Atlas advisory preview. Neither result proves a live Sophia model judgment, installed operation, a two-device run, or the full Brain.
+
 - **Runnable in the public repo:** [Control check and evidence readback](docs/PUBLIC_SUBSYSTEMS.md#hands-on-demo-01-ucc-result-to-custody). Try a match, a mismatch, or a missing record.
 - **Running in controlled Windows development:** Guided Setup retains a new policy, links an editable draft to its source, and requires a separate adoption decision. The provider reply was scripted. Live drafting and public installation are not verified.
 - **Running in controlled development:** The audit view distinguishes a declared start that was not observed, an admitted request, and a request cancelled before dispatch. The exact cancellation receipt reopened without a model call. This does not establish work completion or capture of all work.

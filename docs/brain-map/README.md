@@ -1,5 +1,7 @@
 # Explore the Triadic Brain
 
+[Current development progress and joined-demo plan](../BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md). The graphical inventory below retains its original evidence snapshot.
+
 [Back to the front page](../../README.md) · [Detailed product crosswalk](../PRODUCT_MAP.md)
 
 ![Techno brain with nine numbered function families; equivalent descriptions and links follow.](brain-map.svg)
