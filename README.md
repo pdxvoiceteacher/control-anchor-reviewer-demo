@@ -44,6 +44,14 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ## Public subsystems
 
+### What runs today
+
+- **Runnable in the public repo:** [Control check and evidence readback](docs/PUBLIC_SUBSYSTEMS.md#hands-on-demo-01-ucc-result-to-custody). Try a match, a mismatch, or a missing record.
+- **Running in controlled Windows development:** Guided Setup retains a new policy, links an editable draft to its source, and requires a separate adoption decision. The provider reply was scripted. Live drafting and public installation are not verified.
+- **Running in controlled development:** The audit view distinguishes a declared start that was not observed, an admitted request, and a request cancelled before dispatch. The exact cancellation receipt reopened without a model call. This does not establish work completion or capture of all work.
+
+[See these evidence levels on the live Brain map](https://www.ultraverbaluxmentis.org/triadic-brain#uvlm-constellation). The controlled development demos above are not yet public downloads.
+
 **[Run subsystem demo 01: control check to custody](docs/PUBLIC_SUBSYSTEMS.md#hands-on-demo-01-ucc-result-to-custody).** See a match, a discrepancy and a missing input, then reopen exactly what was recorded. No model or extra packages required.
 
 **New: [retained-hypothesis comparison](docs/RETROSYNTHESIS_COMPONENT.md)** includes the real Coherence grounding and Sophia reconstruction consumers, their complete import closure and exact tests. The optional synthetic demo requires jsonschema 4.26.0; it performs no memory write, grant authentication or model call.
