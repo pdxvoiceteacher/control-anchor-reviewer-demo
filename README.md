@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 **[December 13 development update](docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md):** The public demo is still model-free. Private development captured one real response from a local model on one computer and verified that saved record without calling the model again. Separately, a controlled run used fictional evidence to prove the reviewer handoff and private Atlas advisory preview. Neither result proves a live Sophia model judgment, installed operation, a two-device run, or the full Brain.
 
+**[December 15 live Home development check](docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-15.md).** On one Windows development machine, Home captured one live local-model reply for a fictional reconciliation, independently flagged the mismatch, verified the export, and reopened the same record without another request. The model’s answer was internally inconsistent. Sophia returned HOLD and human review remained pending. The public demo remains model-free.
+
 - **Runnable in the public repo:** [Control check and evidence readback](docs/PUBLIC_SUBSYSTEMS.md#hands-on-demo-01-ucc-result-to-custody). Try a match, a mismatch, or a missing record.
 - **New in controlled development:** One fictional reconciliation now reaches intake, separate scripted review, and verified evidence export in the same run. The records agree, but mismatched currencies and missing approval still keep the trade on hold.
 - **Running in controlled Windows development:** Guided Setup retains a new policy, links an editable draft to its source, and requires a separate adoption decision. The provider reply was scripted. Live drafting and public installation are not verified.

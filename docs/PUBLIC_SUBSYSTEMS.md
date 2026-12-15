@@ -7,6 +7,8 @@ the complete installed workflow is qualified.
 
 [December 13 development progress](BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md) explains what was demonstrated outside this public repository and how the subsystem demos will be joined.
 
+**[December 15 live Home development check](BRAIN_DEVELOPMENT_PROGRESS_2026-12-15.md).** On one Windows development machine, Home captured one live local-model reply for a fictional reconciliation, independently flagged the mismatch, verified the export, and reopened the same record without another request. The model’s answer was internally inconsistent. Sophia returned HOLD and human review remained pending. The public demo remains model-free.
+
 ## Included today
 
 | Component | Public entry point | What is demonstrated | Boundary |
