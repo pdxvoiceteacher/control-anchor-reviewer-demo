@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "c231612495f3a5771c1304abcb33db0d310eebb504fc13d1db3c84deafd511b0",
+      "candidate_sha256": "224083f1fd4bda1815d402c5818da4bc42eaa6ced1fb60fd59770cf57b9c6302",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 43818,
+      "bytes": 44271,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -2915,8 +2915,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "9cd197f70c5a4b4a5997f509c938aa313295e0517939918f5254890c37b2f8cd",
-      "bytes": 8466,
+      "candidate_sha256": "d980f106008fe16077ec284103cbab26558ca5bb8dcbc6f9771c056c9da85180",
+      "bytes": 8914,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -3680,8 +3680,8 @@
       "modifications": "AI-assisted account of public demo, reported controlled integration and proposed fellowship work. No private source, identifiers or records included.",
       "license": "No new license grant; existing rights and notices preserved.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_DRAFT_FOR_REVIEW",
-      "candidate_sha256": "81a2938c26e680bbc9a290048268ea676207c9b1f6d3335e5f4fc33c29b58db9",
-      "bytes": 5502,
+      "candidate_sha256": "37928059ae94ddd0fc80ac3557b4306486db88b3ddf1ac379678359f367de556",
+      "bytes": 5950,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
     },
     {
@@ -3701,14 +3701,14 @@
       "modifications": "Interactive model-free public tech tree and optional read-only zoomable Orb, based on already public evidence; no private source copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
-      "candidate_sha256": "6956eee1607587a23cbf8f83a68d8ac7cda356df02b2932410beab26c8991644",
-      "bytes": 16743,
+      "candidate_sha256": "f823402f036f9525e71312d3adf8bdd9380e9ace19085a3805b7e8007ad31009",
+      "bytes": 17247,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "5638c8fa0ef1985ecd6bae0c7757528a854d1091dd695897c1965b585d880a7a",
-      "bytes": 114538,
+      "candidate_sha256": "93e504cd2b49523cfe4ce0d00490adc735245b6a35fe9381785a1b4f1fde0c38",
+      "bytes": 115042,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
@@ -3748,8 +3748,8 @@
     },
     {
       "path": "docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-15.md",
-      "candidate_sha256": "fb23fa026d4f4f526d6febfda0a871bd01bbb461144a2688c733e3636dd3f785",
-      "bytes": 1704,
+      "candidate_sha256": "00b7ffe6113854ea29d194e8c5e5796b33c4a12172a4a113b9a7b7e2534ee45c",
+      "bytes": 2243,
       "origin": "NEW_PUBLIC_SAFE_PROGRESS_SUMMARY",
       "source_basis_paths": [],
       "modifications": "AI-assisted public summary of one verified fictional Home development test. No private artifact, input, source, or software release.",

@@ -8,6 +8,10 @@ The workbench kept three things separate: what the model said, what the arithmet
 
 This was a single, source-running Windows development test, not an installed release or a two-device run. The model stopped naturally. The app’s output-token cap was off for this attempt, but the response did not exceed 128 tokens, so operation beyond that threshold was not demonstrated.
 
+## Windows Home: reanalyze a retained reply
+
+In a controlled Windows browser test using fictional data, Home reanalyzed a retained reply without calling a model. It left the original record untouched, saved one separate assessment, and recovered it after a lost acknowledgement without submitting again. Human review stayed pending, with no deadline or default decision. This was a scripted test of a source build, not an installed product test or a completed human review. It was separate from the live local-model reconciliation above.
+
 ## What you can run, and what remains open
 
 The [public control-to-custody demo](PUBLIC_SUBSYSTEMS.md#hands-on-demo-01-ucc-result-to-custody) is unchanged: it runs offline without a model. The [December 13 report](BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md) remains the record of earlier, separate development checks.

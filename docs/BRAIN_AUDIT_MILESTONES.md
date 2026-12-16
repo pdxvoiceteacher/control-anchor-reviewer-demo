@@ -39,6 +39,8 @@ public tests.
 
 **[December 15 live Home development check](BRAIN_DEVELOPMENT_PROGRESS_2026-12-15.md).** On one Windows development machine, Home captured one live local-model reply for a fictional reconciliation, independently flagged the mismatch, verified the export, and reopened the same record without another request. The model’s answer was internally inconsistent. Sophia returned HOLD and human review remained pending. The public demo remains model-free.
 
+**[Windows retained-reply recovery](BRAIN_DEVELOPMENT_PROGRESS_2026-12-15.md#windows-home-reanalyze-a-retained-reply).** In a controlled Windows browser test using fictional data, Home reanalyzed a retained reply without calling a model. It left the original record untouched, saved one separate assessment, and recovered it after a lost acknowledgement without submitting again. Human review stayed pending, with no deadline or default decision.
+
 | Milestone | What exists and what is still open |
 | --- | --- |
 | **Reproduce locally in this repository** | Supply a supported, structured rule and synthetic evidence; inspect the resulting PASS, FAIL or HOLD alongside the original inputs. The separate [offline reviewer demo](../README.md#what-this-repository-demonstrates-today) shows evidence-linked records, an example correction and scripted review. Neither route calls a model or records genuine human acceptance. |
