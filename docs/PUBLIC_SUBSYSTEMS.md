@@ -7,6 +7,8 @@ the complete installed workflow is qualified.
 
 [December 13 development progress](BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md) explains what was demonstrated outside this public repository and how the subsystem demos will be joined.
 
+**[December 18: standalone live Windows Home workflow](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).** One source-running Windows Workbench handled a new fictional inventory request with one local-model call. The rule independently found the discrepancy, the evaluator verified the observation bindings and returned HOLD, and the exported report reopened without resending. Human review stayed pending. This is not an installer or hosted-connector result; this public demo remains model-free.
+
 **[December 15 live Home development check](BRAIN_DEVELOPMENT_PROGRESS_2026-12-15.md).** On one Windows development machine, Home captured one live local-model reply for a fictional reconciliation, independently flagged the mismatch, verified the export, and reopened the same record without another request. The model’s answer was internally inconsistent. Sophia returned HOLD and human review remained pending. The public demo remains model-free.
 
 **[Windows retained-reply recovery](BRAIN_DEVELOPMENT_PROGRESS_2026-12-15.md#windows-home-reanalyze-a-retained-reply).** In a controlled Windows browser test using fictional data, Home reanalyzed a retained reply without calling a model. It left the original record untouched, saved one separate assessment, and recovered it after a lost acknowledgement without submitting again. Human review stayed pending, with no deadline or default decision.
