@@ -27,6 +27,8 @@ what runs here, what has been tested with scripted AI replies in development,
 and how fellowship support could help stress-test and qualify the system
 for a traceable release.
 
+**[Three-minute proof of concept for funders](docs/FUNDING_DEMO.md):** Change the fictional evidence, see the finding change, and verify a separate retained package. The guide pairs the runnable offline demo with the verified live Windows result.
+
 ## Explore the Brain
 
 [![The Triadic Brain: nine function families, with public-demo code, reported development and proposed design clearly separated. Open the family directory for code links and limitations.](docs/brain-map/brain-map.svg)](docs/brain-map/README.md)

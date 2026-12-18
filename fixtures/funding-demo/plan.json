@@ -1,0 +1,17 @@
+{
+  "schema_id": "control-anchor.ucc-plan.v1",
+  "plan_id": "FUNDING-DEMO-STOCK-TOTAL",
+  "version": 1,
+  "steps": [{
+    "id": "STOCK-TOTAL",
+    "title": "Reconcile counted stock to the listed total",
+    "kind": "executable",
+    "phase": "result",
+    "operation": "compare_total",
+    "arguments": {
+      "terms": ["/source/shelf_a", "/source/shelf_b"],
+      "right": "/evidence/listed_total",
+      "tolerance": "0"
+    }
+  }]
+}

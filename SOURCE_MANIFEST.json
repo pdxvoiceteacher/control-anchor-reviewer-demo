@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "224083f1fd4bda1815d402c5818da4bc42eaa6ced1fb60fd59770cf57b9c6302",
+      "candidate_sha256": "5217004d7b39cc3a5834552562dafd5001ef5a236c2cc46e4e171b10559bd117",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 44271,
+      "bytes": 45015,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -2752,8 +2752,8 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "9c2bfd8365fac0257bbfcfffba3584f166b340d3322f8292f0b828578a71e613",
-      "bytes": 10104,
+      "candidate_sha256": "11590247f39c09e40da2b0e41ca23c24c1e8bb2267043a95131b315f4def9a2a",
+      "bytes": 10117,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
     },
     {
@@ -2915,8 +2915,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "d980f106008fe16077ec284103cbab26558ca5bb8dcbc6f9771c056c9da85180",
-      "bytes": 8914,
+      "candidate_sha256": "e493828d59d5215a3c9707651f7d9a568fd641f7e431412bdea29f2cddb1338f",
+      "bytes": 9405,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -3755,6 +3755,34 @@
       "modifications": "AI-assisted public summary of one verified fictional Home development test. No private artifact, input, source, or software release.",
       "license": "No new license grant; existing rights and notices preserved.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_PROGRESS_SCOPE_ONLY"
+    },
+    {
+      "path": "docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md",
+      "candidate_sha256": "82d43cd043e34bb17f3101a5913fcbe6cb25e61768b4c30e33ea89cf0b6b4f1e",
+      "bytes": 1510,
+      "description": "New public-safe development summary or funding walkthrough with invented fixture inputs; no private implementation or operational records.",
+      "license": "Existing repository rights and notices preserved."
+    },
+    {
+      "path": "docs/FUNDING_DEMO.md",
+      "candidate_sha256": "6d8ffc7657f20e3a5e44a308754dff3e78ec938d64804145cb6fe108e321a1a2",
+      "bytes": 3224,
+      "description": "New public-safe development summary or funding walkthrough with invented fixture inputs; no private implementation or operational records.",
+      "license": "Existing repository rights and notices preserved."
+    },
+    {
+      "path": "fixtures/funding-demo/plan.json",
+      "candidate_sha256": "0f6cc42d380ec3b4618581770792ed98cbea4cd9b7d15346b53eedbdb484c13b",
+      "bytes": 437,
+      "description": "New public-safe development summary or funding walkthrough with invented fixture inputs; no private implementation or operational records.",
+      "license": "Existing repository rights and notices preserved."
+    },
+    {
+      "path": "fixtures/funding-demo/context.json",
+      "candidate_sha256": "75b0b89eda2b2000995a13f01c72da97ef8b90143a9e40f967a83c0129a862a6",
+      "bytes": 70,
+      "description": "New public-safe development summary or funding walkthrough with invented fixture inputs; no private implementation or operational records.",
+      "license": "Existing repository rights and notices preserved."
     }
   ],
   "dependency_closure": {
