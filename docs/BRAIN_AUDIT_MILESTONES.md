@@ -35,6 +35,8 @@ public tests.
 
 ## Development milestones and evidence
 
+**[December 19 Windows delivery progress](BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md).** Verified Setup launch behavior and prepared the matching package inputs. A compiled installer and clean installation remain open. The [December 18 live Windows workflow](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md) is separate source-running evidence.
+
 **[December 13 progress and joined-demo plan](BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md).** The public demo is still model-free. Private development captured one real response from a local model on one computer and verified that saved record without calling the model again. Separately, a controlled run used fictional evidence to prove the reviewer handoff and private Atlas advisory preview. Neither result proves a live Sophia model judgment, installed operation, a two-device run, or the full Brain.
 
 **[December 15 live Home development check](BRAIN_DEVELOPMENT_PROGRESS_2026-12-15.md).** On one Windows development machine, Home captured one live local-model reply for a fictional reconciliation, independently flagged the mismatch, verified the export, and reopened the same record without another request. The model’s answer was internally inconsistent. Sophia returned HOLD and human review remained pending. The public demo remains model-free.

@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "5217004d7b39cc3a5834552562dafd5001ef5a236c2cc46e4e171b10559bd117",
+      "candidate_sha256": "9aae0041b6589b1f0e3bd9b2f62113e05b09383116dfef61475619539bf5f75a",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 45015,
+      "bytes": 45335,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1222,7 +1222,8 @@
       "reviewer_experience_2026_11_28": "Checked generated parents; exact supplied input retention; distinct software verification, original evidence and human decision presentation. Extracted engine unchanged.",
       "small_org_audit_thesis_2026_12_02": "AI-assisted documentation: small-organization control thesis and links to synthetic public exercise and scoped milestones. No runtime changes or new release claim.",
       "brain_constellation_2026_12_05": "Links the public interactive Constellation directly below the Brain graphic.",
-      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
+      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
+      "windows_delivery_update_2026_12_19": "Public-safe link/readback of controlled Windows development; no runtime, license or installer-release change."
     },
     {
       "path": "tests/test_component.py",
@@ -2732,8 +2733,9 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "381c4feab2a458af2240b77d576434b6c3d44cf0ecd70922db28793727a190ec",
-      "bytes": 9030
+      "candidate_sha256": "9d04f3dc4c85cd4c9956bf9e071ea93f78810b40cee7a3ab5f5e9ca08f376dfa",
+      "bytes": 9300,
+      "windows_delivery_update_2026_12_19": "Render dated progress navigation from map data; original function evidence snapshot unchanged."
     },
     {
       "path": "docs/brain-map/brain-map.svg",
@@ -2752,9 +2754,10 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "11590247f39c09e40da2b0e41ca23c24c1e8bb2267043a95131b315f4def9a2a",
-      "bytes": 10117,
-      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
+      "candidate_sha256": "eb2bafa251947f561bc25bb58b70a1a9c173c0e9c32dc1d6a781acc656c27c9f",
+      "bytes": 10231,
+      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
+      "windows_delivery_update_2026_12_19": "Render dated progress navigation from map data; original function evidence snapshot unchanged."
     },
     {
       "path": "docs/brain-map/explorer.html",
@@ -2773,8 +2776,9 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "0d19a2cf2800b4d179295528677d085199b34dbd1f6f21a346c4a5e9dba4cadf",
-      "bytes": 10150
+      "candidate_sha256": "9d3c1872aaf09b3bff9e80ce83ee8023fbeacdefd62899c37d7f7c711eca8b39",
+      "bytes": 10415,
+      "windows_delivery_update_2026_12_19": "Render dated progress navigation from map data; original function evidence snapshot unchanged."
     },
     {
       "path": "tests/test_brain_map.py",
@@ -2915,14 +2919,15 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "e493828d59d5215a3c9707651f7d9a568fd641f7e431412bdea29f2cddb1338f",
-      "bytes": 9405,
+      "candidate_sha256": "9d47a20d1167d1564dcb6a2b9ea3602cde12dea869a1e65e43b7a7abbe0bfedf",
+      "bytes": 9720,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_AUTHORIZED_BOUNDED_SUBSYSTEM_PROMOTION_EXISTING_RIGHTS_PRESERVED",
-      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
+      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
+      "windows_delivery_update_2026_12_19": "Public-safe link/readback of controlled Windows development; no runtime, license or installer-release change."
     },
     {
       "path": "tests/test_ucc_public.py",
@@ -3680,9 +3685,10 @@
       "modifications": "AI-assisted account of public demo, reported controlled integration and proposed fellowship work. No private source, identifiers or records included.",
       "license": "No new license grant; existing rights and notices preserved.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_DRAFT_FOR_REVIEW",
-      "candidate_sha256": "37928059ae94ddd0fc80ac3557b4306486db88b3ddf1ac379678359f367de556",
-      "bytes": 5950,
-      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
+      "candidate_sha256": "410a6d8b21466f5e2dcfe08fb4e88e7078e0d8b274d0c8fcbd7d63f8971a0508",
+      "bytes": 6287,
+      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
+      "windows_delivery_update_2026_12_19": "Public-safe link/readback of controlled Windows development; no runtime, license or installer-release change."
     },
     {
       "path": "docs/TESTING_PROGRESS_2026-12-04.md",
@@ -3765,10 +3771,11 @@
     },
     {
       "path": "docs/FUNDING_DEMO.md",
-      "candidate_sha256": "6d8ffc7657f20e3a5e44a308754dff3e78ec938d64804145cb6fe108e321a1a2",
-      "bytes": 3224,
+      "candidate_sha256": "1588ec9a983ff9b520766ba74f2d8eebe832f7692164ad9f73d34fd17f31d57e",
+      "bytes": 3435,
       "description": "New public-safe development summary or funding walkthrough with invented fixture inputs; no private implementation or operational records.",
-      "license": "Existing repository rights and notices preserved."
+      "license": "Existing repository rights and notices preserved.",
+      "windows_delivery_update_2026_12_19": "Public-safe link/readback of controlled Windows development; no runtime, license or installer-release change."
     },
     {
       "path": "fixtures/funding-demo/plan.json",
@@ -3782,6 +3789,13 @@
       "candidate_sha256": "75b0b89eda2b2000995a13f01c72da97ef8b90143a9e40f967a83c0129a862a6",
       "bytes": 70,
       "description": "New public-safe development summary or funding walkthrough with invented fixture inputs; no private implementation or operational records.",
+      "license": "Existing repository rights and notices preserved."
+    },
+    {
+      "path": "docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md",
+      "candidate_sha256": "94a30428dc3eec3b45f07eb6abdb9a86685761e1ec579cbaf7ada7b8af65f2f5",
+      "bytes": 2689,
+      "description": "Public-safe bounded Windows development and delivery summary. No private identifiers, code, evidence or new release.",
       "license": "Existing repository rights and notices preserved."
     }
   ],

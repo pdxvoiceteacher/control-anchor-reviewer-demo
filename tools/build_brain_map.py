@@ -25,9 +25,12 @@ def render(data):
         svg.append(f'<g><circle cx="{x}" cy="{y}" r="21" fill="#091525" stroke="{c}" stroke-width="3"/><text x="{x}" y="{y+6}" text-anchor="middle" font-size="17" font-weight="700" fill="{c}">{n:02}</text><rect x="{x-116}" y="{y+29}" width="232" height="46" rx="8" fill="#091525" stroke="#345169"/><text x="{x}" y="{y+48}" text-anchor="middle" font-size="16" fill="#f1f8ff">{html.escape(f["name"])}</text><text x="{x}" y="{y+66}" text-anchor="middle" font-size="11" fill="{c}">{html.escape(LABELS[f["status"]])}</text></g>')
     svg.append('<text x="52" y="711" fill="#c1d2e4" font-size="15">Status is scoped per family, not a completion percentage. Unknown proof stays unknown.</text><text x="52" y="738" fill="#93abc3" font-size="13">PUBLIC SOURCE SNAPSHOT / '+data['reviewed_at']+' · Click through to the family directory.</text></g></svg>')
     svg='\n'.join(svg)+'\n'
+    updates = data.get('development_updates', [])
+    update_links = (' · '.join(f'[{label}]({path})' for label, path in updates) +
+                    '. The graphical inventory below retains its original evidence snapshot.\n\n') if updates else ''
     intro=f'''# Explore the Triadic Brain
 
-[Back to the front page](../../README.md) · [Detailed product crosswalk](../PRODUCT_MAP.md)
+{update_links}[Back to the front page](../../README.md) · [Detailed product crosswalk](../PRODUCT_MAP.md)
 
 ![Techno brain with nine numbered function families; equivalent descriptions and links follow.](brain-map.svg)
 
