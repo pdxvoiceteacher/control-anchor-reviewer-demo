@@ -13,4 +13,6 @@ The public repository still runs the [offline reviewer demo](FUNDING_DEMO.md) wi
 
 **Next milestone:** Build the Windows installer, verify it with its matching app files, and open, close, and reopen Workbench on a clean test system. Then run a new fictional control task and independently verify that the exported evidence reopens without sending the request again.
 
+[Track the seven installer benchmarks](WINDOWS_INSTALLER_TRACKER.md).
+
 [Return to the reviewer demo](../README.md)

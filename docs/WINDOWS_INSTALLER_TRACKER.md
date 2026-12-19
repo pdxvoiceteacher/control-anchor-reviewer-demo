@@ -1,0 +1,23 @@
+# Windows installer benchmark tracker
+
+**Control Anchor: Powered by the Triadic Brain** · Updated December 19, 2026
+
+**1 of 7 benchmarks passed: package verification.** A Windows installer has not been compiled for the current candidate. Earlier tests from source, including the [live local-model workflow](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md), do not establish that the installed product works.
+
+| ID | Benchmark | What earns a pass | Status |
+| --- | --- | --- | --- |
+| I1 | Verify the package inputs | The build revision and generated Setup instructions agree on every file, destination, size, and checksum. | **Passed: package inputs only.** |
+| I2 | Build the installer | The existing Windows compiler produces an executable. Verify it against the tested revision and the application files it needs. | **Next: Windows build pending.** |
+| I3 | Start Setup from the delivered bundle | Launch the actual bundle on clean Windows, reach its Setup screen, and confirm it waits for the user. Cancelling does not install anything. | **Pending.** Source-level launcher checks are complete; packaged Setup was not run. |
+| I4 | Install on clean Windows | Complete Setup with normal Windows consent and verify installed files, access permissions, and the launch shortcut. | **Pending.** |
+| I5 | Launch the installed Workbench | Use the shortcut to open Home from installed files, not a source checkout. No ChatGPT account, tunnel, or bundled model is needed to reach Home. | **Pending.** |
+| I6 | Run a real job and verify its report | Use a fresh fictional control case through installed Home with a compatible live local model. Capture the reply, independently check a discrepancy, and verify the export records the actual settings, findings, and review state. | **Pending.** The source-running live demonstration is separate. |
+| I7 | Reopen and recover | Close and reopen installed Home. Verify the same record and report return without another model call or implied approval; interrupted Setup must not report success. | **Pending.** |
+
+## How we track proof
+
+Each pass records the tested revision, the actual entry point, the observed result, and what remains untested. A passing compile does not count as an installation. A passing installation does not count as a working product until a new job runs, its report can be verified, and the saved result reopens without replay. After a failure, preserve the original result and record what changed before rerunning. User decisions do not time out or turn into default approvals.
+
+**Separate track: optional ChatGPT connection.** The standalone installer does not depend on it. Its proposed guided setup must prove that an authorized fictional record can be read and that access is refused after permission is withdrawn. A connected tunnel by itself does not earn that pass.
+
+The [public reviewer demo](FUNDING_DEMO.md) remains an offline proof of concept and does not distribute the Windows installer. See the [Windows development update](BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md) for prior evidence.

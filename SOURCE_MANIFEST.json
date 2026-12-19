@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "9aae0041b6589b1f0e3bd9b2f62113e05b09383116dfef61475619539bf5f75a",
+      "candidate_sha256": "e15616acf1c67417d8830f9edd7a25ebd8964e9846cd272858c174b9490781df",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 45335,
+      "bytes": 45509,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -3793,10 +3793,17 @@
     },
     {
       "path": "docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md",
-      "candidate_sha256": "94a30428dc3eec3b45f07eb6abdb9a86685761e1ec579cbaf7ada7b8af65f2f5",
-      "bytes": 2689,
+      "candidate_sha256": "301f579a0b298d9dc60563a31637254fc3b9ebb71c88d934110e0ca8d757b0b4",
+      "bytes": 2760,
       "description": "Public-safe bounded Windows development and delivery summary. No private identifiers, code, evidence or new release.",
       "license": "Existing repository rights and notices preserved."
+    },
+    {
+      "path": "docs/WINDOWS_INSTALLER_TRACKER.md",
+      "description": "Public Windows installer delivery benchmarks and verified status; no private implementation or distribution.",
+      "license": "Existing repository rights and notices preserved.",
+      "candidate_sha256": "246c16d2e1886a590dab9428153a24211977f5b60f1284fe25abea6c6c872f2a",
+      "bytes": 3059
     }
   ],
   "dependency_closure": {
