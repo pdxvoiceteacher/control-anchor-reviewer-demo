@@ -16,6 +16,8 @@
 
 ## How we track proof
 
+The [standalone Brain integration tracker](BRAIN_INTEGRATION_TRACKER.md) covers source-first product proof. A prepared installer remains a separate milestone.
+
 Each pass records the tested revision, the actual entry point, the observed result, and what remains untested. A passing compile does not count as an installation. A passing installation does not count as a working product until a new job runs, its report can be verified, and the saved result reopens without replay. After a failure, preserve the original result and record what changed before rerunning. User decisions do not time out or turn into default approvals.
 
 **Separate track: optional ChatGPT connection.** The standalone installer does not depend on it. Its proposed guided setup must prove that an authorized fictional record can be read and that access is refused after permission is withdrawn. A connected tunnel by itself does not earn that pass.
