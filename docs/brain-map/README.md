@@ -1,6 +1,6 @@
 # Explore the Triadic Brain
 
-[December 18 development progress: standalone live Windows Home](../BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md). The graphical inventory below retains its original evidence snapshot.
+[December 19 development progress: Windows delivery verification](../BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md) · [December 18 development progress: standalone live Windows Home](../BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md). The graphical inventory below retains its original evidence snapshot.
 
 [Back to the front page](../../README.md) · [Detailed product crosswalk](../PRODUCT_MAP.md)
 

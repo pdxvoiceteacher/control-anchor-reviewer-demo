@@ -2733,8 +2733,9 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "381c4feab2a458af2240b77d576434b6c3d44cf0ecd70922db28793727a190ec",
-      "bytes": 9030
+      "candidate_sha256": "9d04f3dc4c85cd4c9956bf9e071ea93f78810b40cee7a3ab5f5e9ca08f376dfa",
+      "bytes": 9300,
+      "windows_delivery_update_2026_12_19": "Render dated progress navigation from map data; original function evidence snapshot unchanged."
     },
     {
       "path": "docs/brain-map/brain-map.svg",
@@ -2753,9 +2754,10 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "11590247f39c09e40da2b0e41ca23c24c1e8bb2267043a95131b315f4def9a2a",
-      "bytes": 10117,
-      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
+      "candidate_sha256": "eb2bafa251947f561bc25bb58b70a1a9c173c0e9c32dc1d6a781acc656c27c9f",
+      "bytes": 10231,
+      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
+      "windows_delivery_update_2026_12_19": "Render dated progress navigation from map data; original function evidence snapshot unchanged."
     },
     {
       "path": "docs/brain-map/explorer.html",
@@ -2774,8 +2776,9 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "0d19a2cf2800b4d179295528677d085199b34dbd1f6f21a346c4a5e9dba4cadf",
-      "bytes": 10150
+      "candidate_sha256": "9d3c1872aaf09b3bff9e80ce83ee8023fbeacdefd62899c37d7f7c711eca8b39",
+      "bytes": 10415,
+      "windows_delivery_update_2026_12_19": "Render dated progress navigation from map data; original function evidence snapshot unchanged."
     },
     {
       "path": "tests/test_brain_map.py",
