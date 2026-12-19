@@ -2744,7 +2744,7 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "e30d92e14b7850e155653a5cf9b3cc85cf46b0edd7cf868326d08cc84fbaf92b",
+      "candidate_sha256": "d9670fb3dfe3573b6271d65a296f8b8cd6439424864c26b42b5ff4cd94432023",
       "bytes": 6522
     },
     {
@@ -2766,7 +2766,7 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "a26842f19148315de4e43a236a3076027d42a5fafd182fdb24e929022bac3116",
+      "candidate_sha256": "7e92c2e665c3d51f82b7c14ce24911310ecb825ca46b8b4d01002bf477607a58",
       "bytes": 21651
     },
     {
@@ -2776,7 +2776,7 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "9d3c1872aaf09b3bff9e80ce83ee8023fbeacdefd62899c37d7f7c711eca8b39",
+      "candidate_sha256": "6c5de1c2cad7ebbe69b3f5431e26e70238389f45518d17eb5aaacb64bda763da",
       "bytes": 10415,
       "windows_delivery_update_2026_12_19": "Render dated progress navigation from map data; original function evidence snapshot unchanged."
     },
