@@ -50,6 +50,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 **[December 13 development update](docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md):** The public demo is still model-free. Private development captured one real response from a local model on one computer and verified that saved record without calling the model again. Separately, a controlled run used fictional evidence to prove the reviewer handoff and private Atlas advisory preview. Neither result proves a live Sophia model judgment, installed operation, a two-device run, or the full Brain.
 
+**[Windows installer benchmark tracker](docs/WINDOWS_INSTALLER_TRACKER.md).** Follow the seven checks from verified package inputs to a real job in the installed Workbench.
+
 **[December 19: Windows delivery progress](docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md).** Setup’s first-run and reopen routes were verified on Windows, and the packaging inputs now include the repaired launcher. We have not yet compiled an installer or verified a clean installation. The public demo is unchanged.
 
 **[December 18: standalone live Windows Home workflow](docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).** One source-running Windows Workbench handled a new fictional inventory request with one local-model call. The rule independently found the discrepancy, the evaluator verified the observation bindings and returned HOLD, and the exported report reopened without resending. Human review stayed pending. This is not an installer or hosted-connector result; this public demo remains model-free.
