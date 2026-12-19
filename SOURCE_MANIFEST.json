@@ -3809,8 +3809,8 @@
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "7409745e60c2fe717e20c22d43bf84741df5369652327f1149b81656ef9d9af1",
-      "bytes": 5888
+      "candidate_sha256": "58029503e5665995b249130e23fcf75c7e1e865d6018552ca81e16167eabbb1b",
+      "bytes": 6130
     }
   ],
   "dependency_closure": {
