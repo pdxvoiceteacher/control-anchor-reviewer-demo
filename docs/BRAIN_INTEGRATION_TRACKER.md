@@ -1,8 +1,14 @@
 # Standalone Brain integration benchmark tracker
 
-**Control Anchor: Powered by the Triadic Brain** · December 19, 2026
+**Control Anchor: Powered by the Triadic Brain** · December 20, 2026
 
 **Current verdict: one bounded live local workflow demonstrated; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
+
+## December 20: Windows worker access
+
+Two focused Windows source tests checked that a Sonya worker could inspect and acknowledge its assignment but could not perform unrelated Analyst operations. Ordinary Analyst access was unchanged. These checks did not run an installed worker, a new live model, or a two-device exchange.
+
+## Integration gates
 
 `Controlled` means a real code path was exercised with one or more test substitutes. `Bounded live` means the observed effect came from a real endpoint or model in the stated scope. `Open` means the stated acceptance check has not passed. A gate passes only when all of its required sub-actions are observed and retained at the required evidence level.
 
