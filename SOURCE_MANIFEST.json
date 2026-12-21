@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "ffda8a2c2621229b3eba91b3d46d5add390588041e5d9479c0d16c7ae1c2bcfe",
+      "candidate_sha256": "8d3f897a58fb544e6ec2db1296426eefb71696fe78f83de7491ebedd6282ad7a",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 45930,
+      "bytes": 46370,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -2919,8 +2919,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "9d47a20d1167d1564dcb6a2b9ea3602cde12dea869a1e65e43b7a7abbe0bfedf",
-      "bytes": 9720,
+      "candidate_sha256": "c62ea2ec0e819a11d3ca888a06ae3c4efb1cb47aaaf81c4147e5146cd6b8aba8",
+      "bytes": 10155,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -3707,14 +3707,14 @@
       "modifications": "Interactive model-free public tech tree and optional read-only zoomable Orb, based on already public evidence; no private source copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
-      "candidate_sha256": "f823402f036f9525e71312d3adf8bdd9380e9ace19085a3805b7e8007ad31009",
-      "bytes": 17247,
+      "candidate_sha256": "75adbe49486e2193845e60294247f4c44fb399943e4708086f9a0634f285d458",
+      "bytes": 17712,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "93e504cd2b49523cfe4ce0d00490adc735245b6a35fe9381785a1b4f1fde0c38",
-      "bytes": 115042,
+      "candidate_sha256": "68a974bedafb33f13aaba1f1b852bd8f6e472e23d2ca28cd2d20dd25c7e8643d",
+      "bytes": 115529,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
@@ -3809,8 +3809,8 @@
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "6cf716ec34ef50e9fb1617a41ae4de97adc8895fa3bb6e1fff2313f5af3e4617",
-      "bytes": 6936
+      "candidate_sha256": "2be343bab83c298c31a0d76b96beef6f4cf8986c2d4b034d2d8bae122d3fcfc3",
+      "bytes": 7357
     }
   ],
   "dependency_closure": {

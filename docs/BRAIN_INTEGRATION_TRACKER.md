@@ -4,6 +4,10 @@
 
 **Current verdict: one bounded live local workflow demonstrated; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
 
+## December 20: Controlled Windows audit reporting
+
+A rehearsal with scripted Analyst and Challenge replies produced a separate Sophia report. An offline verifier regenerated it from a protected archive without changing the evidence or asking a model again. A live Challenge and installed operation remain unverified. This was a controlled source rehearsal, not a new live-model run. The public demo remains model-free.
+
 ## December 20: Windows worker access
 
 Two focused Windows source tests checked that a Sonya worker could inspect and acknowledge its assignment but could not perform unrelated Analyst operations. Ordinary Analyst access was unchanged. These checks did not run an installed worker, a new live model, or a two-device exchange.

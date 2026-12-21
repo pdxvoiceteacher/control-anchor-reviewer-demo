@@ -7,6 +7,8 @@ the complete installed workflow is qualified.
 
 [December 13 development progress](BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md) explains what was demonstrated outside this public repository and how the subsystem demos will be joined.
 
+**[December 20: Controlled Windows audit reporting](BRAIN_INTEGRATION_TRACKER.md#december-20-controlled-windows-audit-reporting).** A rehearsal with scripted Analyst and Challenge replies produced a separate Sophia report. An offline verifier regenerated it from a protected archive without changing the evidence or asking a model again. A live Challenge and installed operation remain unverified. The public demo remains model-free.
+
 **[December 19: Windows delivery progress](BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md).** Setup’s first-run and reopen routes were verified on Windows, and the packaging inputs now include the repaired launcher. We have not yet compiled an installer or verified a clean installation. The public demo is unchanged.
 
 **[December 18: standalone live Windows Home workflow](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).** One source-running Windows Workbench handled a new fictional inventory request with one local-model call. The rule independently found the discrepancy, the evaluator verified the observation bindings and returned HOLD, and the exported report reopened without resending. Human review stayed pending. This is not an installer or hosted-connector result; this public demo remains model-free.
