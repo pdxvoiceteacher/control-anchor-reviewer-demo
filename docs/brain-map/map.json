@@ -4,6 +4,7 @@
   "source_commit": "51e5275f14d3b05e01cb0ee69be5819d6b9a611c",
   "scope": "Public component code and dated public descriptions only. Not a whole-product completion score or a live development tracker.",
   "development_updates": [
+    ["December 21 development progress: controlled Windows role handoffs", "../BRAIN_INTEGRATION_TRACKER.md#december-21-controlled-windows-role-handoffs"],
     ["December 19 development progress: Windows delivery verification", "../BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md"],
     ["December 18 development progress: standalone live Windows Home", "../BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md"]
   ],

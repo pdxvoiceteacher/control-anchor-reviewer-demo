@@ -2733,8 +2733,8 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "9d04f3dc4c85cd4c9956bf9e071ea93f78810b40cee7a3ab5f5e9ca08f376dfa",
-      "bytes": 9300,
+      "candidate_sha256": "68311634fdcc5d0723acbee4f230d74ca6f5eeaa660e5763d7dea7b5aa3f270e",
+      "bytes": 9456,
       "windows_delivery_update_2026_12_19": "Render dated progress navigation from map data; original function evidence snapshot unchanged."
     },
     {
@@ -2754,8 +2754,8 @@
       "modifications": "Maintained public-source function map and accessible navigation, with public code, dated reported development and proposed design kept distinct. No runtime qualification or private source publication.",
       "license": "Existing rights and notices preserved; no new media/prose license grant.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_EXISTING_RIGHTS_PRESERVED",
-      "candidate_sha256": "8faa91926c6bfc8a93ad4e413b33d1f3f1cda1d2e68ec51bf4a0bc2b1d2794ae",
-      "bytes": 10436,
+      "candidate_sha256": "bf81ad5162ad648920de4b078e4c08a9a64a4f1f5daf1d52441d2ece2f8725ea",
+      "bytes": 10381,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
       "windows_delivery_update_2026_12_19": "Render dated progress navigation from map data; original function evidence snapshot unchanged."
     },
