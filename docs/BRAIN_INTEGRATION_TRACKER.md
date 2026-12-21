@@ -1,8 +1,14 @@
 # Standalone Brain integration benchmark tracker
 
-**Control Anchor: Powered by the Triadic Brain** · December 20, 2026
+**Control Anchor: Powered by the Triadic Brain** · December 21, 2026
 
 **Current verdict: one bounded live local workflow demonstrated; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
+
+## December 21: Controlled Windows role handoffs
+
+A Windows source Workbench rehearsal used fictional evidence and scripted replies. It exercised separate Analyst, Challenge and Synthesis handoffs, each with scoped inputs and its own token allowance. Synthesis retained an unresolved objection. The protected Atlas report reopened in a fresh process without resending a request.
+
+This verifies the handoffs and recovery under controlled conditions. It does not show how a live model performs across the roles, independent agreement between models, human acceptance, a clean install, or a new public release. The 11 of 12 scoped demo count is unchanged.
 
 ## December 20: Windows worker access
 
