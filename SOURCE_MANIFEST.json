@@ -3802,8 +3802,8 @@
       "path": "docs/WINDOWS_INSTALLER_TRACKER.md",
       "description": "Public Windows installer delivery benchmarks and verified status; no private implementation or distribution.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "c2db7c84b0b69144dff19def1cb22b5deadd67714d6c5d0e6cc0e4e20c18c067",
-      "bytes": 3219
+      "candidate_sha256": "4b24d2a2454869b25c656fa3f84b230f64609a453f97f092c00086c2cce55e46",
+      "bytes": 3634
     },
     {
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
