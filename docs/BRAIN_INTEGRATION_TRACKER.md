@@ -4,6 +4,10 @@
 
 **Current verdict: one bounded live local workflow demonstrated; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
 
+## Controlled source checks: audit custody and direct GGUF recipe
+
+In a controlled source check using fictional data, an independent reconciliation of the protected audit map and its custody records distinguished a missing procedure from a performed procedure that recorded an exception. A separate read returned the exact Atlas report only to the existing fictional issuer-custodian, without raw evidence or any publication or approval authority. This did not reconcile the full historical population. A separate direct GGUF source recipe accepted a bound raw model file without using OCI and refused competing or mismatched descriptors. These are private controlled source checks, not new public executable demos or proof of installed operation or live inference.
+
 ## Shared-source checks: direct model preview and evidence readback
 
 Controlled Windows source checks verified a file-only direct-model preview and rejected altered selected bytes, without starting a provider. A separate offline check authenticated the cached model’s embedded template. Separately, Sophia distinguished a mismatch in supplied typed evidence from missing evidence, and the protected report reopened in a fresh session. A scoped procedure readback preserved the incomplete coverage finding. A separate preview of the current source map did not adopt controls or grant authority. These are source checks, not proof of model activation, an installed product, a joined live-model workflow, two-device operation, or human approval.

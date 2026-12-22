@@ -35,6 +35,8 @@ public tests.
 
 ## Development milestones and evidence
 
+**[Controlled source checks: audit custody and direct GGUF recipe](BRAIN_INTEGRATION_TRACKER.md#controlled-source-checks-audit-custody-and-direct-gguf-recipe).** Controlled source checks distinguished missing audit evidence from an observed exception and verified a direct GGUF recipe without OCI. The public reviewer demo is unchanged.
+
 **[Shared-source checks: direct model preview and evidence readback](BRAIN_INTEGRATION_TRACKER.md#shared-source-checks-direct-model-preview-and-evidence-readback).** Bounded source checks tested file-only model preview, protected evidence readback, and a current-source map preview without changing authority.
 
 **[Controlled Windows source: incomplete audit and restricted access](BRAIN_INTEGRATION_TRACKER.md#controlled-windows-source-incomplete-audit-and-restricted-access).** A controlled Windows source check kept an incomplete audit visible while testing separate review and metadata-only access.
