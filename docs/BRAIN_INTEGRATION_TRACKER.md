@@ -1,8 +1,12 @@
 # Standalone Brain integration benchmark tracker
 
-**Control Anchor: Powered by the Triadic Brain** · December 21, 2026
+**Control Anchor: Powered by the Triadic Brain** · December 22, 2026
 
 **Current verdict: one bounded live local workflow demonstrated; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
+
+## December 22: Controlled Work, protected review and feedback records
+
+In an ordinary terminal Work flow with controlled input, Sonya captured intake and bound context before reservation. AEGIS and independent control checks, CoherenceLattice, Sophia, and Atlas ran, with custody recorded in the application journal. Sophia returned HOLD, not approval. The protected archive rebuilt and reopened. A separately authored, scoped assistance policy let the assigned reviewer queue a successor; the wrong reviewer was refused, and the successor was neither reserved nor dispatched. A protected reader independently recomputed and attributed the pending-to-recorded assessment transition and rejected a meaningful alteration. The full audit population remains unreconciled. This extends the earlier feedback reservation check: the application produced a separate feedback ledger, and its archive and relocated copy verified without changing the original evidence or dispatching follow-up work. A late comparison of the complete views failed; the exact difference is not yet known. These are controlled source results, not live or installed proof, human approval, full-system qualification, or release.
 
 ## December 21: Controlled reasoning chain and scoped feedback
 
