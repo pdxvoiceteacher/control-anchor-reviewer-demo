@@ -35,6 +35,8 @@ public tests.
 
 ## Development milestones and evidence
 
+**[December 22: Archive reconstruction and paired audit reporting](BRAIN_INTEGRATION_TRACKER.md#december-22-archive-reconstruction-and-paired-audit-reporting).** Controlled source checks verified archive reconstruction and linked two independently verified reports without merging their audit scopes.
+
 **[December 22: Controlled Work, protected review and feedback records](BRAIN_INTEGRATION_TRACKER.md#december-22-controlled-work-protected-review-and-feedback-records).** Controlled terminal Work reached an independent HOLD and reopened its evidence. Feedback records were verified separately, but the aggregate comparison remains unresolved.
 
 **[December 21: Controlled reasoning chain and scoped feedback](BRAIN_INTEGRATION_TRACKER.md#december-21-controlled-reasoning-chain-and-scoped-feedback).** Controlled source tests preserved dissent across separate reasoning roles, reopened protected evidence, and checked a scoped feedback reservation without dispatch.
