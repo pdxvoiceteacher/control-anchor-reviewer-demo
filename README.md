@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[Shared-source checks: direct model preview and evidence readback](docs/BRAIN_INTEGRATION_TRACKER.md#shared-source-checks-direct-model-preview-and-evidence-readback).** Bounded source checks tested file-only model preview, protected evidence readback, and a current-source map preview without changing authority.
+
 **[Controlled Windows source: incomplete audit and restricted access](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-windows-source-incomplete-audit-and-restricted-access).** A controlled Windows source check kept an incomplete audit visible while testing separate review and metadata-only access.
 
 **[December 21: Controlled Windows role handoffs](docs/BRAIN_INTEGRATION_TRACKER.md#december-21-controlled-windows-role-handoffs).** In the source-running Workbench, scripted replies exercised Analyst → Challenge → Synthesis with separate role inputs and token allowances. The protected Atlas report reopened without another request. The public demo remains offline and model-free.

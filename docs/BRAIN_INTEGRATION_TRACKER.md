@@ -4,6 +4,10 @@
 
 **Current verdict: one bounded live local workflow demonstrated; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
 
+## Shared-source checks: direct model preview and evidence readback
+
+Controlled Windows source checks verified a file-only direct-model preview and rejected altered selected bytes, without starting a provider. A separate offline check authenticated the cached model’s embedded template. Separately, Sophia distinguished a mismatch in supplied typed evidence from missing evidence, and the protected report reopened in a fresh session. A scoped procedure readback preserved the incomplete coverage finding. A separate preview of the current source map did not adopt controls or grant authority. These are source checks, not proof of model activation, an installed product, a joined live-model workflow, two-device operation, or human approval.
+
 ## Controlled Windows source: incomplete audit and restricted access
 
 In a fresh fictional case with simulated model replies, the protected audit remained incomplete: three procedures applied and two were performed. That result was preserved through explicit owner selection and a separate scripted review. Access was denied while the request was pending. The recorded review decision could be read back, and the named recipient could retrieve only the approved metadata. No execution or release authority was granted. This did not test a live model, record human acceptance, or qualify a Windows installation.

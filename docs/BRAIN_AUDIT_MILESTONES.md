@@ -35,6 +35,8 @@ public tests.
 
 ## Development milestones and evidence
 
+**[Shared-source checks: direct model preview and evidence readback](BRAIN_INTEGRATION_TRACKER.md#shared-source-checks-direct-model-preview-and-evidence-readback).** Bounded source checks tested file-only model preview, protected evidence readback, and a current-source map preview without changing authority.
+
 **[Controlled Windows source: incomplete audit and restricted access](BRAIN_INTEGRATION_TRACKER.md#controlled-windows-source-incomplete-audit-and-restricted-access).** A controlled Windows source check kept an incomplete audit visible while testing separate review and metadata-only access.
 
 **[December 21 controlled Windows role handoffs](BRAIN_INTEGRATION_TRACKER.md#december-21-controlled-windows-role-handoffs).** The source Workbench passed separate Analyst, Challenge and Synthesis handoffs with scripted replies. The chain preserved an unresolved objection and reopened the protected Atlas report without another request. A joined live-model run and clean install remain open.
