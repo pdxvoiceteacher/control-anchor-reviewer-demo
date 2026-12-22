@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[Controlled source: archive reconciliation and portable model preparation](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-archive-reconciliation-and-portable-model-preparation).** Controlled source checks reconciled protected records by attempt and role, verified the resulting offline HTML, and prepared a portable direct-model package.
+
 **[December 22: Restricted report access and recovery without resubmission](docs/BRAIN_INTEGRATION_TRACKER.md#december-22-restricted-report-access-and-recovery-without-resubmission).** Controlled source checks tested original-custodian report access, stale map preparation, and read-only recovery after an interrupted acknowledgment.
 
 **[December 22: Archive reconstruction and paired audit reporting](docs/BRAIN_INTEGRATION_TRACKER.md#december-22-archive-reconstruction-and-paired-audit-reporting).** Controlled source checks verified archive reconstruction and linked two independently verified reports without merging their audit scopes.
