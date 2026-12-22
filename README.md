@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[Controlled source checks: separate findings and guarded continuation](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-checks-separate-findings-and-guarded-continuation).** Controlled source checks kept two kinds of findings separate and verified that a continuation uses the selected profile’s recorded context budget. The public reviewer demo is unchanged.
+
 **[Controlled source checks: audit custody and direct GGUF recipe](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-checks-audit-custody-and-direct-gguf-recipe).** Controlled source checks distinguished missing audit evidence from an observed exception and verified a direct GGUF recipe without OCI. The public reviewer demo is unchanged.
 
 **[Shared-source checks: direct model preview and evidence readback](docs/BRAIN_INTEGRATION_TRACKER.md#shared-source-checks-direct-model-preview-and-evidence-readback).** Bounded source checks tested file-only model preview, protected evidence readback, and a current-source map preview without changing authority.
