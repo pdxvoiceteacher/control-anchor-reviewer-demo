@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[Controlled source: role previews and successor recovery](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-role-previews-and-successor-recovery).** Controlled checks exercised named-role previews, untimed selection and recovery of a queued successor without resubmission.
+
 **[Controlled source: archive reconciliation and portable model preparation](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-archive-reconciliation-and-portable-model-preparation).** Controlled source checks reconciled protected records by attempt and role, verified the resulting offline HTML, and prepared a portable direct-model package.
 
 **[December 22: Restricted report access and recovery without resubmission](docs/BRAIN_INTEGRATION_TRACKER.md#december-22-restricted-report-access-and-recovery-without-resubmission).** Controlled source checks tested original-custodian report access, stale map preparation, and read-only recovery after an interrupted acknowledgment.
