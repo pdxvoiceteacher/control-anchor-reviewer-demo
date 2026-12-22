@@ -14,6 +14,10 @@
 | I6 | Run a real job and verify its report | Use a fresh fictional control case through installed Home with a compatible live local model. Capture the reply, independently check a discrepancy, and verify the export records the actual settings, findings, and review state. | **Pending.** The source-running live demonstration is separate. |
 | I7 | Reopen and recover | Close and reopen installed Home. Verify the same record and report return without another model call or implied approval; interrupted Setup must not report success. | **Pending.** |
 
+## Direct-model carrier preparation
+
+Controlled source preparation now authors a pinned builder plan, waits for the operator without a human-input deadline, and copies and independently reopens a separate direct-model carrier using the selected runtime and model-file identities. Finite and unlimited output settings were exercised with inert test inputs. A changed plan was refused; the original native-only Setup path remains separate. The new launcher routing was exercised with injected TLS and process observations; the maintained portable dependency reader separately passed its isolated import checks. This does not confer real Windows host qualification, compile an executable, install anything or start a model. The seven-benchmark status is unchanged; the current source must still be admitted to an actual compiler and qualified on Windows.
+
 ## How we track proof
 
 The [standalone Brain integration tracker](BRAIN_INTEGRATION_TRACKER.md) covers source-first product proof. A prepared installer remains a separate milestone.

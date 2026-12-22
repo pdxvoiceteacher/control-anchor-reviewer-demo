@@ -3802,15 +3802,15 @@
       "path": "docs/WINDOWS_INSTALLER_TRACKER.md",
       "description": "Public Windows installer delivery benchmarks and verified status; no private implementation or distribution.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "4b24d2a2454869b25c656fa3f84b230f64609a453f97f092c00086c2cce55e46",
-      "bytes": 3634
+      "candidate_sha256": "af617d5bfb46e88d23ac149610ecfd00da13f33cdbf8bb1ccc69311efec5ad84",
+      "bytes": 4487
     },
     {
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "fd932bfdef8b192b9ba28b41c60252c7567d7957d72fdac243194f487c76e281",
-      "bytes": 20055
+      "candidate_sha256": "243d7784b2eef8840fc1618d3d20e0ea58e8c4381ad35e15d4e6ab9b7158a800",
+      "bytes": 21407
     }
   ],
   "dependency_closure": {
