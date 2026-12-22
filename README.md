@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[Controlled source: variable-length control plan](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-variable-length-control-plan).** A 97-procedure control plan ran through evidence custody, independent evaluation, and reporting without a model call.
+
 **[Controlled source: role previews and successor recovery](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-role-previews-and-successor-recovery).** Controlled checks exercised named-role previews, untimed selection and recovery of a queued successor without resubmission.
 
 **[Controlled source: archive reconciliation and portable model preparation](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-archive-reconciliation-and-portable-model-preparation).** Controlled source checks reconciled protected records by attempt and role, verified the resulting offline HTML, and prepared a portable direct-model package.
