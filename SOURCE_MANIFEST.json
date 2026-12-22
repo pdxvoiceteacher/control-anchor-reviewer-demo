@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "3619bb61c73521ad3379423669cd333e7e46084971ab52178ddebe81d52b11a3",
+      "candidate_sha256": "fba32c513a2e26d25e727a86f169f69ea998c5c34c1618b1a7762c25b2af8e1e",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 46317,
+      "bytes": 46614,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -3685,8 +3685,8 @@
       "modifications": "AI-assisted account of public demo, reported controlled integration and proposed fellowship work. No private source, identifiers or records included.",
       "license": "No new license grant; existing rights and notices preserved.",
       "publication_review": "OWNER_REQUESTED_PUBLIC_DOCUMENTATION_DRAFT_FOR_REVIEW",
-      "candidate_sha256": "bc157ff694d7845f8754756bea2b6a99806f9b3990e7fe025cd76c81f22405f8",
-      "bytes": 6966,
+      "candidate_sha256": "c10c25ab07886d967e7e17271924e21d2f216211695d7583a565b637ac2450c6",
+      "bytes": 7258,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
       "windows_delivery_update_2026_12_19": "Public-safe link/readback of controlled Windows development; no runtime, license or installer-release change."
     },
@@ -3809,8 +3809,8 @@
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "2c7dc576862691b1026babfb1c9b1406cc60463cf13314a834cc5c37616e1756",
-      "bytes": 7590
+      "candidate_sha256": "90c8b4f342d0af1493645aa8f4d296c18ef85290ab777e0790ac4ae1ea8e76a2",
+      "bytes": 8202
     }
   ],
   "dependency_closure": {

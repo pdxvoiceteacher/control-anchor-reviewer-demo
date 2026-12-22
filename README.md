@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[Controlled Windows source: incomplete audit and restricted access](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-windows-source-incomplete-audit-and-restricted-access).** A controlled Windows source check kept an incomplete audit visible while testing separate review and metadata-only access.
+
 **[December 21: Controlled Windows role handoffs](docs/BRAIN_INTEGRATION_TRACKER.md#december-21-controlled-windows-role-handoffs).** In the source-running Workbench, scripted replies exercised Analyst → Challenge → Synthesis with separate role inputs and token allowances. The protected Atlas report reopened without another request. The public demo remains offline and model-free.
 
 **[December 20: Windows worker access](docs/BRAIN_INTEGRATION_TRACKER.md#december-20-windows-worker-access).** Focused Windows source tests verified that Sonya workers stay within their assignment permissions. The public demo is unchanged.

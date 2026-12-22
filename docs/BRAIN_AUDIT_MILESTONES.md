@@ -35,6 +35,8 @@ public tests.
 
 ## Development milestones and evidence
 
+**[Controlled Windows source: incomplete audit and restricted access](BRAIN_INTEGRATION_TRACKER.md#controlled-windows-source-incomplete-audit-and-restricted-access).** A controlled Windows source check kept an incomplete audit visible while testing separate review and metadata-only access.
+
 **[December 21 controlled Windows role handoffs](BRAIN_INTEGRATION_TRACKER.md#december-21-controlled-windows-role-handoffs).** The source Workbench passed separate Analyst, Challenge and Synthesis handoffs with scripted replies. The chain preserved an unresolved objection and reopened the protected Atlas report without another request. A joined live-model run and clean install remain open.
 
 **[December 20 Windows worker access](BRAIN_INTEGRATION_TRACKER.md#december-20-windows-worker-access).** Two focused Windows source checks verified narrower permissions for assigned Sonya workers without changing ordinary Analyst access. This is not installed or two-device evidence.

@@ -4,6 +4,10 @@
 
 **Current verdict: one bounded live local workflow demonstrated; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
 
+## Controlled Windows source: incomplete audit and restricted access
+
+In a fresh fictional case with simulated model replies, the protected audit remained incomplete: three procedures applied and two were performed. That result was preserved through explicit owner selection and a separate scripted review. Access was denied while the request was pending. The recorded review decision could be read back, and the named recipient could retrieve only the approved metadata. No execution or release authority was granted. This did not test a live model, record human acceptance, or qualify a Windows installation.
+
 ## December 21: Controlled Windows role handoffs
 
 A Windows source Workbench rehearsal used fictional evidence and scripted replies. It exercised separate Analyst, Challenge and Synthesis handoffs, each with scoped inputs and its own token allowance. Synthesis retained an unresolved objection. The protected Atlas report reopened in a fresh process without resending a request.
