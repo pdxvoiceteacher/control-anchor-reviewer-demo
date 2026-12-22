@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[Controlled source: partitioned Sophia audit readback](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-partitioned-sophia-audit-readback).** A Workbench menu check distinguished partial from complete archive coverage in an offline Atlas report.
+
 **[Controlled source: variable-length control plan](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-variable-length-control-plan).** A 97-procedure control plan ran through evidence custody, independent evaluation, and reporting without a model call.
 
 **[Controlled source: role previews and successor recovery](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-role-previews-and-successor-recovery).** Controlled checks exercised named-role previews, untimed selection and recovery of a queued successor without resubmission.
