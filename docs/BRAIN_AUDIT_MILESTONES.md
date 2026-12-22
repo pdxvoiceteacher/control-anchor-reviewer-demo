@@ -35,6 +35,8 @@ public tests.
 
 ## Development milestones and evidence
 
+**[December 21: Controlled reasoning chain and scoped feedback](BRAIN_INTEGRATION_TRACKER.md#december-21-controlled-reasoning-chain-and-scoped-feedback).** Controlled source tests preserved dissent across separate reasoning roles, reopened protected evidence, and checked a scoped feedback reservation without dispatch.
+
 **[Controlled source checks: separate findings and guarded continuation](BRAIN_INTEGRATION_TRACKER.md#controlled-source-checks-separate-findings-and-guarded-continuation).** Controlled source checks kept two kinds of findings separate and verified that a continuation uses the selected profile’s recorded context budget. The public reviewer demo is unchanged.
 
 **[Controlled source checks: audit custody and direct GGUF recipe](BRAIN_INTEGRATION_TRACKER.md#controlled-source-checks-audit-custody-and-direct-gguf-recipe).** Controlled source checks distinguished missing audit evidence from an observed exception and verified a direct GGUF recipe without OCI. The public reviewer demo is unchanged.
