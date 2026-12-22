@@ -2,12 +2,12 @@
 
 **Control Anchor: Powered by the Triadic Brain** · Updated December 22, 2026
 
-**1 of 7 benchmarks passed: package verification.** The current app-only packaging inputs and recipe were verified, and the application passed source-only qualification on Windows. No installer executable has been built. Earlier tests from source, including the [live local-model workflow](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md), do not establish that the installed product works.
+**1 of 7 benchmarks passed: package verification.** The current app-only packaging inputs and recipe were verified, and the application passed source-only qualification on Windows. The actual application-only carrier and compiler instructions have now been assembled from verified source and runtime inputs, with no bundled model. No installer executable has been built. Earlier tests from source, including the [live local-model workflow](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md), do not establish that the installed product works.
 
 | ID | Benchmark | What earns a pass | Status |
 | --- | --- | --- | --- |
 | I1 | Verify the package inputs | The build revision and generated Setup instructions agree on every file, destination, size, and checksum. | **Passed: package inputs and recipe verified; Windows qualification was source-only.** |
-| I2 | Build the installer | The existing Windows compiler produces an executable. Verify it against the tested revision and the application files it needs. | **Blocked before compilation.** The attended build stopped because the Windows process it was launched from did not meet the build requirements. The compiler did not start. A separate hosted source-qualification helper is prepared and reviewed, but no hosted job ran and nothing was installed. |
+| I2 | Build the installer | The existing Windows compiler produces an executable. Verify it against the tested revision and the application files it needs. | **Blocked before compilation.** The attended build was refused by its native process guard. A separate hosted engineering compile-only job reached a real Windows runner, but checkout failed on an unrelated long historical evidence path before the compiler started. A scoped checkout correction was verified locally; the next Windows build has not run. Nothing has been installed. |
 | I3 | Start Setup from the delivered bundle | Launch the actual bundle on clean Windows, reach its Setup screen, and confirm it waits for the user. Cancelling does not install anything. | **Pending.** Source-level launcher checks are complete; packaged Setup was not run. |
 | I4 | Install on clean Windows | Complete Setup with normal Windows consent and verify installed files, access permissions, and the launch shortcut. | **Pending.** |
 | I5 | Launch the installed Workbench | Use the shortcut to open Home from installed files, not a source checkout. No ChatGPT account, tunnel, or bundled model is needed to reach Home. | **Pending.** |
