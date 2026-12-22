@@ -28,6 +28,6 @@ Both commands use the public reviewer demo as published. A rerun needs new outpu
 
 ## What funding would help prove next
 
-[December 19 delivery update](BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md): Setup’s launch routes were verified and packaging inputs rebuilt. The installer has not yet been compiled or tested on a clean system.
+[December 19 delivery update](BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md): Setup’s launch routes were verified and packaging inputs rebuilt. A later [December 22 compile-only milestone](WINDOWS_INSTALLER_TRACKER.md) produced the actual 64-bit Setup executable and independently verified the complete carrier; the compiled engineering candidate still needs clean Windows Setup and installation qualification.
 
 Qualify a clean Windows install from the verified source: launch Home from the installed entry point, complete a fresh fictional control task, and independently verify that the exported evidence reopens without redispatch. This milestone is separate from the optional hosted ChatGPT connection and separate from multi-device operation.

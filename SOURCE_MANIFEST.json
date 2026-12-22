@@ -3771,8 +3771,8 @@
     },
     {
       "path": "docs/FUNDING_DEMO.md",
-      "candidate_sha256": "1588ec9a983ff9b520766ba74f2d8eebe832f7692164ad9f73d34fd17f31d57e",
-      "bytes": 3435,
+      "candidate_sha256": "da77821e2c117538d3a00c06614adc9fe3a198e12446bff76dbfd6cbfef2cafa",
+      "bytes": 3633,
       "description": "New public-safe development summary or funding walkthrough with invented fixture inputs; no private implementation or operational records.",
       "license": "Existing repository rights and notices preserved.",
       "windows_delivery_update_2026_12_19": "Public-safe link/readback of controlled Windows development; no runtime, license or installer-release change."
