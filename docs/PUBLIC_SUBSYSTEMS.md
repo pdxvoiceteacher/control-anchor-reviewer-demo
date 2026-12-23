@@ -7,6 +7,8 @@ the complete installed workflow is qualified.
 
 [December 13 development progress](BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md) explains what was demonstrated outside this public repository and how the subsystem demos will be joined.
 
+**[Controlled source: authored controls to a user-authored role workflow](BRAIN_INTEGRATION_TRACKER.md#controlled-source-authored-controls-to-a-user-authored-role-workflow).** Explicit control-mode selection and plan authoring reached controlled admission, recovery of one original Analyst task, and a separately validated Challenge preview; no new live model run is claimed.
+
 **[December 19: Windows delivery progress](BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md).** Setup’s first-run and reopen routes were verified on Windows, and the packaging inputs now include the repaired launcher. On December 22, corrected Windows source qualification and an actual compile succeeded. The first native startup correctly refused unrelated write access to its working files; we are repairing secure staging before the next qualification. The candidate is not installed or qualified for distribution. The public demo is unchanged.
 
 **[December 18: standalone live Windows Home workflow](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).** One source-running Windows Workbench handled a new fictional inventory request with one local-model call. The rule independently found the discrepancy, the evaluator verified the observation bindings and returned HOLD, and the exported report reopened without resending. Human review stayed pending. This is not an installer or hosted-connector result; this public demo remains model-free.

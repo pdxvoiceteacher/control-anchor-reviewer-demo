@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[Controlled source: authored controls to a user-authored role workflow](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-authored-controls-to-a-user-authored-role-workflow).** Explicit control-mode selection and plan authoring reached controlled admission, recovery of one original Analyst task, and a separately validated Challenge preview; no new live model run is claimed.
+
 **[Controlled source: partitioned Sophia audit readback](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-partitioned-sophia-audit-readback).** A Workbench menu check distinguished partial from complete archive coverage in an offline Atlas report.
 
 **[Controlled source: variable-length control plan](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-variable-length-control-plan).** A 97-procedure control plan ran through evidence custody, independent evaluation, and reporting without a model call.

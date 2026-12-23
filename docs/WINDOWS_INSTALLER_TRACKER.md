@@ -8,11 +8,15 @@
 | --- | --- | --- | --- |
 | I1 | Verify the package inputs | The build revision and generated Setup instructions agree on every file, destination, size, and checksum. | **Passed: package inputs and recipe verified; Windows qualification was source-only.** |
 | I2 | Build the installer | The existing Windows compiler produces an executable. Verify it against the tested revision and the application files it needs. | **Passed: source-qualified candidate, compile-only.** Corrected source checks passed and the actual Windows compiler returned exit code zero for the successor. Its full carrier and independently verified 64-bit engine were rebuilt and reopened without changing their payload or implying installation authority. |
-| I3 | Start Setup from the delivered bundle | Launch the actual bundle on clean Windows, reach its Setup screen, and confirm it waits for the user. Cancelling does not install anything. | **Pending: actual native launch refused before preparation.** File integrity passed; unsafe inherited write access triggered the protected-input guard. A protected staging repair is underway. No Setup window, elevation or installation occurred. |
+| I3 | Start Setup from the delivered bundle | Launch the actual bundle on clean Windows, reach its Setup screen, and confirm it waits for the user. Cancelling does not install anything. | **Pending: actual native launch refused before preparation.** File integrity passed; unsafe inherited write access triggered the protected-input guard. A protected staging repair is underway. No Setup window, elevation or installation occurred. A reviewed native staging and folder-selection implementation is prepared for compile-only qualification; it is not yet compiled. |
 | I4 | Install on clean Windows | Complete Setup with normal Windows consent and verify installed files, access permissions, and the launch shortcut. | **Pending.** |
 | I5 | Launch the installed Workbench | Use the shortcut to open Home from installed files, not a source checkout. No ChatGPT account, tunnel, or bundled model is needed to reach Home. | **Pending.** |
 | I6 | Run a real job and verify its report | Use a fresh fictional control case through installed Home with a compatible live local model. Capture the reply, independently check a discrepancy, and verify the export records the actual settings, findings, and review state. | **Pending.** The source-running live demonstration is separate. |
 | I7 | Reopen and recover | Close and reopen installed Home. Verify the same record and report return without another model call or implied approval; interrupted Setup must not report success. | **Pending.** |
+
+## User-selected installation location
+
+A controlled source change now supports an explicitly selected existing supported local base. The actual deciding path checks the folder, persistent access-control capability, protected ancestors, and a fresh installation identity before preparation, and checks them again before the Install action and at the creation boundary. A changed or unsafe destination is refused; the standard Windows location remains available. Existing folder permissions are not modified. The native folder chooser and protected staging still require actual Windows compilation and open-and-close qualification. This is not I3 or I4 proof.
 
 ## Direct-model carrier preparation
 
