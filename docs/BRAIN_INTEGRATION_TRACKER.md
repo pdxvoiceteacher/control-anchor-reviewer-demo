@@ -148,3 +148,7 @@ For every change, keep the stable benchmark ID, date, tested revision and eviden
 ### Windows delivery boundary: consent timing
 
 Controlled source checks retained a simulated delayed Windows consent return for application-only Setup and started a fresh bounded returned-process check, without active installation authority during the wait. Separate configured-provider Setup checks retained the original generation-policy and startup boundaries. Neither establishes installation or installed Brain execution. The public offline demo remains model-free, and scoped demo evidence remains 11 of 12. See the [Windows installer tracker](WINDOWS_INSTALLER_TRACKER.md).
+
+### Guarded audit applicability
+
+Controlled source checks verified that unresolved controls remain in the audit population. Missing inputs remain on hold. Blank or null values without declared source completeness, and operands with unverified units, cannot justify excluding a control. Evidence-supported exclusions remain valid. Sophia independently rechecked the exact predicate and guard bindings and rejected forged claims of procedure execution or compliance. Protected archive verification and reopening preserved the findings. This is controlled source evidence, not live-model, native Windows, or compliance qualification. The public runnable demo is unchanged.
