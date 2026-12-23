@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "d3d032695f73d72dc4731a373d046cdbe59d014048eb333732de5d93aa7ca151",
+      "candidate_sha256": "1097d318936ffd0a037c31a33e809d5c5002a6b54106b185a43bab4271c004da",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 51891,
+      "bytes": 52200,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -2919,8 +2919,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "de952deee3e94b04f425e88f7e46996255cabe785c9bdb38369722aaa6e20094",
-      "bytes": 11511,
+      "candidate_sha256": "b75be5e1abcf88370955cf65b4d999a11dee1c7908bd57462804b4355b59a7c2",
+      "bytes": 11820,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -3809,8 +3809,8 @@
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "b9faa02b8bf9c6345d7f7b0c83e8ac4d7308e9e7e45a6fe2e22f7d79dcb42a54",
-      "bytes": 24117
+      "candidate_sha256": "145e3e0816cb589478b4fa82a7db591a4fc4e4259aa960d5b46a1c6fea23bba3",
+      "bytes": 25522
     }
   ],
   "dependency_closure": {
