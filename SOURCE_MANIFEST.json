@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "f8cc7b458b6678dc811a4c66f1f2f94a01e8cb5021be511480de074d44be4d3c",
+      "candidate_sha256": "8b344856cebc54772fec596376d2163de86783f1b631e60cfb201a679f35deb2",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 62756,
+      "bytes": 63621,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1241,7 +1241,9 @@
       "recipient_local_capture_and_attempt_2026_12_23": "Sanitized controlled protected recipient capture and original attempt evidence; no inferred acknowledgment, independent remote effect, live or installed operation, full population, authority, benchmark-count, rights or release change.",
       "attended_install_refusal_2026_12_23": "Sanitized attended refusal before elevation, no destination created, separate controlled source repair and pending native qualification. Prior compilation/start-and-cancel evidence and benchmark counts unchanged; no installed or release claim.",
       "attempt_capture_dissent_2026_12_23": "Sanitized controlled expected-attempt binding, independent default capture reconciliation and retained dissent handoff refusal. No actual provider, independent population completeness, installed qualification, rights, release or benchmark-count change.",
-      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change."
+      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change.",
+      "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
+      "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified."
     },
     {
       "path": "tests/test_component.py",
@@ -2937,8 +2939,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "21bd6c8adc15633b8a8293a676e6533b47c8e4c2daa6b0f2a3580759657c7381",
-      "bytes": 22052,
+      "candidate_sha256": "85eae4906a9f04f1650deb5d23bab76b53e1c00be9f41ce7c40ae4175ae96783",
+      "bytes": 22912,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -2962,7 +2964,9 @@
       "recipient_local_capture_and_attempt_2026_12_23": "Sanitized controlled protected recipient capture and original attempt evidence; no inferred acknowledgment, independent remote effect, live or installed operation, full population, authority, benchmark-count, rights or release change.",
       "attended_install_refusal_2026_12_23": "Sanitized attended refusal before elevation, no destination created, separate controlled source repair and pending native qualification. Prior compilation/start-and-cancel evidence and benchmark counts unchanged; no installed or release claim.",
       "attempt_capture_dissent_2026_12_23": "Sanitized controlled expected-attempt binding, independent default capture reconciliation and retained dissent handoff refusal. No actual provider, independent population completeness, installed qualification, rights, release or benchmark-count change.",
-      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change."
+      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change.",
+      "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
+      "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified."
     },
     {
       "path": "tests/test_ucc_public.py",
@@ -3742,8 +3746,8 @@
       "modifications": "Interactive model-free public tech tree and optional read-only zoomable Orb, based on already public evidence; no private source copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
-      "candidate_sha256": "b9d002e198c4ea23bdd5209854c9c41a782cfe3ea22f181da592c35d852cc86c",
-      "bytes": 21063,
+      "candidate_sha256": "df456fe2ff6d13018ea097dbcf882b8b04047fc63c3a467adbf3ae1532c3b630",
+      "bytes": 21640,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
       "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release.",
       "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change.",
@@ -3751,12 +3755,14 @@
       "recipient_local_capture_and_attempt_2026_12_23": "Sanitized controlled protected recipient capture and original attempt evidence; no inferred acknowledgment, independent remote effect, live or installed operation, full population, authority, benchmark-count, rights or release change.",
       "attended_install_refusal_2026_12_23": "Sanitized attended refusal before elevation, no destination created, separate controlled source repair and pending native qualification. Prior compilation/start-and-cancel evidence and benchmark counts unchanged; no installed or release claim.",
       "attempt_capture_dissent_2026_12_23": "Sanitized controlled expected-attempt binding, independent default capture reconciliation and retained dissent handoff refusal. No actual provider, independent population completeness, installed qualification, rights, release or benchmark-count change.",
-      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change."
+      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change.",
+      "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
+      "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified."
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "bae46a28d77d60e1fdb2a9792f48a592d18f0b0bc59c60ae374f9a1f4095e2c7",
-      "bytes": 118866,
+      "candidate_sha256": "2249334521ff4ff2703aea4832a3eb8e5c3be9cfbfd39691e2ce405f57d85342",
+      "bytes": 119443,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
@@ -3769,7 +3775,9 @@
       "recipient_local_capture_and_attempt_2026_12_23": "Sanitized controlled protected recipient capture and original attempt evidence; no inferred acknowledgment, independent remote effect, live or installed operation, full population, authority, benchmark-count, rights or release change.",
       "attended_install_refusal_2026_12_23": "Sanitized attended refusal before elevation, no destination created, separate controlled source repair and pending native qualification. Prior compilation/start-and-cancel evidence and benchmark counts unchanged; no installed or release claim.",
       "attempt_capture_dissent_2026_12_23": "Sanitized controlled expected-attempt binding, independent default capture reconciliation and retained dissent handoff refusal. No actual provider, independent population completeness, installed qualification, rights, release or benchmark-count change.",
-      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change."
+      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change.",
+      "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
+      "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified."
     },
     {
       "path": "ucc_custody_demo.py",
@@ -3851,22 +3859,23 @@
       "path": "docs/WINDOWS_INSTALLER_TRACKER.md",
       "description": "Public Windows installer delivery benchmarks and verified status; no private implementation or distribution.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "0943c6dcabe416d1abbcf8bcf4ccfdea97e2508f8dfcf5122848305ad3345ee1",
-      "bytes": 13675,
+      "candidate_sha256": "acfd2a55315440249add79e36c9013e2e71d40b23829a51b52ba4cdf42732772",
+      "bytes": 14283,
       "windows_consent_wait_clarification_2026_12_23": "Clarifies observed controlled timing limitation and distinguishes required human-wait behavior from actual frozen candidate qualification; no runtime, license, benchmark count or release change.",
       "untimed_consent_source_2026_12_23": "Sanitized bounded controlled consent transport and completion scope, separate configured-provider source checks; Windows joined, installation and distinct installed start/publication qualification remain outstanding. No runtime, rights or benchmark count changes.",
       "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged.",
       "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change.",
       "corrected_full_wrapper_2026_12_23": "Sanitized current-source inert bootstrap, engine-bound carrier, and actual single-click wrapper compile evidence. No installed operation, new live inference, authority, release, rights or benchmark-count change.",
       "attended_install_refusal_2026_12_23": "Sanitized attended refusal before elevation, no destination created, separate controlled source repair and pending native qualification. Prior compilation/start-and-cancel evidence and benchmark counts unchanged; no installed or release claim.",
-      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change."
+      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change.",
+      "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change."
     },
     {
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "87c567d0efcc24966e8f01a0ec57e6fcfb3bef18295dc1c90e0e95ec639d6f6b",
-      "bytes": 47023,
+      "candidate_sha256": "efbc56dc72a6ae30321a408dc27b80b145b41b207b22a6430951a6080086be41",
+      "bytes": 48317,
       "sonya_owner_comparison_2026_12_23": "Sanitized controlled offline comparison milestone; no current remote trust, enablement, device authorization, network, live model, release or benchmark count change.",
       "empty_response_audit_independence_2026_12_23": "Sanitized controlled protected source assessment and historical revalidation; separate non-authorizing local availability intent. No actual provider, installation, network, release or benchmark count change.",
       "configured_provider_readback_2026_12_23": "Sanitized controlled effective provider and inspection-only review status source evidence; no activation, live inference, in-place replacement, compliance, release or benchmark count change.",
@@ -3883,7 +3892,9 @@
       "recipient_local_capture_and_attempt_2026_12_23": "Sanitized controlled protected recipient capture and original attempt evidence; no inferred acknowledgment, independent remote effect, live or installed operation, full population, authority, benchmark-count, rights or release change.",
       "attended_install_refusal_2026_12_23": "Sanitized attended refusal before elevation, no destination created, separate controlled source repair and pending native qualification. Prior compilation/start-and-cancel evidence and benchmark counts unchanged; no installed or release claim.",
       "attempt_capture_dissent_2026_12_23": "Sanitized controlled expected-attempt binding, independent default capture reconciliation and retained dissent handoff refusal. No actual provider, independent population completeness, installed qualification, rights, release or benchmark-count change.",
-      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change."
+      "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change.",
+      "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
+      "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified."
     }
   ],
   "dependency_closure": {
