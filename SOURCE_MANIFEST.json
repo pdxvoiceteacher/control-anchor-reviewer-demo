@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "99851c5b5f03f2ab8bfbe980636c6b98972b711448df92021be74adda91e5a96",
+      "candidate_sha256": "92e54ba4523737fb6fbb65c3960ea70a336879037ccbb1989f4bfccf6941056e",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 59661,
+      "bytes": 59859,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1235,7 +1235,8 @@
       "guarded_audit_applicability_2026_12_23": "Sanitized controlled source guarded applicability, independent disposition validation and protected archive readback; no actual model, native Windows, compliance, benchmark count, rights or release change.",
       "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged.",
       "expected_work_and_role_catalog_2026_12_23": "Sanitized controlled protected current-cut contradiction refusal, valid saved evidence and configured adopted role catalog/preview checks; no complete population, measured runtime, installed, compliance, release, rights or benchmark count change.",
-      "named_role_and_archive_continuity_2026_12_23": "Sanitized controlled frozen role-plan refusal and recovery, historical protected archive triplet readback and inconsistent evidence sequence refusal. No complete population, live model, installation, compliance, release, rights or benchmark count change."
+      "named_role_and_archive_continuity_2026_12_23": "Sanitized controlled frozen role-plan refusal and recovery, historical protected archive triplet readback and inconsistent evidence sequence refusal. No complete population, live model, installation, compliance, release, rights or benchmark count change.",
+      "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change."
     },
     {
       "path": "tests/test_component.py",
@@ -2931,8 +2932,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "3a05deb18d6d6a0bf971f17fc830dc2f11a6f64c5e182212772fc4bf9110d8a2",
-      "bytes": 18907,
+      "candidate_sha256": "dc5dc1d917a3b49608a7ca0f2e7d19f660cb6851dbaf4d419c13d6c61124a77c",
+      "bytes": 19206,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -2950,7 +2951,8 @@
       "guarded_audit_applicability_2026_12_23": "Sanitized controlled source guarded applicability, independent disposition validation and protected archive readback; no actual model, native Windows, compliance, benchmark count, rights or release change.",
       "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged.",
       "expected_work_and_role_catalog_2026_12_23": "Sanitized controlled protected current-cut contradiction refusal, valid saved evidence and configured adopted role catalog/preview checks; no complete population, measured runtime, installed, compliance, release, rights or benchmark count change.",
-      "named_role_and_archive_continuity_2026_12_23": "Sanitized controlled frozen role-plan refusal and recovery, historical protected archive triplet readback and inconsistent evidence sequence refusal. No complete population, live model, installation, compliance, release, rights or benchmark count change."
+      "named_role_and_archive_continuity_2026_12_23": "Sanitized controlled frozen role-plan refusal and recovery, historical protected archive triplet readback and inconsistent evidence sequence refusal. No complete population, live model, installation, compliance, release, rights or benchmark count change.",
+      "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change."
     },
     {
       "path": "tests/test_ucc_public.py",
@@ -3730,22 +3732,24 @@
       "modifications": "Interactive model-free public tech tree and optional read-only zoomable Orb, based on already public evidence; no private source copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
-      "candidate_sha256": "a59ddebf1b00e4f6f39b06a92e067164a30c240a8af405a007d0ebad6eac303d",
-      "bytes": 18855,
+      "candidate_sha256": "359de82340c147073d9df329cf598f5eed6b47381863f1943bbbafbba109e37b",
+      "bytes": 19050,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
-      "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release."
+      "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release.",
+      "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change."
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "061ff6ca4368a3ae23cf07e29e8040261839ab0f9ba53187a81b34ad86272f2e",
-      "bytes": 116658,
+      "candidate_sha256": "0a190813f24c132707de9fdd345f49de13b16e7d8e937c390a355b1ffe9b3fe6",
+      "bytes": 116853,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_READ_ONLY_PUBLIC_CONSTELLATION",
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
-      "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release."
+      "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release.",
+      "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change."
     },
     {
       "path": "ucc_custody_demo.py",
@@ -3827,18 +3831,19 @@
       "path": "docs/WINDOWS_INSTALLER_TRACKER.md",
       "description": "Public Windows installer delivery benchmarks and verified status; no private implementation or distribution.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "8b26eca97ac71245b1ca034c014cd7ceaaac753828d682cebfd0765c40733a89",
-      "bytes": 10758,
+      "candidate_sha256": "5ada96b21dce00068840401bdf572cf42eef7bbbb9f0827f86c22106492a2ec1",
+      "bytes": 11721,
       "windows_consent_wait_clarification_2026_12_23": "Clarifies observed controlled timing limitation and distinguishes required human-wait behavior from actual frozen candidate qualification; no runtime, license, benchmark count or release change.",
       "untimed_consent_source_2026_12_23": "Sanitized bounded controlled consent transport and completion scope, separate configured-provider source checks; Windows joined, installation and distinct installed start/publication qualification remain outstanding. No runtime, rights or benchmark count changes.",
-      "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged."
+      "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged.",
+      "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change."
     },
     {
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "2141b02a43dba5cc8049e652b5952aa05856b9dfbe9df11ea11f6e058584f6ef",
-      "bytes": 41861,
+      "candidate_sha256": "3084bc21757efd2e993968a06a41c086652af68a13de9a39fe48bc1fe7bb2f13",
+      "bytes": 42178,
       "sonya_owner_comparison_2026_12_23": "Sanitized controlled offline comparison milestone; no current remote trust, enablement, device authorization, network, live model, release or benchmark count change.",
       "empty_response_audit_independence_2026_12_23": "Sanitized controlled protected source assessment and historical revalidation; separate non-authorizing local availability intent. No actual provider, installation, network, release or benchmark count change.",
       "configured_provider_readback_2026_12_23": "Sanitized controlled effective provider and inspection-only review status source evidence; no activation, live inference, in-place replacement, compliance, release or benchmark count change.",
@@ -3849,7 +3854,8 @@
       "guarded_audit_applicability_2026_12_23": "Sanitized controlled source guarded applicability, independent disposition validation and protected archive readback; no actual model, native Windows, compliance, benchmark count, rights or release change.",
       "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged.",
       "expected_work_and_role_catalog_2026_12_23": "Sanitized controlled protected current-cut contradiction refusal, valid saved evidence and configured adopted role catalog/preview checks; no complete population, measured runtime, installed, compliance, release, rights or benchmark count change.",
-      "named_role_and_archive_continuity_2026_12_23": "Sanitized controlled frozen role-plan refusal and recovery, historical protected archive triplet readback and inconsistent evidence sequence refusal. No complete population, live model, installation, compliance, release, rights or benchmark count change."
+      "named_role_and_archive_continuity_2026_12_23": "Sanitized controlled frozen role-plan refusal and recovery, historical protected archive triplet readback and inconsistent evidence sequence refusal. No complete population, live model, installation, compliance, release, rights or benchmark count change.",
+      "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change."
     }
   ],
   "dependency_closure": {
