@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "f60f99b085e7196ab9e5bc7c9f9e936c9d865ca7025002ba623882197f4f6184",
+      "candidate_sha256": "c6c1268bfe276dc8fc50551f229c0f64a7c73950bc586c881320c927b27490fd",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 55838,
+      "bytes": 56350,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1228,7 +1228,8 @@
       "sonya_owner_comparison_2026_12_23": "Sanitized controlled offline comparison milestone; no current remote trust, enablement, device authorization, network, live model, release or benchmark count change.",
       "empty_response_audit_independence_2026_12_23": "Sanitized controlled protected source assessment and historical revalidation; separate non-authorizing local availability intent. No actual provider, installation, network, release or benchmark count change.",
       "configured_provider_readback_2026_12_23": "Sanitized controlled effective provider and inspection-only review status source evidence; no activation, live inference, in-place replacement, compliance, release or benchmark count change.",
-      "dedicated_role_capacity_2026_12_23": "Sanitized controlled authoring and Sophia allowance, fixed-context feasibility and protected readback; historical finite scope preserved; no actual model, installed qualification, compliance, release or benchmark count change."
+      "dedicated_role_capacity_2026_12_23": "Sanitized controlled authoring and Sophia allowance, fixed-context feasibility and protected readback; historical finite scope preserved; no actual model, installed qualification, compliance, release or benchmark count change.",
+      "expected_work_current_cut_2026_12_23": "Sanitized controlled prospective roster and current-cut readback, no witnessed closure, independent archive, missing-work or completion claim; no installed/live/release/benchmark change."
     },
     {
       "path": "tests/test_component.py",
@@ -2924,8 +2925,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "a9612a7592b39528270d79d93bf121d30b343e87f00ed79bf94d3999f33c356a",
-      "bytes": 15157,
+      "candidate_sha256": "c1a947a8b74b229cc76e0ff9daffa5def90b227518bd1e5191ea4c00f5a8720b",
+      "bytes": 15535,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -2936,7 +2937,8 @@
       "sonya_owner_comparison_2026_12_23": "Sanitized controlled offline comparison milestone; no current remote trust, enablement, device authorization, network, live model, release or benchmark count change.",
       "empty_response_audit_independence_2026_12_23": "Sanitized controlled protected source assessment and historical revalidation; separate non-authorizing local availability intent. No actual provider, installation, network, release or benchmark count change.",
       "configured_provider_readback_2026_12_23": "Sanitized controlled effective provider and inspection-only review status source evidence; no activation, live inference, in-place replacement, compliance, release or benchmark count change.",
-      "dedicated_role_capacity_2026_12_23": "Sanitized controlled authoring and Sophia allowance, fixed-context feasibility and protected readback; historical finite scope preserved; no actual model, installed qualification, compliance, release or benchmark count change."
+      "dedicated_role_capacity_2026_12_23": "Sanitized controlled authoring and Sophia allowance, fixed-context feasibility and protected readback; historical finite scope preserved; no actual model, installed qualification, compliance, release or benchmark count change.",
+      "expected_work_current_cut_2026_12_23": "Sanitized controlled prospective roster and current-cut readback, no witnessed closure, independent archive, missing-work or completion claim; no installed/live/release/benchmark change."
     },
     {
       "path": "tests/test_ucc_public.py",
@@ -3819,12 +3821,13 @@
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "486b17ad7963ed13bc8e039d4f9968f3eb2f1f0a6c48bc80d5fc3799f0dc3d26",
-      "bytes": 34444,
+      "candidate_sha256": "6b288f1bf2ad80652aa10811e4c0b71744d10e868988c652484e1abc5ebb39eb",
+      "bytes": 35485,
       "sonya_owner_comparison_2026_12_23": "Sanitized controlled offline comparison milestone; no current remote trust, enablement, device authorization, network, live model, release or benchmark count change.",
       "empty_response_audit_independence_2026_12_23": "Sanitized controlled protected source assessment and historical revalidation; separate non-authorizing local availability intent. No actual provider, installation, network, release or benchmark count change.",
       "configured_provider_readback_2026_12_23": "Sanitized controlled effective provider and inspection-only review status source evidence; no activation, live inference, in-place replacement, compliance, release or benchmark count change.",
-      "dedicated_role_capacity_2026_12_23": "Sanitized controlled authoring and Sophia allowance, fixed-context feasibility and protected readback; historical finite scope preserved; no actual model, installed qualification, compliance, release or benchmark count change."
+      "dedicated_role_capacity_2026_12_23": "Sanitized controlled authoring and Sophia allowance, fixed-context feasibility and protected readback; historical finite scope preserved; no actual model, installed qualification, compliance, release or benchmark count change.",
+      "expected_work_current_cut_2026_12_23": "Sanitized controlled prospective roster and current-cut readback, no witnessed closure, independent archive, missing-work or completion claim; no installed/live/release/benchmark change."
     }
   ],
   "dependency_closure": {

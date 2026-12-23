@@ -92,6 +92,10 @@ This verifies the handoffs and recovery under controlled conditions. It does not
 
 Two focused Windows source tests checked that a Sonya worker could inspect and acknowledge its assignment but could not perform unrelated Analyst operations. Ordinary Analyst access was unchanged. These checks did not run an installed worker, a new live model, or a two-device exchange.
 
+## Expected-work roster and current-cut reporting
+
+The controlled source-running Workbench now exposes the existing prospective expected-attempt and roster mechanism through an explicit untimed declaration and authenticated custody readback. A synthetic roster selected before the interval was retained once; after an interrupted acknowledgment, the original declaration was recovered without resubmission. The report reads the same protected current custody cut across pages, refuses a stale selection and reopens its exact retained local JSON/HTML without another request to a model. It separates observed attempts, missing exact receipts in that cut, declared exclusions and unresolved eligibility. An independent closing-period observation or completeness witness is still unavailable, so missing receipts do not establish missed work or completion. A local report digest is not independent archive trust. This is source evidence; no installed operation, actual human decision, external source verification or compliance claim follows.
+
 ## Selected model capacity in dedicated roles
 
 In controlled source execution, Control Anchor authoring used the operator-selected supported model profile rather than the obsolete fixed application reservation. The same complete source that had exceeded the old context bound was admitted under a larger configured context with a finite output allowance, and separately with a supported direct-runtime Unlimited setting. An actually smaller configured context was refused before admission; controlled proposal references and the protected authoring report were independently verified. Older policy and report behavior remained unchanged.
