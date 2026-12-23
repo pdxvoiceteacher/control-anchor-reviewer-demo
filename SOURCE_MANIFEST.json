@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "88f4cfe2bd8e491438fac160d54f10752c1dc1a472ce2e8da7c4404d09c7cbcf",
+      "candidate_sha256": "36fc0fa920a1abecd6339da77769459a582bf06906896be2730ce315951e6bf5",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 58391,
+      "bytes": 58717,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1232,7 +1232,8 @@
       "expected_work_current_cut_2026_12_23": "Sanitized controlled prospective roster and current-cut readback, no witnessed closure, independent archive, missing-work or completion claim; no installed/live/release/benchmark change.",
       "selected_capacity_three_role_2026_12_23": "Sanitized controlled prior Challenge/Synthesis capacity and exact retained pair, dissent, reopen; separate sender result provenance component scope, no remote effect, actual model, installation, release or benchmark count change.",
       "untimed_consent_source_2026_12_23": "Sanitized bounded controlled consent transport and completion scope, separate configured-provider source checks; Windows joined, installation and distinct installed start/publication qualification remain outstanding. No runtime, rights or benchmark count changes.",
-      "guarded_audit_applicability_2026_12_23": "Sanitized controlled source guarded applicability, independent disposition validation and protected archive readback; no actual model, native Windows, compliance, benchmark count, rights or release change."
+      "guarded_audit_applicability_2026_12_23": "Sanitized controlled source guarded applicability, independent disposition validation and protected archive readback; no actual model, native Windows, compliance, benchmark count, rights or release change.",
+      "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged."
     },
     {
       "path": "tests/test_component.py",
@@ -2928,8 +2929,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "fca6d4e51a8fee353b6c042e8a2ba63d11173d8ac21a48ed06113881d33535ee",
-      "bytes": 17575,
+      "candidate_sha256": "e6c16de2cbd48a20eed5d505b18cb2d12bb93ecc572974ed9fc62e2246c78d5d",
+      "bytes": 17830,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -2944,7 +2945,8 @@
       "expected_work_current_cut_2026_12_23": "Sanitized controlled prospective roster and current-cut readback, no witnessed closure, independent archive, missing-work or completion claim; no installed/live/release/benchmark change.",
       "selected_capacity_three_role_2026_12_23": "Sanitized controlled prior Challenge/Synthesis capacity and exact retained pair, dissent, reopen; separate sender result provenance component scope, no remote effect, actual model, installation, release or benchmark count change.",
       "untimed_consent_source_2026_12_23": "Sanitized bounded controlled consent transport and completion scope, separate configured-provider source checks; Windows joined, installation and distinct installed start/publication qualification remain outstanding. No runtime, rights or benchmark count changes.",
-      "guarded_audit_applicability_2026_12_23": "Sanitized controlled source guarded applicability, independent disposition validation and protected archive readback; no actual model, native Windows, compliance, benchmark count, rights or release change."
+      "guarded_audit_applicability_2026_12_23": "Sanitized controlled source guarded applicability, independent disposition validation and protected archive readback; no actual model, native Windows, compliance, benchmark count, rights or release change.",
+      "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged."
     },
     {
       "path": "tests/test_ucc_public.py",
@@ -3819,17 +3821,18 @@
       "path": "docs/WINDOWS_INSTALLER_TRACKER.md",
       "description": "Public Windows installer delivery benchmarks and verified status; no private implementation or distribution.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "6422b0e016d1edcba5a71a4be0bfa1840aea0eaefdc5befecfde96b4b0c332a7",
-      "bytes": 9731,
+      "candidate_sha256": "8b26eca97ac71245b1ca034c014cd7ceaaac753828d682cebfd0765c40733a89",
+      "bytes": 10758,
       "windows_consent_wait_clarification_2026_12_23": "Clarifies observed controlled timing limitation and distinguishes required human-wait behavior from actual frozen candidate qualification; no runtime, license, benchmark count or release change.",
-      "untimed_consent_source_2026_12_23": "Sanitized bounded controlled consent transport and completion scope, separate configured-provider source checks; Windows joined, installation and distinct installed start/publication qualification remain outstanding. No runtime, rights or benchmark count changes."
+      "untimed_consent_source_2026_12_23": "Sanitized bounded controlled consent transport and completion scope, separate configured-provider source checks; Windows joined, installation and distinct installed start/publication qualification remain outstanding. No runtime, rights or benchmark count changes.",
+      "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged."
     },
     {
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "0dc6828b19db74200436481138c79acaf2eed859c1c9b0492f95df6d4da0160d",
-      "bytes": 38971,
+      "candidate_sha256": "b272271780626c4fa1dc643fcb058dacb13ea2557896c74f9d8bf04fca6d4859",
+      "bytes": 39582,
       "sonya_owner_comparison_2026_12_23": "Sanitized controlled offline comparison milestone; no current remote trust, enablement, device authorization, network, live model, release or benchmark count change.",
       "empty_response_audit_independence_2026_12_23": "Sanitized controlled protected source assessment and historical revalidation; separate non-authorizing local availability intent. No actual provider, installation, network, release or benchmark count change.",
       "configured_provider_readback_2026_12_23": "Sanitized controlled effective provider and inspection-only review status source evidence; no activation, live inference, in-place replacement, compliance, release or benchmark count change.",
@@ -3837,7 +3840,8 @@
       "expected_work_current_cut_2026_12_23": "Sanitized controlled prospective roster and current-cut readback, no witnessed closure, independent archive, missing-work or completion claim; no installed/live/release/benchmark change.",
       "selected_capacity_three_role_2026_12_23": "Sanitized controlled prior Challenge/Synthesis capacity and exact retained pair, dissent, reopen; separate sender result provenance component scope, no remote effect, actual model, installation, release or benchmark count change.",
       "untimed_consent_source_2026_12_23": "Sanitized bounded controlled consent transport and completion scope, separate configured-provider source checks; Windows joined, installation and distinct installed start/publication qualification remain outstanding. No runtime, rights or benchmark count changes.",
-      "guarded_audit_applicability_2026_12_23": "Sanitized controlled source guarded applicability, independent disposition validation and protected archive readback; no actual model, native Windows, compliance, benchmark count, rights or release change."
+      "guarded_audit_applicability_2026_12_23": "Sanitized controlled source guarded applicability, independent disposition validation and protected archive readback; no actual model, native Windows, compliance, benchmark count, rights or release change.",
+      "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged."
     }
   ],
   "dependency_closure": {
