@@ -92,6 +92,10 @@ This verifies the handoffs and recovery under controlled conditions. It does not
 
 Two focused Windows source tests checked that a Sonya worker could inspect and acknowledge its assignment but could not perform unrelated Analyst operations. Ordinary Analyst access was unchanged. These checks did not run an installed worker, a new live model, or a two-device exchange.
 
+## Controlled Sonya owner comparison
+
+A local source-running workflow exercised separate invitation, receiving owner response, sender cross-confirmation and recipient reciprocal comparison in two isolated custody stores with injected installation identities. The two sides retained separately attributable evidence, required explicit confirmation without a human-input deadline, rejected inconsistent or changed material, and recovered the original records after interrupted acknowledgements without duplicate events. A deliberately withdrawn invitation remained unobservable at the offline recipient; the recipient reported the current remote state as unknown rather than granting authority. No node was enabled or made eligible, no physical-device identity was authenticated, no peer endpoint was contacted and no model ran. This is a controlled foundation for owner-only enrollment, not a completed two-device enrollment or compute-sharing demonstration.
+
 ## Integration gates
 
 `Controlled` means a real code path was exercised with one or more test substitutes. `Bounded live` means the observed effect came from a real endpoint or model in the stated scope. `Open` means the stated acceptance check has not passed. A gate passes only when all of its required sub-actions are observed and retained at the required evidence level.
@@ -109,7 +113,7 @@ Two focused Windows source tests checked that a Sonya worker could inspect and a
 ## Separate qualification tracks
 
 - **Hosted ChatGPT:** verify discovery in the intended workspace, one authorized fictional read, and a fresh refusal after access is withdrawn while the tunnel stays healthy. A fuller hosted workflow must separately prove that a plugin-originated task can be reviewed, corrected, exported and reopened as the same native record. Neither blocks the standalone build.
-- **Two-device Sonya:** verify owner-only enrollment on both devices; distinguish discovery, enablement and permission; prove the receiving device’s current acceptance/refusal and the return of attributable results. Loopback is not a two-device test.
+- **Two-device Sonya:** the controlled offline comparison sequence has passed; verify actual owner-only enrollment on both devices; distinguish discovery, enablement and permission; prove the receiving device’s current acceptance/refusal and the return of attributable results. Loopback is not a two-device test.
 
 ## Maintaining the record
 

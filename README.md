@@ -78,6 +78,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 **[December 21: Controlled Windows role handoffs](docs/BRAIN_INTEGRATION_TRACKER.md#december-21-controlled-windows-role-handoffs).** In the source-running Workbench, scripted replies exercised Analyst → Challenge → Synthesis with separate role inputs and token allowances. The protected Atlas report reopened without another request. The public demo remains offline and model-free.
 
+**[Controlled Sonya owner comparison](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-sonya-owner-comparison).** Two isolated source-running custody stores exercised invitation, response, sender cross-confirmation and reciprocal comparison, with explicit owner decisions and exact saved-result recovery. No device enrollment or execution permission was granted. This is not a network or physical-device test.
+
 **[December 20: Windows worker access](docs/BRAIN_INTEGRATION_TRACKER.md#december-20-windows-worker-access).** Focused Windows source tests verified that Sonya workers stay within their assignment permissions. The public demo is unchanged.
 
 **[December 13 development update](docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-13.md):** The public demo is still model-free. Private development captured one real response from a local model on one computer and verified that saved record without calling the model again. Separately, a controlled run used fictional evidence to prove the reviewer handoff and private Atlas advisory preview. Neither result proves a live Sophia model judgment, installed operation, a two-device run, or the full Brain.
