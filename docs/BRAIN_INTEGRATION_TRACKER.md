@@ -144,3 +144,7 @@ A local source-running workflow exercised separate invitation, receiving owner r
 For every change, keep the stable benchmark ID, date, tested revision and evidence tier. Record the actual entry point, evidence inspected, expected result, observed result, and what remains open. Do not replace failed historical evidence or transfer a result to a different revision without checking the affected code. The public tracker links only shareable evidence; private raw data, identifiers and operational details stay protected. This repository is still an offline reviewer demo, not the Windows product download.
 
 [Back to the reviewer demo](../README.md)
+
+### Windows delivery boundary: consent timing
+
+Controlled source checks retained a simulated delayed Windows consent return for application-only Setup and started a fresh bounded returned-process check, without active installation authority during the wait. Separate configured-provider Setup checks retained the original generation-policy and startup boundaries. Neither establishes installation or installed Brain execution. The public offline demo remains model-free, and scoped demo evidence remains 11 of 12. See the [Windows installer tracker](WINDOWS_INSTALLER_TRACKER.md).
