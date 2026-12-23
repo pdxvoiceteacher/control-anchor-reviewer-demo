@@ -3730,20 +3730,22 @@
       "modifications": "Interactive model-free public tech tree and optional read-only zoomable Orb, based on already public evidence; no private source copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
-      "candidate_sha256": "f823402f036f9525e71312d3adf8bdd9380e9ace19085a3805b7e8007ad31009",
-      "bytes": 17247,
-      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
+      "candidate_sha256": "a59ddebf1b00e4f6f39b06a92e067164a30c240a8af405a007d0ebad6eac303d",
+      "bytes": 18855,
+      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
+      "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release."
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "93e504cd2b49523cfe4ce0d00490adc735245b6a35fe9381785a1b4f1fde0c38",
-      "bytes": 115042,
+      "candidate_sha256": "061ff6ca4368a3ae23cf07e29e8040261839ab0f9ba53187a81b34ad86272f2e",
+      "bytes": 116658,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_READ_ONLY_PUBLIC_CONSTELLATION",
-      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change."
+      "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
+      "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release."
     },
     {
       "path": "ucc_custody_demo.py",
