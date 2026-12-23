@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "863ede594749bb8cc28379188a24b3952c3c3eecc13198ff248c384abfa15f15",
+      "candidate_sha256": "385b63999062614546ba23c139f52f117263f35d299041f5bf8fe01934031fb6",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 51034,
+      "bytes": 51268,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -2919,8 +2919,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "0b07b6f368ded777fd4fd8325a265764673b9fe58ade2a114ab2cb5512fcc875",
-      "bytes": 10659,
+      "candidate_sha256": "787dd7918d9cdabf3e3a697882ce3a6531fbdecff25f732d034940f5faf3a5fa",
+      "bytes": 10893,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -3771,8 +3771,8 @@
     },
     {
       "path": "docs/FUNDING_DEMO.md",
-      "candidate_sha256": "d434057a122c7fea849e8f46ff39a325476860a562c9e9e70934962bc8394153",
-      "bytes": 3907,
+      "candidate_sha256": "2258d349e057750bc2f99b766a6eb43867bd134c2ff7b2e55db289f0d6f17fb3",
+      "bytes": 4062,
       "description": "New public-safe development summary or funding walkthrough with invented fixture inputs; no private implementation or operational records.",
       "license": "Existing repository rights and notices preserved.",
       "windows_delivery_update_2026_12_19": "Public-safe link/readback of controlled Windows development; no runtime, license or installer-release change."
@@ -3802,8 +3802,8 @@
       "path": "docs/WINDOWS_INSTALLER_TRACKER.md",
       "description": "Public Windows installer delivery benchmarks and verified status; no private implementation or distribution.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "49675f9d67c2fa636bf44a2248285a062d36fc38e83bb3a80e4d120a025b91a4",
-      "bytes": 6890
+      "candidate_sha256": "231e020f96028d1e62a2d93b56d0074b4eb05649bf0db8c56865d14a84ecf4d5",
+      "bytes": 7565
     },
     {
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
