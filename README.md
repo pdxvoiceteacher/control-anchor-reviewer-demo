@@ -48,6 +48,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 
 ### What runs today
 
+**[Controlled source: independently reperformed reconciliation and handoff traceability](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-independently-reperformed-reconciliation-and-handoff-traceability).** The native source workflow independently reperformed a reconciliation of supplied typed records, preserved Sophia's assessment, verified the protected export and reopened the retained assessment. Local sender and receiver traceability advanced; the expanded archive remains on HOLD. File-only preparation of an uninstalled configuration draft for a separate direct-model carrier was verified without inference.
+
 **[Controlled source: authored controls to a user-authored role workflow](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-authored-controls-to-a-user-authored-role-workflow).** Explicit control-mode selection and plan authoring reached controlled admission, recovery of one original Analyst task, and a separately validated Challenge preview; no new live model run is claimed.
 
 **[Controlled source: partitioned Sophia audit readback](docs/BRAIN_INTEGRATION_TRACKER.md#controlled-source-partitioned-sophia-audit-readback).** A Workbench menu check distinguished partial from complete archive coverage in an offline Atlas report.
