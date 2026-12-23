@@ -11,6 +11,8 @@ the complete installed workflow is qualified.
 
 **[Expected-work roster and current-cut reporting](BRAIN_INTEGRATION_TRACKER.md#expected-work-roster-and-current-cut-reporting).** The protected prospective roster is now available through a guided source-running Home route. Current custody-cut evidence is read back separately from attempt-population reports; source completeness and actual work completion remain unassessed.
 
+**[Selected-capacity three-role handoff](BRAIN_INTEGRATION_TRACKER.md#selected-capacity-three-role-handoff).** The source-running retained Analyst, Challenge and Synthesis workflow verified separately selected supported provider budgets, original evidence and unresolved dissent. A distinct controlled sender-return receipt also retains provenance without proving a remote effect. These are not live inference or actual installed operation.
+
 **[Selected model capacity in dedicated roles](BRAIN_INTEGRATION_TRACKER.md#selected-model-capacity-in-dedicated-roles).** Controlled source verification exercised finite and supported Unlimited authoring wire settings, and a dedicated Sophia advisory policy with independently reconstructed partitions. The original finite policy and protected history remained unchanged. Real context and response-size limits still apply; no inference or installed proof is asserted.
 
 **[Configured provider and Settings readback](BRAIN_INTEGRATION_TRACKER.md#configured-provider-and-settings-readback).** Controlled source checks distinguish no configured model, an effective server-backed profile and a sealed direct-runtime profile. The settings readback is separate from saved connection history and never establishes runtime activation or provider eligibility.
