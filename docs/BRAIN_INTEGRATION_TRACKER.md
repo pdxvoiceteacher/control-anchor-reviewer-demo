@@ -2,7 +2,17 @@
 
 **Control Anchor: Powered by the Triadic Brain** · December 23, 2026
 
-**Current verdict: one bounded live local workflow demonstrated; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
+**Current verdict: bounded live local workflows demonstrated in source-running Windows and installed Linux scopes; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
+
+## Latest controlled and compile-only evidence
+
+**Latest development evidence · December 24, 2026 (UTC):** The next activation-repair revision passed all 26 selected Windows-hosted source qualification cases. An actual x64 engineering installer was compiled, and its sealed graphical runtime imports and executable evidence were independently verified. The unsigned candidate was delivered for private testing only. Installing and configuring this successor, then completing Start and opening installed Home, remain to be observed; the predecessor’s verified Configure and refused Start remain separate historical evidence. No new installed Windows model run or public installer distribution is claimed.
+
+A controlled selected Sophia procedure-advisory report now reads back partial and complete reference-bound work separately: seven of 14 selected rows were bound in the partial case, and all 14 in the complete case. Separate HTML and JSON reports and independent command-line readback verified the retained records without rewriting their original archives or references. That establishes selected-row report integrity and coverage, not complete audit-population reconciliation, model correctness, compliance or a live auditor run.
+
+A controlled local-provider guide now previews a selected local profile and runtime, preserves an untimed explicit decision before the bounded qualification route, and can prepare a separate provider draft from retained qualification evidence. Its offline package member binding, reopening and refusal of altered or missing inputs were exercised under controlled conditions. The draft is not adopted or installed, and the selected runtime has not been newly qualified by live generation through this guide.
+
+The established standalone count remains 11 of 12; optional hosted read-only access and a full live chain through the named harnesses are still unqualified. The Windows installer tracker remains 4 of 7. Controlled and compile-only successor evidence does not transfer the predecessor’s installed qualification to the successor.
 
 ## Controlled source: independently reperformed reconciliation and handoff traceability
 
