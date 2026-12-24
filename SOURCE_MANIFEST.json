@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "2a5eefceaa5ffe7342a22ef10d9b0789467dc66d2cd00e9199e7033c990ce514",
+      "candidate_sha256": "1dd296d8ae6b6aef680e0ef9f4c8485017785cc1ec3b83fed8320852540a7ff1",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 75894,
+      "bytes": 76568,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1261,7 +1261,8 @@
       "windows_fresh_install_configure_start_readback_2026_12_24": "Sanitized actual fresh Windows successor installation and exact Configure acceptance readback. All 1,316 declared static members independently verified; nine stopped role-service configuration receipts; Start unconfirmed at named-pipe connection, eight temporary permissions restored per rollback receipt and current service-state check unavailable. No retry, Home, live installed model, release, or benchmark-count change.",
       "named_plan_typed_work_sophia_criterion_2026_12_24": "Sanitized controlled exact four-step named role-plan readback and prior unbound Atlas step; actual typed Linux source request through protected preview, controlled graphical Work input, and owner-only selected Sophia criterion preview without scope adoption or model call. No full live named chain, compliance, release or benchmark-count change.",
       "named_grant_bound_draft_fidelity_package_2026_12_24": "Sanitized controlled exact granted Sophia criterion scope named-plan admission/recovery/controlled capture/observed recount; separate distinct prospective draft-fidelity preview only, exact package dependency/legacy closure. No independent draft result, grant, adoption, model, release, or benchmark-count change.",
-      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. No compiled payload extraction, new installation, native Start, installed Home/model, full live chain, release or benchmark-count claim."
+      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. At compile-stage only: no compiled payload extraction, installation, native Start, Home/model, full live chain, release or benchmark-count claim.",
+      "windows_installed_configuration_and_start_failure_2026_12_24": "Sanitized actual fresh installed static protected manifest verification and original Configure receipt; nine roles independently read stopped. Actual Guard terminated during separate qualification before ordinary Start, exact path-normalization mismatch located. Original failure retained; rollback/runtime readiness unconfirmed; no model/Home/full live chain/release or benchmark increment."
     },
     {
       "path": "tests/test_component.py",
@@ -2957,8 +2958,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "9d59dddf48bf060f8997009de24d8f6515ca5cef38ad2fb258495daf70c2fd46",
-      "bytes": 34983,
+      "candidate_sha256": "0d0afb3a80a4c12cda54480e32bd5ae2f5a901dfddcd9afe1250d4e24df95d56",
+      "bytes": 35657,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -3002,7 +3003,8 @@
       "windows_fresh_install_configure_start_readback_2026_12_24": "Sanitized actual fresh Windows successor installation and exact Configure acceptance readback. All 1,316 declared static members independently verified; nine stopped role-service configuration receipts; Start unconfirmed at named-pipe connection, eight temporary permissions restored per rollback receipt and current service-state check unavailable. No retry, Home, live installed model, release, or benchmark-count change.",
       "named_plan_typed_work_sophia_criterion_2026_12_24": "Sanitized controlled exact four-step named role-plan readback and prior unbound Atlas step; actual typed Linux source request through protected preview, controlled graphical Work input, and owner-only selected Sophia criterion preview without scope adoption or model call. No full live named chain, compliance, release or benchmark-count change.",
       "named_grant_bound_draft_fidelity_package_2026_12_24": "Sanitized controlled exact granted Sophia criterion scope named-plan admission/recovery/controlled capture/observed recount; separate distinct prospective draft-fidelity preview only, exact package dependency/legacy closure. No independent draft result, grant, adoption, model, release, or benchmark-count change.",
-      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. No compiled payload extraction, new installation, native Start, installed Home/model, full live chain, release or benchmark-count claim."
+      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. At compile-stage only: no compiled payload extraction, installation, native Start, Home/model, full live chain, release or benchmark-count claim.",
+      "windows_installed_configuration_and_start_failure_2026_12_24": "Sanitized actual fresh installed static protected manifest verification and original Configure receipt; nine roles independently read stopped. Actual Guard terminated during separate qualification before ordinary Start, exact path-normalization mismatch located. Original failure retained; rollback/runtime readiness unconfirmed; no model/Home/full live chain/release or benchmark increment."
     },
     {
       "path": "tests/test_ucc_public.py",
@@ -3782,8 +3784,8 @@
       "modifications": "Interactive model-free public tech tree and optional read-only zoomable Orb, based on already public evidence; no private source copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
-      "candidate_sha256": "224f9056abcc9c381e5986a2761417bbdf2a202115a225e57c787646613ef3fc",
-      "bytes": 33732,
+      "candidate_sha256": "442c3aa56a5e6dd6043863927b9fcf3dbfcedd3d85465d228329bb9414150ee9",
+      "bytes": 34406,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
       "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release.",
       "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change.",
@@ -3811,12 +3813,13 @@
       "windows_fresh_install_configure_start_readback_2026_12_24": "Sanitized actual fresh Windows successor installation and exact Configure acceptance readback. All 1,316 declared static members independently verified; nine stopped role-service configuration receipts; Start unconfirmed at named-pipe connection, eight temporary permissions restored per rollback receipt and current service-state check unavailable. No retry, Home, live installed model, release, or benchmark-count change.",
       "named_plan_typed_work_sophia_criterion_2026_12_24": "Sanitized controlled exact four-step named role-plan readback and prior unbound Atlas step; actual typed Linux source request through protected preview, controlled graphical Work input, and owner-only selected Sophia criterion preview without scope adoption or model call. No full live named chain, compliance, release or benchmark-count change.",
       "named_grant_bound_draft_fidelity_package_2026_12_24": "Sanitized controlled exact granted Sophia criterion scope named-plan admission/recovery/controlled capture/observed recount; separate distinct prospective draft-fidelity preview only, exact package dependency/legacy closure. No independent draft result, grant, adoption, model, release, or benchmark-count change.",
-      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. No compiled payload extraction, new installation, native Start, installed Home/model, full live chain, release or benchmark-count claim."
+      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. At compile-stage only: no compiled payload extraction, installation, native Start, Home/model, full live chain, release or benchmark-count claim.",
+      "windows_installed_configuration_and_start_failure_2026_12_24": "Sanitized actual fresh installed static protected manifest verification and original Configure receipt; nine roles independently read stopped. Actual Guard terminated during separate qualification before ordinary Start, exact path-normalization mismatch located. Original failure retained; rollback/runtime readiness unconfirmed; no model/Home/full live chain/release or benchmark increment."
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "699131be95585dfeebcee96921cfe9d83a5da32fcaef217697c5c2a68cd3935c",
-      "bytes": 131535,
+      "candidate_sha256": "63a9de851f1ad1afdf051b8e6d0e7e316346f79069cf67e8c2932678c16c27d8",
+      "bytes": 132209,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
@@ -3849,7 +3852,8 @@
       "windows_fresh_install_configure_start_readback_2026_12_24": "Sanitized actual fresh Windows successor installation and exact Configure acceptance readback. All 1,316 declared static members independently verified; nine stopped role-service configuration receipts; Start unconfirmed at named-pipe connection, eight temporary permissions restored per rollback receipt and current service-state check unavailable. No retry, Home, live installed model, release, or benchmark-count change.",
       "named_plan_typed_work_sophia_criterion_2026_12_24": "Sanitized controlled exact four-step named role-plan readback and prior unbound Atlas step; actual typed Linux source request through protected preview, controlled graphical Work input, and owner-only selected Sophia criterion preview without scope adoption or model call. No full live named chain, compliance, release or benchmark-count change.",
       "named_grant_bound_draft_fidelity_package_2026_12_24": "Sanitized controlled exact granted Sophia criterion scope named-plan admission/recovery/controlled capture/observed recount; separate distinct prospective draft-fidelity preview only, exact package dependency/legacy closure. No independent draft result, grant, adoption, model, release, or benchmark-count change.",
-      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. No compiled payload extraction, new installation, native Start, installed Home/model, full live chain, release or benchmark-count claim."
+      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. At compile-stage only: no compiled payload extraction, installation, native Start, Home/model, full live chain, release or benchmark-count claim.",
+      "windows_installed_configuration_and_start_failure_2026_12_24": "Sanitized actual fresh installed static protected manifest verification and original Configure receipt; nine roles independently read stopped. Actual Guard terminated during separate qualification before ordinary Start, exact path-normalization mismatch located. Original failure retained; rollback/runtime readiness unconfirmed; no model/Home/full live chain/release or benchmark increment."
     },
     {
       "path": "ucc_custody_demo.py",
@@ -3931,8 +3935,8 @@
       "path": "docs/WINDOWS_INSTALLER_TRACKER.md",
       "description": "Public Windows installer delivery benchmarks and verified status; no private implementation or distribution.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "687f359ca2d6ca0f8542a089b4aa98efc34705d23709037c5f766d2224449560",
-      "bytes": 26286,
+      "candidate_sha256": "63b23a8efda1f3ba6c590579e2209e9a34778b7f0df649b62ae544888ba402d8",
+      "bytes": 26960,
       "windows_consent_wait_clarification_2026_12_23": "Clarifies observed controlled timing limitation and distinguishes required human-wait behavior from actual frozen candidate qualification; no runtime, license, benchmark count or release change.",
       "untimed_consent_source_2026_12_23": "Sanitized bounded controlled consent transport and completion scope, separate configured-provider source checks; Windows joined, installation and distinct installed start/publication qualification remain outstanding. No runtime, rights or benchmark count changes.",
       "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged.",
@@ -3950,14 +3954,15 @@
       "conventional_windows_configure_success_start_refusal_2026_12_24": "Sanitized repaired conventional static sealed-runtime probe, actual compiler and separately installed fresh target independently verified, attended Configure success and matching protected configuration record, nine service receipts stopped/demand-start/automatic recovery disabled at configuration time. Normal-menu Start refused before activation, no retry; no current service status, installed Home, live Windows model, clean-OS installation or release. Counts 4/7 and 11/12 unchanged.",
       "windows_activation_repair_candidate_2026_12_24": "Sanitized 26 passing selected actual Windows-hosted source cases and actual x64 engineering compiler plus independently verified sealed graphical runtime imports and executable evidence. Unsigned private test candidate only; prior Configure and refused Start remain separate. No actual successor installed startup, new live Windows model, release, rights or benchmark-count change.",
       "windows_fresh_install_configure_start_readback_2026_12_24": "Sanitized actual fresh Windows successor installation and exact Configure acceptance readback. All 1,316 declared static members independently verified; nine stopped role-service configuration receipts; Start unconfirmed at named-pipe connection, eight temporary permissions restored per rollback receipt and current service-state check unavailable. No retry, Home, live installed model, release, or benchmark-count change.",
-      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. No compiled payload extraction, new installation, native Start, installed Home/model, full live chain, release or benchmark-count claim."
+      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. At compile-stage only: no compiled payload extraction, installation, native Start, Home/model, full live chain, release or benchmark-count claim.",
+      "windows_installed_configuration_and_start_failure_2026_12_24": "Sanitized actual fresh installed static protected manifest verification and original Configure receipt; nine roles independently read stopped. Actual Guard terminated during separate qualification before ordinary Start, exact path-normalization mismatch located. Original failure retained; rollback/runtime readiness unconfirmed; no model/Home/full live chain/release or benchmark increment."
     },
     {
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "9797bc8d1e5bfc112b211b55d1c3c090ab122d2bde545b2340870ef3e9b3eace",
-      "bytes": 62206,
+      "candidate_sha256": "eb01f376a56856c2b508c4296314d7c032b94bb9eb181565543f2c2334be1eb0",
+      "bytes": 62880,
       "sonya_owner_comparison_2026_12_23": "Sanitized controlled offline comparison milestone; no current remote trust, enablement, device authorization, network, live model, release or benchmark count change.",
       "empty_response_audit_independence_2026_12_23": "Sanitized controlled protected source assessment and historical revalidation; separate non-authorizing local availability intent. No actual provider, installation, network, release or benchmark count change.",
       "configured_provider_readback_2026_12_23": "Sanitized controlled effective provider and inspection-only review status source evidence; no activation, live inference, in-place replacement, compliance, release or benchmark count change.",
@@ -3994,7 +3999,8 @@
       "windows_fresh_install_configure_start_readback_2026_12_24": "Sanitized actual fresh Windows successor installation and exact Configure acceptance readback. All 1,316 declared static members independently verified; nine stopped role-service configuration receipts; Start unconfirmed at named-pipe connection, eight temporary permissions restored per rollback receipt and current service-state check unavailable. No retry, Home, live installed model, release, or benchmark-count change.",
       "named_plan_typed_work_sophia_criterion_2026_12_24": "Sanitized controlled exact four-step named role-plan readback and prior unbound Atlas step; actual typed Linux source request through protected preview, controlled graphical Work input, and owner-only selected Sophia criterion preview without scope adoption or model call. No full live named chain, compliance, release or benchmark-count change.",
       "named_grant_bound_draft_fidelity_package_2026_12_24": "Sanitized controlled exact granted Sophia criterion scope named-plan admission/recovery/controlled capture/observed recount; separate distinct prospective draft-fidelity preview only, exact package dependency/legacy closure. No independent draft result, grant, adoption, model, release, or benchmark-count change.",
-      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. No compiled payload extraction, new installation, native Start, installed Home/model, full live chain, release or benchmark-count claim."
+      "windows_qualification_report_reconciliation_2026_12_24": "Sanitized earlier failed hosted jobs preserved; corrected report consumer controlled readback; complete selected hosted source qualification six selectors, 18 primary and 14 subordinate records. Separate current complete conventional unsigned x64 Setup compile, independent PE and prepared manifest/source rows and sealed native import probe. At compile-stage only: no compiled payload extraction, installation, native Start, Home/model, full live chain, release or benchmark-count claim.",
+      "windows_installed_configuration_and_start_failure_2026_12_24": "Sanitized actual fresh installed static protected manifest verification and original Configure receipt; nine roles independently read stopped. Actual Guard terminated during separate qualification before ordinary Start, exact path-normalization mismatch located. Original failure retained; rollback/runtime readiness unconfirmed; no model/Home/full live chain/release or benchmark increment."
     }
   ],
   "dependency_closure": {
