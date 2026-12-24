@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "5ef419861a5325ea320e8ebaef75e9ed14a99170f51d5c92166622d3d98fe66b",
+      "candidate_sha256": "0bc47aff9ae970ed547e44fa0c1e2e7f5f5b4e161a226fce2a661648ca736da3",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 64903,
+      "bytes": 65288,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1245,7 +1245,8 @@
       "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
       "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified.",
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
-      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change."
+      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
+      "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change."
     },
     {
       "path": "tests/test_component.py",
@@ -2941,8 +2942,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "ec9952e078f238eb38bc3fe05637571562634f2d63ad4c31cdceaa011754d993",
-      "bytes": 24194,
+      "candidate_sha256": "92747c867fb0663533971db6ad5becad73ffa9ca5fab4cd791d3238c16814dea",
+      "bytes": 24579,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -2970,7 +2971,8 @@
       "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
       "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified.",
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
-      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change."
+      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
+      "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change."
     },
     {
       "path": "tests/test_ucc_public.py",
@@ -3750,8 +3752,8 @@
       "modifications": "Interactive model-free public tech tree and optional read-only zoomable Orb, based on already public evidence; no private source copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
-      "candidate_sha256": "ddac09c93d9d92085a43c9e7f27a27163ecf7b2ba520d7f5446d81c856186bc2",
-      "bytes": 22943,
+      "candidate_sha256": "c72e3c37bf011a2a288d9d93e39488be30d3af29f528a1fed0b499001e1579f3",
+      "bytes": 23265,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
       "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release.",
       "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change.",
@@ -3763,12 +3765,13 @@
       "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
       "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified.",
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
-      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change."
+      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
+      "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change."
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "77b3c75053175630f45805cb2c96a869c1eb3733e545c18f7a2b356e766e6a89",
-      "bytes": 120746,
+      "candidate_sha256": "2f0df4976539808394a3409a1e5df1401c9aaf42d2bfcceb29faad3ee03a5947",
+      "bytes": 121068,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
@@ -3785,7 +3788,8 @@
       "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
       "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified.",
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
-      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change."
+      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
+      "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change."
     },
     {
       "path": "ucc_custody_demo.py",
@@ -3883,8 +3887,8 @@
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "f276b5502f683ea76367c5641ab0d3570fa9e436da59271629f5af922c151867",
-      "bytes": 50810,
+      "candidate_sha256": "82bfd4954c3ed3eb82655f93df4ddc37ec81440d2d20f923c67f6bfc4fb2d96f",
+      "bytes": 51195,
       "sonya_owner_comparison_2026_12_23": "Sanitized controlled offline comparison milestone; no current remote trust, enablement, device authorization, network, live model, release or benchmark count change.",
       "empty_response_audit_independence_2026_12_23": "Sanitized controlled protected source assessment and historical revalidation; separate non-authorizing local availability intent. No actual provider, installation, network, release or benchmark count change.",
       "configured_provider_readback_2026_12_23": "Sanitized controlled effective provider and inspection-only review status source evidence; no activation, live inference, in-place replacement, compliance, release or benchmark count change.",
@@ -3905,7 +3909,8 @@
       "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
       "linux_named_harness_route_2026_12_23": "Sanitized controlled Linux configuration and named harness route checks; actual host deployment and live integration unverified.",
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
-      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change."
+      "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
+      "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change."
     }
   ],
   "dependency_closure": {
