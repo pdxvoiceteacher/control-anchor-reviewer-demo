@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "8f8329036c0f721518c49bd4fdf619631078dee90f8ca475ec7a356a87f6c2a9",
+      "candidate_sha256": "ac7881b4ce9bc92400163c53938bc907e888b7147274feb4df6fcb0cf2972a14",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 66646,
+      "bytes": 67278,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -1247,8 +1247,9 @@
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
       "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
       "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change.",
-      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent compile-only conventional Windows helper verification; not completed successor installer, consent, installation, startup, release, rights or benchmark-count change.",
-      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only."
+      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent conventional Windows helper compile-only current C equivalence and controlled Windows source qualification 16 cases/48 phase records; no full successor Setup compile, consent, installation, installed startup, release, rights or benchmark-count change.",
+      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only.",
+      "installed_linux_live_unknown_2026_12_24": "Sanitized separate owner-observed fresh installed Linux governed local Qwen request, selected 256-token allowance length stop retained UNKNOWN/PENDING, independent copied report/reference verification and owned service stop. No normal-stop accepted proposal, correctness, full named chain, native-runtime or Windows installed qualification, release, rights or benchmark-count change."
     },
     {
       "path": "tests/test_component.py",
@@ -2944,8 +2945,8 @@
     },
     {
       "path": "docs/PUBLIC_SUBSYSTEMS.md",
-      "candidate_sha256": "6759a23aea66c4ad116e048ab85d84773b063755505d68f4210c17c03b8dfe94",
-      "bytes": 25932,
+      "candidate_sha256": "943f55c31f47c065597b9512276aa0f08fb5d719c4ee2e4e927c614d6b99d090",
+      "bytes": 26564,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Bounded UCC public extraction: synthetic demonstration, focused tests, promotion guidance or public-only qualification evidence. AI-assisted under owner instruction.",
@@ -2975,8 +2976,9 @@
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
       "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
       "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change.",
-      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent compile-only conventional Windows helper verification; not completed successor installer, consent, installation, startup, release, rights or benchmark-count change.",
-      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only."
+      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent conventional Windows helper compile-only current C equivalence and controlled Windows source qualification 16 cases/48 phase records; no full successor Setup compile, consent, installation, installed startup, release, rights or benchmark-count change.",
+      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only.",
+      "installed_linux_live_unknown_2026_12_24": "Sanitized separate owner-observed fresh installed Linux governed local Qwen request, selected 256-token allowance length stop retained UNKNOWN/PENDING, independent copied report/reference verification and owned service stop. No normal-stop accepted proposal, correctness, full named chain, native-runtime or Windows installed qualification, release, rights or benchmark-count change."
     },
     {
       "path": "tests/test_ucc_public.py",
@@ -3756,8 +3758,8 @@
       "modifications": "Interactive model-free public tech tree and optional read-only zoomable Orb, based on already public evidence; no private source copied.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_REQUESTED_SANITIZED_PUBLIC_TECH_TREE",
-      "candidate_sha256": "57dbf1fd9222047061e0aa2a2639d0613c440749c3cf6423ffcee65e5290f384",
-      "bytes": 24235,
+      "candidate_sha256": "51b411fd03859c8b20b064c3d868d15673ed2d934c56e15099a602161514e0a3",
+      "bytes": 24755,
       "integrity_refresh_2026_12_13": "Public documentation byte identity reconciled; no software evidence or license change.",
       "progress_readback_2026_12_23": "Current public-safe scoped progress only. Historical map nodes, source restrictions, evidence tiers, scripts, styles and rights unchanged; no new executable capability, installation or release.",
       "corrected_carrier_engine_2026_12_23": "Sanitized verified application-only carrier and independent external x64 Setup engine compilation; no full successor wrapper, installed operation, new live inference, authority, release, rights or benchmark-count change.",
@@ -3771,13 +3773,14 @@
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
       "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
       "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change.",
-      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent compile-only conventional Windows helper verification; not completed successor installer, consent, installation, startup, release, rights or benchmark-count change.",
-      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only."
+      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent conventional Windows helper compile-only current C equivalence and controlled Windows source qualification 16 cases/48 phase records; no full successor Setup compile, consent, installation, installed startup, release, rights or benchmark-count change.",
+      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only.",
+      "installed_linux_live_unknown_2026_12_24": "Sanitized separate owner-observed fresh installed Linux governed local Qwen request, selected 256-token allowance length stop retained UNKNOWN/PENDING, independent copied report/reference verification and owned service stop. No normal-stop accepted proposal, correctness, full named chain, native-runtime or Windows installed qualification, release, rights or benchmark-count change."
     },
     {
       "path": "docs/BRAIN_CONSTELLATION.html",
-      "candidate_sha256": "5ef15116064965232e5c3c772b8506b7a759cb756de94a50d8de13b30bd4ad9e",
-      "bytes": 122038,
+      "candidate_sha256": "bfbc0ceec4ed6cc03c1c77cf7425a29b45118da9c6873081b765504de0952c5c",
+      "bytes": 122558,
       "origin": "NEW",
       "source_basis_paths": [],
       "modifications": "Restores the original Constellation layout with 42 nodes, 86 design functions and 47 typed connections in an owner-approved public read-only edition. Private source locators and edit/proposal actions are not included.",
@@ -3796,8 +3799,9 @@
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
       "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
       "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change.",
-      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent compile-only conventional Windows helper verification; not completed successor installer, consent, installation, startup, release, rights or benchmark-count change.",
-      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only."
+      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent conventional Windows helper compile-only current C equivalence and controlled Windows source qualification 16 cases/48 phase records; no full successor Setup compile, consent, installation, installed startup, release, rights or benchmark-count change.",
+      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only.",
+      "installed_linux_live_unknown_2026_12_24": "Sanitized separate owner-observed fresh installed Linux governed local Qwen request, selected 256-token allowance length stop retained UNKNOWN/PENDING, independent copied report/reference verification and owned service stop. No normal-stop accepted proposal, correctness, full named chain, native-runtime or Windows installed qualification, release, rights or benchmark-count change."
     },
     {
       "path": "ucc_custody_demo.py",
@@ -3879,8 +3883,8 @@
       "path": "docs/WINDOWS_INSTALLER_TRACKER.md",
       "description": "Public Windows installer delivery benchmarks and verified status; no private implementation or distribution.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "859469ed33b616c8b27948da705e96b6482299da6ce5ebac639a39016d9b10e3",
-      "bytes": 15941,
+      "candidate_sha256": "5d05b2fdb11f8f6ee55f485bd52b32a53615ef0ee94ee7fa3d574d1f1cb8c7ff",
+      "bytes": 16191,
       "windows_consent_wait_clarification_2026_12_23": "Clarifies observed controlled timing limitation and distinguishes required human-wait behavior from actual frozen candidate qualification; no runtime, license, benchmark count or release change.",
       "untimed_consent_source_2026_12_23": "Sanitized bounded controlled consent transport and completion scope, separate configured-provider source checks; Windows joined, installation and distinct installed start/publication qualification remain outstanding. No runtime, rights or benchmark count changes.",
       "application_consent_windows_source_2026_12_23": "Sanitized four independently passed controlled Windows source cohorts and focused qualification scope; new carrier preparation stopped before writes. Earlier executable, release, runtime authority, rights and benchmark counts unchanged.",
@@ -3890,14 +3894,14 @@
       "corrected_windows_source_and_native_inert_job_2026_12_23": "Sanitized successor source qualification, four distinct controlled Windows cohorts, and separately retained actual inert Job observation. No actual consent-and-install, model, successor compilation, release, rights or benchmark-count change.",
       "corrected_windows_wrapper_compile_2026_12_23": "Sanitized hosted successor wrapper compilation and independent executable, embedded payload and engine verification; no actual install, consent, live, release, rights or benchmark-count change.",
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
-      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent compile-only conventional Windows helper verification; not completed successor installer, consent, installation, startup, release, rights or benchmark-count change."
+      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent conventional Windows helper compile-only current C equivalence and controlled Windows source qualification 16 cases/48 phase records; no full successor Setup compile, consent, installation, installed startup, release, rights or benchmark-count change."
     },
     {
       "path": "docs/BRAIN_INTEGRATION_TRACKER.md",
       "description": "Public integration gates, evidence scope, and remaining work; no private implementation or underlying records.",
       "license": "Existing repository rights and notices preserved.",
-      "candidate_sha256": "89a35b21337b9fc99899450ac610aef6e02a9df4351de770fc7327a407dab9f5",
-      "bytes": 52734,
+      "candidate_sha256": "e4d0b83cf5352f0d1b7f17b1f11ef170013582751c4005e04e9079a299e0e9b3",
+      "bytes": 53366,
       "sonya_owner_comparison_2026_12_23": "Sanitized controlled offline comparison milestone; no current remote trust, enablement, device authorization, network, live model, release or benchmark count change.",
       "empty_response_audit_independence_2026_12_23": "Sanitized controlled protected source assessment and historical revalidation; separate non-authorizing local availability intent. No actual provider, installation, network, release or benchmark count change.",
       "configured_provider_readback_2026_12_23": "Sanitized controlled effective provider and inspection-only review status source evidence; no activation, live inference, in-place replacement, compliance, release or benchmark count change.",
@@ -3920,8 +3924,9 @@
       "attended_successor_api_composition_2026_12_23": "Sanitized attended Setup open and failed Install before elevation/target creation; separate controlled source composition repair awaits native verification. Static-application and explicit Configure direction is planned only. No installed startup, live, public binary, release, rights or benchmark-count change.",
       "owner_observed_offline_linux_image_2026_12_23": "Sanitized owner-observed offline Linux image construction and subsequent isolated actual entry-point help with matching embedded build identity. Actual service deployment, governed workflow and live-model execution remain unproved. No installed or public binary, release, rights or benchmark-count change.",
       "owner_observed_linux_simulator_infrastructure_2026_12_23": "Sanitized owner-observed isolated deterministic protocol simulator startup/authenticated readiness, image runtime imports/profile schemas/SQLite, stopped services and zero model requests. Infrastructure only, no governed evaluator or named-harness execution, live inference, Windows installation, public binary, release, rights or benchmark-count change.",
-      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent compile-only conventional Windows helper verification; not completed successor installer, consent, installation, startup, release, rights or benchmark-count change.",
-      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only."
+      "conventional_windows_helper_compile_2026_12_24": "Sanitized independent conventional Windows helper compile-only current C equivalence and controlled Windows source qualification 16 cases/48 phase records; no full successor Setup compile, consent, installation, installed startup, release, rights or benchmark-count change.",
+      "controlled_distinct_principal_2026_12_24": "Sanitized controlled distinct authenticated Analyst-to-Challenge first edge, selected archive and separately retained identity/ledger/backup/report/credential checks; no deployed multi-principal environment, live chain, full completion, release, rights or benchmark-count change. Attended live-launch stopped before preparation; controlled input repair only.",
+      "installed_linux_live_unknown_2026_12_24": "Sanitized separate owner-observed fresh installed Linux governed local Qwen request, selected 256-token allowance length stop retained UNKNOWN/PENDING, independent copied report/reference verification and owned service stop. No normal-stop accepted proposal, correctness, full named chain, native-runtime or Windows installed qualification, release, rights or benchmark-count change."
     }
   ],
   "dependency_closure": {
