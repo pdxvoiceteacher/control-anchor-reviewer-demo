@@ -23,7 +23,11 @@ Use public or synthetic inputs. Do not copy private code, research, operational
 records, credentials or personal information into an issue, commit or test fixture.
 Do not activate providers, peer networking, remote execution or paid services.
 Preserve security and privacy controls, copied source identities and original
-historical records. A test pass is not proof of production security, useful AI
+historical records. Treat selected Windows source qualification and installer
+compilation, local nonbusiness provider protocol tests and controlled mathematical
+method checks as distinct from installation or live joined-role qualification.
+Record ambiguity, missing evidence and contradiction separately; no test outcome
+confers new authority. A test pass is not proof of production security, useful AI
 performance, professional assurance or deployed community compute.
 
 ## Validate and report
