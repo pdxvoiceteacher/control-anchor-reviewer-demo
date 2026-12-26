@@ -4,6 +4,8 @@
 
 **What actually ran:** In the [verified Windows development run](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md), one local model answered a fictional reconciliation request. An independent rule found the discrepancy, Sophia checked that the observations were tied to the evidence and returned HOLD, and a fresh Home process reopened the verified export without calling the model again. Review stayed pending. That was a source-running Workbench, not a public download or installed release.
 
+**Current installed application milestone (December 25, 2026):** A separately attended Windows engineering installation reached installed graphical Home in read-only status mode, advancing the [scoped installer tracker](WINDOWS_INSTALLER_TRACKER.md) to five of seven checkpoints (I1–I5). That installed session did not run a live model job; the December 18 result above was a source-running development exercise.
+
 ## Try it in three minutes
 
 Use an existing Python 3.12 installation and start in the root of this repository. No packages, API keys, model or internet connection are needed after checkout. Use fictional inputs only.
@@ -30,4 +32,4 @@ Both commands use the public reviewer demo as published. A rerun needs new outpu
 
 [December 19 delivery update](BRAIN_DEVELOPMENT_PROGRESS_2026-12-19.md): Setup’s launch routes were verified and packaging inputs rebuilt. The [Windows installer tracker](WINDOWS_INSTALLER_TRACKER.md) records verified engine compilation, including the latest source-qualified successor. The first secure-staging launcher build failed its final checkout verification. The corrected full single-click wrapper subsequently compiled, linked, passed final checkout verification and artifact retention, and was independently inspected. The unsigned, owner-only candidate subsequently passed the actual native Setup start-and-cancel check on Windows with a fresh standard destination, secure staging and no installation. At that dated checkpoint, three of seven installer benchmarks had scoped proof; full installation qualification and public release remained pending. See the [live installer tracker](WINDOWS_INSTALLER_TRACKER.md) for the current verified count, evidence scope, and outstanding qualification steps.
 
-Qualify a clean Windows install from the verified source: launch Home from the installed entry point, complete a fresh fictional control task, and independently verify that the exported evidence reopens without redispatch. This milestone is separate from the optional hosted ChatGPT connection and separate from multi-device operation.
+The next scoped milestones are I6, completing a fresh fictional control task through installed live Work, and I7, independently verifying that the retained evidence reopens and recovery does not redispatch. Clean-OS installation and distribution qualification remain separate. These milestones are separate from the optional hosted ChatGPT connection and from multi-device operation.
