@@ -3,6 +3,7 @@ from pathlib import Path
 import html
 import json
 import sys
+from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / 'docs/brain-map'
@@ -28,6 +29,7 @@ def render(data):
     updates = data.get('development_updates', [])
     update_links = (' · '.join(f'[{label}]({path})' for label, path in updates) +
                     '. The graphical inventory below retains its original evidence snapshot.\n\n') if updates else ''
+    update_html = ('<p>' + ' · '.join(f'<a href="{html.escape(urljoin(BASE + "main/docs/brain-map/", path), quote=True)}">{html.escape(label)}</a>' for label, path in updates) + '. The graphical inventory below retains its original evidence snapshot.</p>') if updates else ''
     intro=f'''# Explore the Triadic Brain
 
 {update_links}[Back to the front page](../../README.md) · [Detailed product crosswalk](../PRODUCT_MAP.md)
@@ -76,7 +78,7 @@ A status change needs evidence for that specific scope. Do not promote private d
     nav=''.join(f'<a href="#{f["id"]}">{n:02}. {html.escape(f["name"])}</a>' for n,f in enumerate(families,1))
     page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><title>Triadic Brain · Function explorer</title><style>
 *{box-sizing:border-box}code{overflow-wrap:anywhere}body{margin:0;background:#07111f;color:#e9f2fb;font:18px/1.6 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:24px}a{color:#87e4ff;text-underline-offset:4px}a:focus-visible{outline:3px solid #fff;outline-offset:5px}svg{display:block;width:100%;height:auto}svg a:focus-visible circle,svg a:hover circle{stroke:#fff;stroke-width:6}nav{display:flex;flex-wrap:wrap;gap:12px}nav a{padding:12px;background:#14263a;border:1px solid #45627e;border-radius:8px}section{margin:32px 0;padding:24px;border:1px solid #45627e;border-radius:16px;scroll-margin-top:16px}section:target{border:3px solid #87e4ff}h1{line-height:1.2}h2{font-size:1.4rem}.status{font-weight:700}.coded{color:#65f5c8}.development{color:#ffd479}.proposed{color:#b6a0ff}.skip{display:block}li{margin:10px 0}@media(max-width:600px){main{padding:16px}section{padding:16px}nav{display:grid}svg{min-width:0}h1{font-size:1.8rem}}
-</style></head><body><main><a class="skip" href="#families">Skip graphic and choose a family</a><h1>The Triadic Brain function explorer</h1><p>Select a numbered region or use the family links. These are scoped evidence labels, not a whole-product completion score.</p>'''+interactive+f'<p>Reviewed {data["reviewed_at"]}. Public baseline <code>{data["source_commit"]}</code>. Development reports retain their original dates; unknown installed and live proof is not upgraded by this map.</p><p><strong>CODED</strong>: bounded public-demo implementation. <strong>DEVELOPMENT</strong>: broader development; bounded public subcomponents are identified below. <strong>PROPOSED</strong>: broader design or research, not delivery.</p><nav id="families" aria-label="Function families">'+nav+'</nav>'+''.join(sections)+'</main></body></html>\n'
+</style></head><body><main><a class="skip" href="#families">Skip graphic and choose a family</a><h1>The Triadic Brain function explorer</h1><p>Select a numbered region or use the family links. These are scoped evidence labels, not a whole-product completion score.</p>'''+update_html+interactive+f'<p>Reviewed {data["reviewed_at"]}. Public baseline <code>{data["source_commit"]}</code>. Development reports retain their original dates; unknown installed and live proof is not upgraded by this map.</p><p><strong>CODED</strong>: bounded public-demo implementation. <strong>DEVELOPMENT</strong>: broader development; bounded public subcomponents are identified below. <strong>PROPOSED</strong>: broader design or research, not delivery.</p><nav id="families" aria-label="Function families">'+nav+'</nav>'+''.join(sections)+'</main></body></html>\n'
     return {'brain-map.svg':svg,'README.md':md,'explorer.html':page}
 
 def main():
