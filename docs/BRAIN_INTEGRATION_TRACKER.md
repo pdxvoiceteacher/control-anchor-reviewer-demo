@@ -1,10 +1,12 @@
 # Standalone Brain integration benchmark tracker
 
-**Control Anchor: Powered by the Triadic Brain** · Updated December 28, 2026
+**Control Anchor: Powered by the Triadic Brain** · Updated December 29, 2026
 
 **Current verdict: bounded live local workflows demonstrated in source-running Windows and installed Linux scopes; full standalone integration is not yet qualified.** The 11 of 12 figure counts runnable demonstration areas within their own scopes. It does not mean eleven components worked together on one revision, or that there are only twelve product checks. See the [December 18 live source-run evidence](BRAIN_DEVELOPMENT_PROGRESS_2026-12-18.md).
 
 ## Latest controlled and compile-only evidence
+
+December 29, 2026 (UTC) — Ten of eleven prospective synthetic cases were graded; one was held before trace. The matched-prefix conventional comparator discovered nine of ten laws versus five for prior-guided donation. On the five paired donor discoveries, both used 1,652 logical ticks; unguided exact used 99,832. This supports hypothesis ordering, not a unique donor advantage. Separately, 36 selected composed controlled checks included twelve harmless owned worker launches and seven authenticated readbacks, without outbound requests or model dispatch. Actual model-host fit, installed successor, full live named-harness chain and release remain unverified. [Current evidence](../README.md#what-runs-today).
 
 December 28, 2026 (UTC) — Selected controlled development: the rebuilt 261-entry wheel reproduced finite governed reasoning and feedback/custody cases, including adverse and unknown outcomes; a separate later experiment used four overlays on a previously verified wheel, not a rebuilt wheel. Controlled receiving-edge pairing checks used injected responses, not live peers. Reasoning remained subject to independent audit and pending human review, with no new live named-harness, native installation, scientific efficacy or release proof. Existing installer checkpoints remain 5 of 7 and standalone demonstration areas 11 of 12. [Read the dated report](BRAIN_DEVELOPMENT_PROGRESS_2026-12-28.md).
 
