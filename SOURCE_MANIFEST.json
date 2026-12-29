@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "b0bf70c056a40e11ff5fe75d0b255819ece760ca5b22cba7089e593280256ae3",
+      "candidate_sha256": "ea87b4858b2bbc28dce3d14be66f5c9a38f34036f5a63b232396c1f137d0bb38",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 164889,
+      "bytes": 166212,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -4165,8 +4165,8 @@
     },
     {
       "path": "docs/BRAIN_DEVELOPMENT_PROGRESS_2026-12-28.md",
-      "candidate_sha256": "b862221357d76e6871397ff6fc9af7bfce18be6ec49d764ecb7a486cc4dbbb7d",
-      "bytes": 50396,
+      "candidate_sha256": "c4ad08e6b53dc717a22ecaf220ccd928c4566c080afb46673e675ba3f8b94a81",
+      "bytes": 51719,
       "description": "Public-safe bounded selected controlled development and evidence continuity. No private identifiers, code, evidence or new release.",
       "license": "Existing repository rights and notices preserved."
     }
