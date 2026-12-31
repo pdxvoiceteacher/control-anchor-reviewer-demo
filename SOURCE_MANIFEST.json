@@ -3727,8 +3727,8 @@
       "path": "llms.txt",
       "description": "Public contributor navigation and accurate discovery guidance; no runtime or access changes.",
       "license": "Existing repository rights and notices; no new blanket prose/media license.",
-      "candidate_sha256": "7ccd9bfa7404899b715b8ef9088a4ae5ea5bd876b901515d2dc577483f5b0177",
-      "bytes": 3319
+      "candidate_sha256": "14ca9e7e3499772e3fd979400f7d5c8604ef4f4d827a372c139936b6595b31ca",
+      "bytes": 3645
     },
     {
       "path": "docs/DISCOVERY.md",
