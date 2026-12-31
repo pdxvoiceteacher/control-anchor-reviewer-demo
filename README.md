@@ -11,6 +11,14 @@ AI-assisted internal-control testing, see what evidence was used and what is
 missing, inspect a separate challenge, and keep the human decision. It should
 not have to hand over its judgment to use the software.
 
+### Review Control Anchor
+
+Choose the way you want to start:
+
+- [Inspect a saved example (no install)](#inspect-the-fixture-without-running-it). A fictional record says 12 attendances in Session A and 8 in Session B. That establishes 20 session attendances, not 20 distinct people. See the evidence, correction and limits in the saved fixture.
+- [Run a fictional control (Python 3.12)](docs/FUNDING_DEMO.md#try-it-in-three-minutes). Change only the supplied evidence to see FAIL, PASS and HOLD, without a model or a real approval.
+- [See the latest engineering evidence](#what-runs-today). The dated development log separates controlled, installed and live-model observations from proposed capabilities.
+
 1. **Try it.** Run the [offline equipment-loan exercise](docs/SMALL_ORG_CONTROL_REVIEW.md#run-a-control-and-evidence-you-supply)
    with fictional records. See which inputs the check used.
 2. **Challenge it.** Change the authorized due date, change the observed return
@@ -47,6 +55,8 @@ Click any node to explore its connections and evidence. Choose **Orb** to rotate
 ## Public subsystems
 
 ### What runs today
+
+**December 31, 2026 (UTC) · Conventional-first named Analyst evaluation and separate validation:** In two separate selected model-free synthetic source cases, the original and separately authenticated named Analyst records were retained as CAPTURED. Both native-analysis evaluation records reached COMPLETE, but their substantive Sophia dispositions remained HOLD; human review remained pending. A separate authenticated assisted reference-validation operation also committed its result. An earlier controlled case completed 86 route observations before its next advisory inspection returned HTTP 500. A subsequent fresh case completed 87 route observations, including the authenticated reviewer advisory inspection returning HTTP 200, and retained 64 custody events. No test-guard denials or unexpected route statuses were recorded in that later case, but its final aggregate test assertion still left overall qualification on HOLD. The committed results from both cases remain separately retained, not counted as full workflow success. No subsequent Synthesis or new Atlas advisory publication was performed, and no human decision, actual provider or live model call occurred. Completed logical evaluation and validation are not workflow approval or reasonable-assurance certification. This is bounded conventional-first evidence of governed processing and retained custody, not native installed operation, external source truth, regulatory compliance, scientific or cognitive efficacy, or release. The public reviewer demo remains offline and model-free; Windows 5/7 and standalone 11/12 checkpoints remain unchanged.
 
 **December 31, 2026 (UTC) · Declared population assessment through a joined controlled ordinary workflow:** One fresh, model-free ordinary Sonya/Workbench execution used separately adopted fictional controls and a scripted response. The selected item complied with its declared amount criterion; the supplied expected population contained one identity absent from the observed population, so the population procedure returned FAIL and the assessment reported EXCEPTION. A separately authenticated Sophia evaluator independently reperformed the supplied typed population comparison, not the external source-to-roster derivation. The retained original completed governed evaluation, Atlas organization, evidence sealing and attributed reviewer readback; the reviewer view preserved the distinct item and population results. An unauthorized evaluator claim by the reviewer was refused. The adopted profile did not require a separate business-review decision, but the native audit remained HOLD, the native human decision remained pending, and Atlas withheld publication. The selected test completed 27 route observations and 28 linked custody events with one synthetic logical slot and no actual provider or model call. Earlier guard refusals and the stale fixture expectation were retained separately; the passing fresh case used the maintained typed posture contract. External population completeness, independent source issuer and source truth remain unestablished; no human approval, business authority, native installed operation, regulatory compliance, general cognitive efficacy, scientific superiority or release is claimed. The public reviewer demo remains offline and model-free; Windows 5/7 and standalone 11/12 checkpoints remain unchanged.
 

@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "6ca1b428bb69ca2bf96e276c8db0421ab1a97f6e73063078eff1c9b09d952eff",
+      "candidate_sha256": "badbd7a7484a029e2186841d956f89e1bf538fb34fc9c68a3d43a3266840aae6",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 215314,
+      "bytes": 217642,
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [
@@ -4012,8 +4012,8 @@
     },
     {
       "path": "docs/FUNDING_DEMO.md",
-      "candidate_sha256": "9c353ae2100ff3f3774959377250b3c56c789503020e12c5d9aa611fcf0f5e57",
-      "bytes": 4702,
+      "candidate_sha256": "ebf89e02d1daf9541c5c99d802dd0f8ad2db89126fd300a44e89c75af5cd0721",
+      "bytes": 5517,
       "description": "New public-safe development summary or funding walkthrough with invented fixture inputs; no private implementation or operational records.",
       "license": "Existing repository rights and notices preserved.",
       "windows_delivery_update_2026_12_19": "Public-safe link/readback of controlled Windows development; no runtime, license or installer-release change.",

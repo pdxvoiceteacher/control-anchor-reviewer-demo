@@ -16,7 +16,33 @@ Use an existing Python 3.12 installation and start in the root of this repositor
    python -S -B approval_control_demo.py --plan fixtures/funding-demo/plan.json --context fixtures/funding-demo/context.json --output funder-review-1
    ```
 
-   Open `funder-review-1/review.html` and `funder-review-1/result.json`. The control computes 43 and returns FAIL. The input bindings show which values it used. The rule finding does not make a human decision. To challenge it, copy the context JSON outside the tracked fixtures, change the listed total to 43, and rerun the same command with your copy and a fresh output directory. Expect PASS. Remove a shelf field from the copy and run to another fresh directory; expect HOLD. Reopen the first HTML report and confirm its finding still says FAIL.
+   Open `funder-review-1/review.html` and `funder-review-1/result.json`. The control computes 43 and returns FAIL. The input bindings show which values it used. The rule finding does not make a human decision.
+
+   For **PASS**, save a separate valid JSON copy as `stock-pass.json` in the repository root, outside the tracked fixtures. Change only `evidence.listed_total` from 44 to 43. The complete copy is:
+
+   ```json
+   {"source":{"shelf_a":24,"shelf_b":19},"evidence":{"listed_total":43}}
+   ```
+
+   Run:
+
+   ```sh
+   python -S -B approval_control_demo.py --plan fixtures/funding-demo/plan.json --context stock-pass.json --output funder-review-pass
+   ```
+
+   For **HOLD**, save another separate valid JSON copy as `stock-hold.json`. Keep `evidence.listed_total` at 43 and remove the `source.shelf_b` field entirely (do not set it to zero or null):
+
+   ```json
+   {"source":{"shelf_a":24},"evidence":{"listed_total":43}}
+   ```
+
+   Run:
+
+   ```sh
+   python -S -B approval_control_demo.py --plan fixtures/funding-demo/plan.json --context stock-hold.json --output funder-review-hold
+   ```
+
+   Open each new directory's `review.html` and `result.json`. Expect PASS and HOLD respectively. Reopen the first HTML report and confirm its finding still says FAIL. Keep the original tracked context unchanged; use new local copy and output names if these already exist.
 
 2. **Check that retained evidence can be independently verified.** Run the separate public custody exercise in another fresh output directory:
 
@@ -26,7 +52,7 @@ Use an existing Python 3.12 installation and start in the root of this repositor
 
    Open `funder-custody-1/summary.json` and `funder-custody-1/review.html`. The genuine fixture packages verify. The deliberately altered copy and the copy missing original evidence are rejected. This exercise uses a different fictional record and scripted review. It is not the same record as step 1 and does not invoke Home or a model. See [what to inspect](../README.md#what-to-inspect) for a separate verification command and the artifact paths.
 
-Both commands use the public reviewer demo as published. A rerun needs new output directory names so earlier records remain available. These exercises do not prove the truth of a source, authorize a transaction, or establish audit assurance.
+All commands use the public reviewer demo as published. A rerun needs new output directory names so earlier records remain available. These exercises do not prove the truth of a source, authorize a transaction, or establish audit assurance.
 
 ## What funding would help prove next
 
