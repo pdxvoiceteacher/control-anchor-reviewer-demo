@@ -6,6 +6,8 @@
 
 **Current installed application milestone (December 25, 2026):** A separately attended Windows engineering installation reached installed graphical Home in read-only status mode, advancing the [scoped installer tracker](WINDOWS_INSTALLER_TRACKER.md) to five of seven checkpoints (I1–I5). That installed session did not run a live model job; the December 18 result above was a source-running development exercise.
 
+**Separate installed Python milestone (December 31, 2026):** A maintained engineering package was installed in an isolated Python 3.12 environment on Linux and its actual command-line application processed a fictional supplied response. It detected a misbound source reference, retained the human decision as pending, refused finalization and regenerated the same report without changing the retained store. A separate controlled model-free source workflow completed selected Analyst advisory validation and current reviewer proof inspection while substantive Sophia review remained HOLD and human review stayed pending. Neither result establishes a native installed service, live model operation, human approval, or an audit assurance opinion. The exercises below remain the existing offline public reviewer demo, not that private engineering package or an installation procedure.
+
 ## Try it in three minutes
 
 Use an existing Python 3.12 installation and start in the root of this repository. No packages, API keys, model or internet connection are needed after checkout. Use fictional inputs only.
