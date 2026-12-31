@@ -1201,14 +1201,15 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "2cff8c88337299ffbda117722972457f1c2f6762262d04cc37946db2741d9bc1",
+      "candidate_sha256": "0c4c8550996c279308894e41cd364b922d860b14695251512c99a0c627f16cf3",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 220251,
+      "bytes": 223246,
+      "marketability_and_cooperative_roadmap_2026_12_31": "Owner-directed prospective adopter/funder positioning, current evidence limits and proposed shared-compute/provenance qualification; documentation only, no new operational or scientific result, rights or release change.",
       "cooperative_ethos_clarification_2026_11_02": "Owner-directed freedom, local ownership, voluntary mutual aid and practical exit; informed higher overhead may be legitimate. Existing capability limits, rights and public contribution route preserved. No runtime change or new operational evidence.",
       "whitepaper_navigation_2026_11_02": "Added one English design-edition and contribution navigation link, with translations-pending and unchanged-demo scope. No runtime or rights change.",
       "brain_map_revision_history": [

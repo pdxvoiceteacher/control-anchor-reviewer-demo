@@ -11,6 +11,16 @@ AI-assisted internal-control testing, see what evidence was used and what is
 missing, inspect a separate challenge, and keep the human decision. It should
 not have to hand over its judgment to use the software.
 
+### AI-assisted work you can examine before you trust
+
+Control Anchor is being built for organizations that need more than a plausible AI answer. Its purpose is to make AI-assisted work easier to review, challenge and hand over without surrendering human judgment. The design combines established internal-control practices with separately attributable analysis and review.
+
+- **Audit, risk and compliance teams:** trace a finding to the evidence and adopted rule; distinguish an exception from incomplete evidence; retain corrections and the human decision.
+- **AI operators and small organizations:** use a documented control process rather than depending on the model's confidence; aim to reduce repeated evidence reconstruction and make reviewer handoffs easier. Actual time and cost savings have not yet been measured.
+- **Funders and prospective pilot partners:** inspect a bounded, repeatable demonstration today; help qualify the complete installed workflow against realistic tasks, independent review and measurable operational outcomes.
+
+**Available now:** this offline reviewer demonstration. The maintained development system has achieved selected installed startup and controlled workflow milestones, with the complete native live workflow and recovery still under qualification. No production release, compliance certification or measurable reduction in hallucinations is claimed. Conventional control evaluation is the release baseline; experimental research is optional and must demonstrate independent incremental value.
+
 ### Review Control Anchor
 
 Choose the way you want to start:
@@ -36,6 +46,12 @@ and how fellowship support could help stress-test and qualify the system
 for a traceable release.
 
 **[Three-minute proof of concept for funders](docs/FUNDING_DEMO.md):** Change the fictional evidence, see the finding change, and verify a separate retained package. The guide pairs the runnable offline demo with the verified live Windows result.
+
+### Next phase: shared compute and shared provenance (proposed)
+
+The longer-term Sophia network is intended to let user-controlled Sonya nodes voluntarily contribute authorized processing and exchange specifically permitted, provenance-bound results. This is a design for cooperative access to capability, not a promise of pooled RAM, unrestricted data exchange, free compute or automatic consent to training. Local authority, separate sharing and execution permissions, revocation, attributable verification and practical exit remain essential. The private development program already contains selected peer-task, permission and artifact-transfer components with controlled test evidence; actual two-device execution and independently verified returned evidence are a subsequent qualification milestone, not a deployed network. See the [community compute vision](docs/COMMUNITY_COMPUTE_VISION.md) and [proposed roadmap](docs/PROPOSED_ROADMAP.md) for scope and safeguards.
+
+**Collaborate:** [try the three-minute proof of concept](docs/FUNDING_DEMO.md#try-it-in-three-minutes), read the [bounded integration-pilot planning scope](docs/funding/INTEGRATION_PILOT.md), or [bring a fictional counterexample or review question](https://github.com/pdxvoiceteacher/control-anchor-reviewer-demo/issues). Do not share real records, credentials or private information. This is an invitation to explore collaboration, not a commitment to a pilot or a funding offer.
 
 ## Explore the Brain
 
