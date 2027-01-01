@@ -21,6 +21,8 @@ Control Anchor is being built for organizations that need more than a plausible 
 
 **Available now:** this offline reviewer demonstration. The maintained development system has achieved selected installed startup and controlled workflow milestones, with the complete native live workflow and recovery still under qualification. No production release, compliance certification or measurable reduction in hallucinations is claimed. Conventional control evaluation is the release baseline; experimental research is optional and must demonstrate independent incremental value.
 
+**Development progress · January 1, 2027 (UTC):** An unsigned Windows engineering installer was compiled and independently checked, and is staged for attended installation testing. Separately, a corrected Linux source candidate passed all 12 selected controlled tests, covering owner-scope role-workflow planning and guided provider setup without model generation or new authority. These are distinct candidates and qualification stages: installed Windows operation, owner adoption, live named-role execution, distribution rights and external release remain unverified for these new results. The public reviewer demo remains offline and model-free.
+
 ### Review Control Anchor
 
 Choose the way you want to start:
