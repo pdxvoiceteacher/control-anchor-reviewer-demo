@@ -368,18 +368,6 @@
       "publication_review": "HOLD"
     },
     {
-      "path": "src/triadicbrain/assurance/ucc_plan.py",
-      "original_path": "src/triadicbrain/assurance/ucc_plan.py",
-      "source_commit": "ad4a0e94972a5fa12965cd2f394cce504655d78b",
-      "original_git_blob": "ac943825f6acfa104520ba703442bbce932a8d3f",
-      "original_sha256": "24c33151e5fc0edffd949094670320b4149a81f3c699f089193d0cf35aef71c9",
-      "candidate_sha256": "24c33151e5fc0edffd949094670320b4149a81f3c699f089193d0cf35aef71c9",
-      "bytes": 15786,
-      "modifications": "NONE; exact bytes; test location differs where recorded",
-      "license": "MPL-2.0 to extent rights exist and covered",
-      "publication_review": "OWNER_AUTHORIZED_BOUNDED_SUBSYSTEM_PROMOTION_EXISTING_RIGHTS_PRESERVED"
-    },
-    {
       "path": "src/triadicbrain/assurance/ucc_primitives.py",
       "original_path": "src/triadicbrain/assurance/ucc_primitives.py",
       "source_commit": "ad4a0e94972a5fa12965cd2f394cce504655d78b",
@@ -399,18 +387,6 @@
       "original_sha256": "f7956cbe7a7dced118dd647d26a22b969e7291c3da522fadf9631b2a8463ac40",
       "candidate_sha256": "f7956cbe7a7dced118dd647d26a22b969e7291c3da522fadf9631b2a8463ac40",
       "bytes": 7930,
-      "modifications": "NONE; exact bytes; test location differs where recorded",
-      "license": "MPL-2.0 to extent rights exist and covered",
-      "publication_review": "OWNER_AUTHORIZED_BOUNDED_SUBSYSTEM_PROMOTION_EXISTING_RIGHTS_PRESERVED"
-    },
-    {
-      "path": "tests/test_ucc_amount_precision.py",
-      "original_path": "tests/test_ucc_amount_precision.py",
-      "source_commit": "ad4a0e94972a5fa12965cd2f394cce504655d78b",
-      "original_git_blob": "c11a61bfc742e4e84d07c418987d7c6e30442b1a",
-      "original_sha256": "611621dba0dfe787fc91f2f06e84e3637d7f042a42a018f6698699885c712dd7",
-      "candidate_sha256": "611621dba0dfe787fc91f2f06e84e3637d7f042a42a018f6698699885c712dd7",
-      "bytes": 2887,
       "modifications": "NONE; exact bytes; test location differs where recorded",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_AUTHORIZED_BOUNDED_SUBSYSTEM_PROMOTION_EXISTING_RIGHTS_PRESERVED"
@@ -1018,6 +994,30 @@
   ],
   "new_or_adapted_files": [
     {
+      "path": "src/triadicbrain/assurance/ucc_plan.py",
+      "original_path": "src/triadicbrain/assurance/ucc_plan.py",
+      "source_commit": "ad4a0e94972a5fa12965cd2f394cce504655d78b",
+      "original_git_blob": "ac943825f6acfa104520ba703442bbce932a8d3f",
+      "original_sha256": "24c33151e5fc0edffd949094670320b4149a81f3c699f089193d0cf35aef71c9",
+      "candidate_sha256": "491251495a0722d9bddac99b16fa1d8fd7cca13faf8a47bb4e6861dd7e47913c",
+      "bytes": 16333,
+      "modifications": "LOCAL ADAPTATION: exact isolated Decimal context for supplied amount and total arithmetic; original source identity, grammar and rights preserved",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "OWNER_AUTHORIZED_BOUNDED_SUBSYSTEM_PROMOTION_EXISTING_RIGHTS_PRESERVED"
+    },
+    {
+      "path": "tests/test_ucc_amount_precision.py",
+      "original_path": "tests/test_ucc_amount_precision.py",
+      "source_commit": "ad4a0e94972a5fa12965cd2f394cce504655d78b",
+      "original_git_blob": "c11a61bfc742e4e84d07c418987d7c6e30442b1a",
+      "original_sha256": "611621dba0dfe787fc91f2f06e84e3637d7f042a42a018f6698699885c712dd7",
+      "candidate_sha256": "ef042b9e5a1cd95a3a38ef85493151a806e2599d830af9d0eec3710e7abcc15b",
+      "bytes": 6111,
+      "modifications": "LOCAL ADAPTATION: appended hostile current/default Decimal context regression against independent rational oracles; original test identity and rights preserved",
+      "license": "MPL-2.0 to extent rights exist and covered",
+      "publication_review": "OWNER_AUTHORIZED_BOUNDED_SUBSYSTEM_PROMOTION_EXISTING_RIGHTS_PRESERVED"
+    },
+    {
       "path": ".gitattributes",
       "candidate_sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
       "origin": "NEW",
@@ -1201,14 +1201,14 @@
     },
     {
       "path": "README.md",
-      "candidate_sha256": "5928d5eb502db38f0be65701af611c6106a161da65769051ec70f46c61d6dd43",
+      "candidate_sha256": "0bba47dc9a07461ccfeca5088703b69844b8941aa69fa19fd4077eaeefee079e",
       "origin": "ADAPTED",
       "source_basis_paths": [],
       "modifications": "New reviewer explanation based on maintained architecture; limits bound to extracted implementation. Added link to a source-attributed methods appendix and its bounded teaching claims. Added self-contained Mermaid responsibility diagram separating intended product integration, observed synthetic offline demo and future peer network; no runtime or validation-result changes. Added the December 4 plain-language testing update link.",
       "license": "MPL-2.0 to extent rights exist and covered",
       "publication_review": "OWNER_APPROVED_PUBLIC_SOURCE_ACCESS_EXISTING_RIGHTS_PRESERVED_NO_NEW_LICENSE",
       "historical_publication_review": "FINAL_CONTENT_DECISION_PENDING",
-      "bytes": 234094,
+      "bytes": 235043,
       "constellation_fungal_shell_followup_r2b_2027_01_01": "Sanitized link to separately dated adverse follow-up of the same exposed fungal graphs. Stronger controls defeated the broad distance-13 candidate, distances 5 and 6 not robust; distance 1 remains an exploratory question only. Independent observed checks and sealed envelope reconciliation distinguished from regeneration of null draws, matched and unmatched coverage retained. Original pre-score resource HOLD preserved; energy unknown. Existing product milestone wording unchanged, linked to its public page. No raw scientific data, independent biological family, scientific efficacy, live qualification, implementation, rights, release or benchmark-count change.",
       "constellation_cross_domain_shell_r1c_2027_01_01": "Sanitized pointer to the public dated exploratory fungal graph and XRD row-index shell comparison, exact conventional and independent parity, limited shuffle envelopes and fixed replication lead; unavailable measurement arms retained. No independent-family, scientific efficacy, raw data, implementation, rights or benchmark-count change.",
       "selected_private_wheel_isolated_capability_2027_01_01": "Sanitized selected private package construction and actual isolated Python installation/command-line capability readback (269 wheel members, 265 source-bound payloads, reader 1–13, writer 12, schema 2). Separately verified installed captured CLI smoke: fictional misbound source digest, claim FAIL/HOLD, 42 controls (13 PASS, 27 NOT_EXECUTED, one FAIL, one HOLD), two open findings, scripted actor HOLD, 22-member seal/14 events, relocated ZIP verified and 47-member read-only export. No provider/network, human decision, clean full-source or native graphical/four-role qualification, new live workflow, production release, public binary, rights or benchmark-count change.",
@@ -1303,7 +1303,8 @@
       "conventional_native_linux_live_assurance_pathway_2026_12_31": "Sanitized bounded fresh native Linux configured install and normal startup, one fictional shipment source (12 units, permitted inclusive range 0–10), one authenticated local model response with numeric error, deterministic UCC FAIL, separate Sophia evaluation COMPLETE/HOLD and maintained Coherence/Atlas/TEL projection with Atlas NOT_AUTHORIZED. Explicit scripted HOLD, not genuine human. Core seal 22 members, custodian period export/reconciliation PASS one source and one dispatch, zero unexplained, independent relocated verification PASS 42 members/seven links, one slot/no replay, normal Stop zero running/owned services. Earlier adverse results retained; no business action, human approval, compliance, general model quality, GUFT efficacy, Windows graphical Work/recovery, release, rights or benchmark-count change; public demo remains offline/model-free.",
       "conventional_native_linux_capture_evaluation_refusal_2026_12_31": "Sanitized fresh conventional native Linux reference construction, configured install and authenticated startup health HTTP 200; one fictional Sonya admission and separate operational authorization, subsequent health CAPTURED one request, one model slot and FAILED one evaluation, explicit independent input-consistency refusal. No replay, completed core assessment, Atlas publication, human approval, release, rights or benchmark-count change. Earlier native adverse results preserved separately. Public demo remains offline/model-free.",
       "conventional_native_linux_start_admission_2026_12_31": "Sanitized independently verified four-stage conventional native Linux reference construction, distinct local Qwen installation and normal four-service Start, authenticated ready health HTTP 200 with zero work records/slots; fresh fictional admission HTTP 202 and separate custodian authorization HTTP 200, evaluator exit 1 without reported OOM, stopped owned service absence verified. Response, slot and evaluation UNKNOWN; no replay. Earlier wrong-image Start adverse retained separately. No completed installed live Work, live named chain, Windows I6/I7, human approval, compliance, scientific efficacy, release, rights or benchmark-count change; public demo remains offline/model-free.",
-      "native_reference_construction_install_start_2027_01_01": "Sanitized actual private native four-stage offline construction, fresh configured installation, normal readiness and independent selected identity/four-role readback. Genuine owner review and live model workflow remain unqualified. Separate controlled arithmetic context defect and private tested correction noted; public demo repair and installed successor outstanding. No source, benchmark count, model call, public binary, rights, production or assurance change."
+      "native_reference_construction_install_start_2027_01_01": "Sanitized actual private native four-stage offline construction, fresh configured installation, normal readiness and independent selected identity/four-role readback. Genuine owner review and live model workflow remain unqualified. Separate controlled arithmetic context defect and private tested correction noted; public demo repair separately documented, installed successor outstanding. No source, benchmark count, model call, public binary, rights, production or assurance change.",
+      "public_arithmetic_context_correction_2027_01_01": "Sanitized original public false PASS under altered numeric context, exact conventional arithmetic isolation and independent rational oracle with caller/default restoration; selected three public arithmetic tests passed, local full unittest 42 run (41 pass, one skip). Source and test modifications recorded separately as adapted with prior rights preserved. No installed successor, new model call, production, assurance, rights or scientific efficacy claim."
     },
     {
       "path": "tests/test_component.py",

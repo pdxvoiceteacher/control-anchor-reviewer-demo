@@ -7,7 +7,9 @@ from __future__ import annotations
 
 from copy import deepcopy
 from datetime import date
-from decimal import Decimal, InvalidOperation, localcontext
+from decimal import (Context, Decimal, InvalidOperation, localcontext, ROUND_HALF_EVEN,
+                     Clamped, DivisionByZero, FloatOperation, Inexact, Overflow,
+                     Rounded, Subnormal, Underflow)
 import json
 import re
 
@@ -52,6 +54,17 @@ def _number(value):
     if not re.fullmatch(r'-?(?:0|[1-9][0-9]{0,29})(?:\.[0-9]{1,12})?', str(value)):
         raise ValueError('UCC_BOUNDED_DECIMAL_REQUIRED')
     return Decimal(value)
+
+
+def _decimal_context():
+    # At most 16 operands, each with 30 integral and 12 fractional digits.
+    # The sum and final discrepancy need at most 44 significant digits.
+    # Set every Context attribute explicitly, including traps and flags:
+    # neither the caller's context nor mutable Decimal DefaultContext is trusted.
+    return Context(prec=96, rounding=ROUND_HALF_EVEN, Emin=-96, Emax=96,
+                   capitals=1, clamp=0, flags=[],
+                   traps=[Clamped, DivisionByZero, FloatOperation, Inexact,
+                          InvalidOperation, Overflow, Rounded, Subnormal, Underflow])
 
 
 def validate_plan(value):
@@ -187,14 +200,10 @@ def execute_plan(plan, context, *, phase):
             elif operation == 'number_range':
                 passed = _number(args['minimum']) <= _number(value) <= _number(args['maximum'])
             elif operation == 'compare_amounts':
-                # Accepted operands contain up to 42 digits. Ambient Decimal
-                # precision must not round a discrepancy into a passing result.
-                with localcontext() as precision:
-                    precision.prec = 96
+                with localcontext(_decimal_context()):
                     passed = abs(_number(inputs['left']) - _number(inputs['right'])) <= _number(args['tolerance'])
             elif operation == 'compare_total':
-                with localcontext() as precision:
-                    precision.prec = 96
+                with localcontext(_decimal_context()):
                     total = sum((_number(inputs[f'term{i}']) for i in range(len(args['terms']))), Decimal(0))
                     passed = abs(total - _number(inputs['right'])) <= _number(args['tolerance'])
                     row['computed_total'] = str(total)
